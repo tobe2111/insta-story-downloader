@@ -2,7 +2,7 @@
   "cash": 7806.215651540003,
   "quantity": 9.5392961867221,
   "avg_price": 270.8900626360578,
-  "last_bar": "2026-11-30 00:00:00",
+  "last_bar": "2026-12-01 00:00:00",
   "history": [
     {
       "date": "2026-08-05",
@@ -3982,11 +3982,65 @@
       "bar_partial": null,
       "data_source": "yfinance",
       "prob_up_cal": 0.4851
+    },
+    {
+      "date": "2026-12-01",
+      "price": 262.4800109863281,
+      "weight": 0.25,
+      "held_weight": 0.2429,
+      "fractional_lot": false,
+      "equity": 10310.09,
+      "return_pct": 3.1,
+      "hit_rate": 0.44086021505376344,
+      "hit_n": 93,
+      "hit_lo": 0.34429218763853453,
+      "hit_hi": 0.5421202632090351,
+      "hit_conclusive": false,
+      "live_hit": 0.45614035087719296,
+      "live_hit_n": 57,
+      "live_hit_flat": 0,
+      "hit_flat": 0,
+      "champion": {
+        "model": "logreg",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "sizing": "binary",
+        "label": "cost",
+        "label_cost": 0.003
+      },
+      "reason": "매수 +25% — 로지스틱회귀 모델이 내일 상승확률을 약 73%로 추정(기준 55% 초과) · 사이징: 신호 원비중 71% → 변동성 타깃 조절 후 25% · 참고: 전 종목 합산으로 모델이 73%±10%p라 말한 276번의 실제 상승 비율 49% (95% 신뢰구간 43%~55% · 보합 5일 포함 · 봉이 빠진 117번은 제외 · 이 종목 단독 표본은 21번으로 축적 중) · 🏛 의회 운용: ml 38% + ml 33% + ml 29% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 254.149994,
+        "bar": "2026-12-01 00:00:00",
+        "weight": 0.25,
+        "decided_bar": "2026-11-30 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "3305202233d6",
+      "data_sha256": "85830f68904272cc5edcefc03f340518d16c17ea0a4bd2233edfcd7ac6507a75",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.7279718701961253,
+      "drift_psi": 0.259,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance",
+      "prob_up_cal": 0.4887
     }
   ],
   "pending": {
     "weight": 0.25,
-    "decided_bar": "2026-11-30 00:00:00"
+    "decided_bar": "2026-12-01 00:00:00"
   },
   "market": "us_stock",
   "symbol": "AMZN",

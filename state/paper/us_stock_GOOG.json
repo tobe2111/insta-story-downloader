@@ -2,7 +2,7 @@
   "cash": 9769.297360127275,
   "quantity": 0.0,
   "avg_price": 0.0,
-  "last_bar": "2026-11-30 00:00:00",
+  "last_bar": "2026-12-01 00:00:00",
   "history": [
     {
       "date": "2026-08-18",
@@ -3589,11 +3589,62 @@
       "kelly_cap": 0.25,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-01",
+      "price": 296.6000061035156,
+      "weight": 0.0,
+      "held_weight": 0.0,
+      "fractional_lot": false,
+      "equity": 9769.3,
+      "return_pct": -2.31,
+      "hit_rate": 0.5263157894736842,
+      "hit_n": 38,
+      "hit_lo": 0.37258710742710854,
+      "hit_hi": 0.6752122119105841,
+      "hit_conclusive": false,
+      "live_hit": 0.4642857142857143,
+      "live_hit_n": 56,
+      "live_hit_flat": 0,
+      "hit_flat": 1,
+      "champion": {
+        "model": "gb",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "pool": "universe"
+      },
+      "reason": "관망 (현금) — 그라디언트부스팅·풀링(전 종목 합산 학습) 모델의 상승확률이 기준(55%)에 못 미쳐 관망",
+      "fill": {
+        "price": 291.809998,
+        "bar": "2026-12-01 00:00:00",
+        "weight": 0.0,
+        "decided_bar": "2026-11-30 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "3305202233d6",
+      "data_sha256": "091eebdafbb2d6a74799c70161ee4800ed5b8e8637f7401c722127ac24b73dde",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.544849406055192,
+      "drift_psi": 0.2609,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
     "weight": 0.0,
-    "decided_bar": "2026-11-30 00:00:00"
+    "decided_bar": "2026-12-01 00:00:00"
   },
   "market": "us_stock",
   "symbol": "GOOG",
