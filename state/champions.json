@@ -908,15 +908,25 @@
   "us_stock:SLV": {
     "strategy": "ml",
     "params": {
-      "model": "gb",
+      "model": "logreg",
       "threshold": 0.55,
       "train_window": 250,
-      "retrain_every": 20,
-      "sample_weight": "decay"
+      "retrain_every": 20
     },
     "promotions": 0,
-    "trials_total": 3433,
+    "trials_total": 3486,
     "parliament": [
+      {
+        "strategy": "ml",
+        "params": {
+          "model": "logreg",
+          "threshold": 0.55,
+          "train_window": 250,
+          "retrain_every": 20
+        },
+        "weight": 0.3622,
+        "alt_weight": 0.6166
+      },
       {
         "strategy": "ml",
         "params": {
@@ -926,19 +936,8 @@
           "retrain_every": 20,
           "sample_weight": "decay"
         },
-        "weight": 0.3759,
+        "weight": 0.3536,
         "alt_weight": 0.1667
-      },
-      {
-        "strategy": "ml",
-        "params": {
-          "model": "logreg",
-          "threshold": 0.55,
-          "train_window": 250,
-          "retrain_every": 20
-        },
-        "weight": 0.3721,
-        "alt_weight": 0.6416
       },
       {
         "strategy": "cross_rank",
@@ -946,23 +945,23 @@
           "lookback": 20,
           "top_frac": 0.3
         },
-        "weight": 0.2521,
-        "alt_weight": 0.1917
+        "weight": 0.2842,
+        "alt_weight": 0.2167
       }
     ],
-    "last_run_asof": "2026-12-02"
+    "last_run_asof": "2026-12-03"
   },
   "us_stock:TLT": {
     "strategy": "expiry_week",
     "params": {},
     "promotions": 0,
-    "trials_total": 3073,
+    "trials_total": 3122,
     "parliament": [
       {
         "strategy": "expiry_week",
         "params": {},
-        "weight": 0.4776,
-        "alt_weight": 0.6166
+        "weight": 0.4791,
+        "alt_weight": 0.5416
       },
       {
         "strategy": "dual_thrust",
@@ -971,7 +970,7 @@
           "k1": 0.5,
           "k2": 0.5
         },
-        "weight": 0.295,
+        "weight": 0.2839,
         "alt_weight": 0.1667
       },
       {
@@ -984,22 +983,22 @@
           "label": "cost",
           "label_cost": 0.003
         },
-        "weight": 0.2274,
-        "alt_weight": 0.2167
+        "weight": 0.237,
+        "alt_weight": 0.2917
       }
     ],
-    "last_run_asof": "2026-12-02"
+    "last_run_asof": "2026-12-03"
   },
   "us_stock:IEF": {
     "strategy": "psar",
     "params": {},
     "promotions": 0,
-    "trials_total": 3075,
+    "trials_total": 3124,
     "parliament": [
       {
         "strategy": "psar",
         "params": {},
-        "weight": 0.3993,
+        "weight": 0.3816,
         "alt_weight": 0.1667
       },
       {
@@ -1008,17 +1007,17 @@
           "fast": 20,
           "slow": 60
         },
-        "weight": 0.3484,
+        "weight": 0.337,
         "alt_weight": 0.1667
       },
       {
         "strategy": "fomc_drift",
         "params": {},
-        "weight": 0.2523,
+        "weight": 0.2814,
         "alt_weight": 0.6666
       }
     ],
-    "last_run_asof": "2026-12-02"
+    "last_run_asof": "2026-12-03"
   },
   "us_stock:LQD": {
     "strategy": "ml",
@@ -1030,7 +1029,7 @@
       "calibrate": "sigmoid"
     },
     "promotions": 0,
-    "trials_total": 3073,
+    "trials_total": 3126,
     "parliament": [
       {
         "strategy": "ml",
@@ -1041,7 +1040,7 @@
           "retrain_every": 20,
           "calibrate": "sigmoid"
         },
-        "weight": 0.4215,
+        "weight": 0.3943,
         "alt_weight": 0.1667
       },
       {
@@ -1053,8 +1052,8 @@
           "retrain_every": 20,
           "calibrate": "sigmoid"
         },
-        "weight": 0.3398,
-        "alt_weight": 0.1667
+        "weight": 0.3388,
+        "alt_weight": 0.6666
       },
       {
         "strategy": "ml",
@@ -1065,11 +1064,11 @@
           "retrain_every": 20,
           "calibrate": "sigmoid"
         },
-        "weight": 0.2387,
-        "alt_weight": 0.6666
+        "weight": 0.2669,
+        "alt_weight": 0.1667
       }
     ],
-    "last_run_asof": "2026-12-02"
+    "last_run_asof": "2026-12-03"
   },
   "us_stock:TIP": {
     "strategy": "ml",
