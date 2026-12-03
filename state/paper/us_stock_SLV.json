@@ -2,7 +2,7 @@
   "cash": 10004.645511209545,
   "quantity": 0.0,
   "avg_price": 0.0,
-  "last_bar": "2026-12-02 00:00:00",
+  "last_bar": "2026-12-03 00:00:00",
   "history": [
     {
       "date": "2026-08-21",
@@ -3593,11 +3593,63 @@
       "bar_partial": null,
       "data_source": "yfinance",
       "prob_up_cal": 0.4909
+    },
+    {
+      "date": "2026-12-03",
+      "price": 41.529998779296875,
+      "weight": 0.0,
+      "held_weight": 0.0,
+      "fractional_lot": false,
+      "equity": 10004.65,
+      "return_pct": 0.05,
+      "hit_rate": 0.5659574468085107,
+      "hit_n": 235,
+      "hit_lo": 0.5020298224423144,
+      "hit_hi": 0.6277633124219638,
+      "hit_conclusive": true,
+      "live_hit": 0.4807692307692308,
+      "live_hit_n": 52,
+      "live_hit_flat": 0,
+      "hit_flat": 1,
+      "champion": {
+        "model": "gb",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "sample_weight": "decay"
+      },
+      "reason": "관망 (현금) — 그라디언트부스팅 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 38% + ml 37% + cross_rank 25% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 41.57,
+        "bar": "2026-12-03 00:00:00",
+        "weight": 0.0,
+        "decided_bar": "2026-12-02 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "f53b629f6e47",
+      "data_sha256": "e8a5448db8ca058db8c554d704ef4e2cf90337368416b9bd7e7cb30a9c5227fd",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.23344072973485097,
+      "drift_psi": 0.2516,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance",
+      "prob_up_cal": 0.4815
     }
   ],
   "pending": {
     "weight": 0.0,
-    "decided_bar": "2026-12-02 00:00:00"
+    "decided_bar": "2026-12-03 00:00:00"
   },
   "market": "us_stock",
   "symbol": "SLV",
