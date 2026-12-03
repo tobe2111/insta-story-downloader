@@ -1,32 +1,32 @@
 {
  "kind": "simulation",
- "generated": "2026-12-02",
+ "generated": "2026-12-03",
  "replay": {
   "kind": "simulation",
   "period": {
    "from": "2023-03-28",
-   "to": "2026-12-01",
-   "days": 1263
+   "to": "2026-12-02",
+   "days": 1264
   },
   "n_symbols": 42,
   "target_vol": 0.12,
   "raw": {
-   "final_multiple": 2.9211,
-   "ann_vol": 0.2214,
+   "final_multiple": 2.9245,
+   "ann_vol": 0.2213,
    "mdd": -0.3088,
    "worst_day": -0.0946,
    "worst_20d": -0.1968,
    "longest_underwater_days": 211
   },
   "braked": {
-   "final_multiple": 2.3444,
+   "final_multiple": 2.3448,
    "ann_vol": 0.1618,
    "mdd": -0.1967,
    "worst_day": -0.0828,
    "worst_20d": -0.17,
-   "longest_underwater_days": 312
+   "longest_underwater_days": 313
   },
-  "mean_exposure": 0.6307,
+  "mean_exposure": 0.6303,
   "kill_switch_episodes": [
    {
     "from": "2024-08-06",
@@ -47,7 +47,7 @@
     "dd_at_trigger": -0.1547,
     "min_scale": 0.5,
     "to": null,
-    "days": 302
+    "days": 303
    }
   ],
   "ruin": {
@@ -64,20 +64,20 @@
  "stress": {
   "kind": "simulation",
   "inputs": {
-   "equity": 959933.45,
+   "equity": 958373.81,
    "principal": 1000000.0,
    "gross_weight": 0.3922,
-   "fx_share": 0.9895,
-   "worst_single_weight": 0.2415
+   "fx_share": 0.9893,
+   "worst_single_weight": 0.2414
   },
   "scenarios": [
    {
     "scenario": "gap_-10",
     "desc": "하룻밤 갭 -10% (전 종목 동반 하락, 상관 1)",
     "days": 1,
-    "equity_after": 922284.86,
+    "equity_after": 920786.39,
     "loss_pct": -3.92,
-    "drawdown_pct": -10.81,
+    "drawdown_pct": -10.95,
     "kill_switch_after": 1.0,
     "engaged_on_day": null
    },
@@ -85,9 +85,9 @@
     "scenario": "gap_-20",
     "desc": "하룻밤 갭 -20% (2020-03 규모)",
     "days": 1,
-    "equity_after": 884636.27,
+    "equity_after": 883198.97,
     "loss_pct": -7.84,
-    "drawdown_pct": -14.45,
+    "drawdown_pct": -14.59,
     "kill_switch_after": 1.0,
     "engaged_on_day": null
    },
@@ -95,9 +95,9 @@
     "scenario": "gap_-30",
     "desc": "하룻밤 갭 -30% (역대급 단일일)",
     "days": 1,
-    "equity_after": 846987.68,
+    "equity_after": 845611.55,
     "loss_pct": -11.77,
-    "drawdown_pct": -18.09,
+    "drawdown_pct": -18.22,
     "kill_switch_after": 0.5,
     "engaged_on_day": 1
    },
@@ -105,9 +105,9 @@
     "scenario": "cascade_5x-8",
     "desc": "닷새 연속 -8% (2022 루나·FTX형 연쇄 붕괴)",
     "days": 5,
-    "equity_after": 845225.05,
+    "equity_after": 843851.78,
     "loss_pct": -11.95,
-    "drawdown_pct": -18.26,
+    "drawdown_pct": -18.39,
     "kill_switch_after": 0.5,
     "engaged_on_day": 3
    },
@@ -115,19 +115,19 @@
     "scenario": "slow_bleed_20x-2",
     "desc": "20일 연속 -2% (완만한 침식형 약세)",
     "days": 20,
-    "equity_after": 846345.07,
-    "loss_pct": -11.83,
-    "drawdown_pct": -18.15,
+    "equity_after": 848310.15,
+    "loss_pct": -11.48,
+    "drawdown_pct": -17.96,
     "kill_switch_after": 0.5,
-    "engaged_on_day": 12
+    "engaged_on_day": 11
    },
    {
     "scenario": "krw_+15",
     "desc": "원/달러 +15% — 외화 자산(99%)만 영향",
     "days": 1,
-    "equity_after": 1015815.98,
+    "equity_after": 1014151.17,
     "loss_pct": 5.82,
-    "drawdown_pct": -1.76,
+    "drawdown_pct": -1.93,
     "kill_switch_after": 1.0,
     "engaged_on_day": null
    },
@@ -135,9 +135,9 @@
     "scenario": "krw_-15",
     "desc": "원/달러 -15% — 외화 자산(99%)만 영향",
     "days": 1,
-    "equity_after": 904050.92,
+    "equity_after": 902596.45,
     "loss_pct": -5.82,
-    "drawdown_pct": -12.57,
+    "drawdown_pct": -12.71,
     "kill_switch_after": 1.0,
     "engaged_on_day": null
    },
@@ -145,9 +145,9 @@
     "scenario": "single_-50",
     "desc": "최대 비중 종목(24.1%) 하루 -50%",
     "days": 1,
-    "equity_after": 844021.49,
-    "loss_pct": -12.08,
-    "drawdown_pct": -18.38,
+    "equity_after": 842698.09,
+    "loss_pct": -12.07,
+    "drawdown_pct": -18.51,
     "kill_switch_after": 0.5,
     "engaged_on_day": null
    },
@@ -155,9 +155,9 @@
     "scenario": "stale_5d_-20",
     "desc": "시세가 5일 멈춘 사이 시장 -20% — 장부는 그동안 낙폭 0을 보고한다",
     "days": 5,
-    "equity_after": 884636.27,
+    "equity_after": 883198.97,
     "loss_pct": -7.84,
-    "drawdown_pct": -14.45,
+    "drawdown_pct": -14.59,
     "kill_switch_after": null,
     "engaged_on_day": null,
     "blind": true
@@ -165,7 +165,7 @@
   ],
   "worst": {
    "scenario": "single_-50",
-   "drawdown_pct": -18.38
+   "drawdown_pct": -18.51
   },
   "honest_limits": [
    "시나리오는 가정 — 실제 위기는 여기 없는 모양으로 온다. 하한 점검이지 보증이 아님",
