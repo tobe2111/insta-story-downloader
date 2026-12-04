@@ -1,26 +1,26 @@
 {
   "kind": "futures-experiment",
-  "updated": "2026-12-04T20:08:11+09:00",
+  "updated": "2026-12-04T20:20:21+09:00",
   "start_cash": 10000.0,
-  "equity": 7341.1777,
-  "return_pct": -26.5882,
+  "equity": 7337.061,
+  "return_pct": -26.6294,
   "gross_return_pct": -16.1518,
   "cost_basis_bp": 15.0,
   "fee_window": {
     "days": 7,
     "rounds": 826,
-    "fees": 28.5602,
-    "gross_pnl": -202.0582,
-    "since": "2026-11-27T19:59:09+09:00"
+    "fees": 32.6768,
+    "gross_pnl": -194.0927,
+    "since": "2026-11-27T20:11:24+09:00"
   },
   "fee_budget": {
     "days": 7,
-    "fees": 28.5602,
-    "equity": 7341.1777,
-    "pct_of_equity": 0.389,
+    "fees": 32.6768,
+    "equity": 7337.061,
+    "pct_of_equity": 0.4454,
     "limit_pct": 3.0,
     "breached": false,
-    "since": "2026-11-27T19:59:09+09:00"
+    "since": "2026-11-27T20:11:24+09:00"
   },
   "rebalance_bands": {
     "BTC/USDT": 0.15,
@@ -31,13 +31,13 @@
   },
   "direction_gate": {
     "two_sided": true,
-    "night": "2026-12-04",
-    "age_nights": 0,
+    "night": "2026-12-02",
+    "age_nights": 2,
     "max_age_nights": 7,
-    "t_stat": 0.03242957104874905,
+    "t_stat": 0.665457579109244,
     "t_threshold": 1.35,
-    "n_symbols": 14,
-    "n_dates": 121
+    "n_symbols": 5,
+    "n_dates": 78
   },
   "engine": {
     "name": "trend_core",
@@ -45,11 +45,11 @@
     "selected_by": "engine.json",
     "target_day": "2026-12-04",
     "band": 0.02,
-    "gross": 0.0,
+    "gross": 0.3738,
     "weights": {
       "BTC/USDT": 0.0,
       "ETH/USDT": 0.0,
-      "SOL/USDT": 0.0,
+      "SOL/USDT": 0.3738,
       "BNB/USDT": 0.0,
       "XRP/USDT": 0.0
     }
@@ -61,7 +61,7 @@
       "short": -283.161561
     },
     "fee": {
-      "long": 709.991824,
+      "long": 714.108499,
       "short": 214.69763
     },
     "funding": {
@@ -69,19 +69,19 @@
       "short": -2.365681
     },
     "net": {
-      "long": -2308.433265,
+      "long": -2312.54994,
       "short": -495.49351
     },
-    "rounds": 6581,
+    "rounds": 6582,
     "reconstructed_rounds": 222,
-    "note": "6581회차 중 222회차는 마크 가격이 없던 때라 체결가로 재구성한 값입니다",
-    "unattributed": 145.1045,
+    "note": "6582회차 중 222회차는 마크 가격이 없던 때라 체결가로 재구성한 값입니다",
+    "unattributed": 145.1044,
     "open_positions": {
-      "long": 0,
+      "long": 1,
       "short": 0
     }
   },
-  "cost_paid": 929.9496,
+  "cost_paid": 934.0662,
   "funding_paid": 113.696084,
   "funding_rate_per_8h": 0.0001,
   "max_gross_exposure": 3.0,
@@ -115,12 +115,12 @@
     }
   ],
   "maintenance_margin_rate": 0.05,
-  "margin_ratio": null,
+  "margin_ratio": 2.673417,
   "liquidations": 0,
   "liquidated": null,
   "short_stop_pct": 0.25,
-  "gross_exposure": 0.0,
-  "long_positions": 0,
+  "gross_exposure": 2744.4503,
+  "long_positions": 1,
   "short_positions": 0,
   "long_only_symbols": [
     "BTC/USDT",
@@ -138,10 +138,6 @@
   "rounds": 2000,
   "observed_gap_minutes": null,
   "curve": [
-    {
-      "at": "2026-11-30T14:47:41+09:00",
-      "equity": 7512.5655
-    },
     {
       "at": "2026-11-30T14:59:59+09:00",
       "equity": 7512.5585
@@ -2137,19 +2133,38 @@
     {
       "at": "2026-12-04T20:08:11+09:00",
       "equity": 7341.1777
+    },
+    {
+      "at": "2026-12-04T20:20:21+09:00",
+      "equity": 7337.061
     }
   ],
-  "positions": {},
-  "holdings": [],
+  "positions": {
+    "SOL/USDT": 40.9008979764
+  },
+  "holdings": [
+    {
+      "symbol": "SOL/USDT",
+      "direction": "long",
+      "quantity": 40.9008979764,
+      "avg_cost": 67.1,
+      "last_price": 67.1,
+      "currency": "USDT",
+      "value": 2744.4503,
+      "cost": 2744.4503,
+      "pnl": 0.0,
+      "pnl_pct": 0.0
+    }
+  ],
   "holdings_total": {
     "pnl": 0.0,
-    "counted": 0,
+    "counted": 1,
     "unknown": 0
   },
   "deployed": {
-    "gross": 0.0,
-    "pct": 0.0,
-    "cash": 7341.1777,
+    "gross": 2744.4503,
+    "pct": 37.4053,
+    "cash": 4592.6107,
     "unknown": 0
   },
   "recent_trades": [
@@ -2300,6 +2315,16 @@
       "realized_pnl": 16.8375,
       "avg_cost": 66.59,
       "at": "2026-12-04T20:08:11+09:00"
+    },
+    {
+      "symbol": "SOL/USDT",
+      "side": "buy",
+      "direction": "롱",
+      "notional": 2744.45,
+      "price": 67.1,
+      "cost": 4.1167,
+      "signal": 0.0,
+      "at": "2026-12-04T20:20:21+09:00"
     }
   ],
   "limits": [
@@ -2315,7 +2340,7 @@
     "since": "2026-11-10",
     "approved": "2026-11-10 사장님 — \"트랙들 다시 시작하자\"",
     "start_equity": 8199.8,
-    "return_pct": -10.47,
+    "return_pct": -10.52,
     "operated_return_pct": 0.0,
     "previous": [
       {
@@ -2400,9 +2425,9 @@
   },
   "krw": {
     "rate": 1325.58,
-    "equity": 9731318.0,
+    "equity": 9725861.0,
     "start_cash": 13255800.0,
-    "pnl": -3524482.0,
+    "pnl": -3529939.0,
     "assumed_peg": true,
     "note": "읽기 편하라고 덧붙인 환산입니다 — 이 계좌의 단위는 USDT이고, 시드와 지금 자산을 **같은 환율**로 바꿨으므로 퍼센트 수익률은 USDT 기준과 같습니다. 환율 변동은 이 실험의 성적에 들어가지 않습니다."
   }
