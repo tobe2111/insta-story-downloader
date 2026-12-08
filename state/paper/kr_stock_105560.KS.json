@@ -2,7 +2,7 @@
   "cash": 9368.931055516647,
   "quantity": 0.00307005244817672,
   "avg_price": 168273.25031408793,
-  "last_bar": "2026-12-04 00:00:00",
+  "last_bar": "2026-12-07 00:00:00",
   "history": [
     {
       "date": "2026-08-05",
@@ -3787,11 +3787,62 @@
       "kelly_cap": 0.25,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-07",
+      "price": 149300.0,
+      "weight": 0.0,
+      "held_weight": 0.0466,
+      "fractional_lot": true,
+      "equity": 9827.29,
+      "return_pct": -1.73,
+      "hit_rate": 0.48221343873517786,
+      "hit_n": 253,
+      "hit_lo": 0.4213680298107872,
+      "hit_hi": 0.5435909176494372,
+      "hit_conclusive": false,
+      "live_hit": 0.4305555555555556,
+      "live_hit_n": 72,
+      "live_hit_flat": 1,
+      "hit_flat": 6,
+      "champion": {
+        "model": "gb",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "label": "triple"
+      },
+      "reason": "관망 (현금) — 그라디언트부스팅 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 36% + ml 36% + breakout 28% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 151000.0,
+        "bar": "2026-12-07 00:00:00",
+        "weight": 0.0243,
+        "decided_bar": "2026-12-04 00:00:00"
+      },
+      "fill_cost": 0.0014,
+      "code_sha": "6f8295d6a795",
+      "data_sha256": "1fcc44c4cc34048a48f25be2753f896905e1d594a073fcd669ad75e60b225862",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.5244914348939554,
+      "drift_psi": 0.3186,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
-    "weight": 0.0243,
-    "decided_bar": "2026-12-04 00:00:00"
+    "weight": 0.0,
+    "decided_bar": "2026-12-07 00:00:00"
   },
   "market": "kr_stock",
   "symbol": "105560.KS",
