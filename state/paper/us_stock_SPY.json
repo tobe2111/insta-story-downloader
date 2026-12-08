@@ -2,7 +2,7 @@
   "cash": 7468.487928230175,
   "quantity": 3.2760591667407533,
   "avg_price": 759.4500122070312,
-  "last_bar": "2026-12-07 00:00:00",
+  "last_bar": "2026-12-08 00:00:00",
   "history": [
     {
       "date": "2026-08-04",
@@ -3965,6 +3965,57 @@
       "kelly_cap": 0.25,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-08",
+      "price": 724.3599853515625,
+      "weight": 0.25,
+      "held_weight": 0.2411,
+      "fractional_lot": false,
+      "equity": 9841.53,
+      "return_pct": -1.58,
+      "hit_rate": 0.5380434782608695,
+      "hit_n": 184,
+      "hit_lo": 0.46596449715438937,
+      "hit_hi": 0.6085663841839296,
+      "hit_conclusive": false,
+      "live_hit": 0.4032258064516129,
+      "live_hit_n": 62,
+      "live_hit_flat": 0,
+      "hit_flat": 0,
+      "champion": {
+        "model": "gb",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "calibrate": "isotonic"
+      },
+      "reason": "매수 +25% — 그라디언트부스팅 모델이 내일 상승확률을 약 47%로 추정(기준 55% 초과) · 사이징: 신호 원비중 37% → 변동성 타깃 조절 후 25% · 참고: 전 종목 합산으로 모델이 47%±10%p라 말한 550번의 실제 상승 비율 52% (95% 신뢰구간 48%~56% · 보합 3일 포함 · 봉이 빠진 117번은 제외 · 이 종목 단독 표본은 11번으로 축적 중) · 🏛 의회 운용: ml 39% + bollinger 37% + rebalance_flow 24% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 722.789978,
+        "bar": "2026-12-08 00:00:00",
+        "weight": 0.25,
+        "decided_bar": "2026-12-07 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "127cd10bd856",
+      "data_sha256": "cc40da4917a3aa264a2fab7ee56e79b89fc6f4f202a3ae243320f30272e4bdfa",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.47383860153256707,
+      "drift_psi": 0.2107,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "market": "us_stock",
@@ -3972,6 +4023,6 @@
   "start_cash": 10000.0,
   "pending": {
     "weight": 0.25,
-    "decided_bar": "2026-12-07 00:00:00"
+    "decided_bar": "2026-12-08 00:00:00"
   }
 }
