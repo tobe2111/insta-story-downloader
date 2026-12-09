@@ -133,8 +133,8 @@
       "calibrate": "isotonic"
     },
     "promotions": 0,
-    "last_run_asof": "2026-12-08",
-    "trials_total": 3917,
+    "last_run_asof": "2026-12-09",
+    "trials_total": 3970,
     "parliament": [
       {
         "strategy": "ml",
@@ -145,22 +145,22 @@
           "retrain_every": 20,
           "calibrate": "isotonic"
         },
-        "weight": 0.3919,
-        "alt_weight": 0.1917
+        "weight": 0.3895,
+        "alt_weight": 0.2167
       },
       {
         "strategy": "bollinger",
         "params": {
           "mode": "reversion"
         },
-        "weight": 0.372,
+        "weight": 0.3454,
         "alt_weight": 0.1667
       },
       {
         "strategy": "rebalance_flow",
         "params": {},
-        "weight": 0.2361,
-        "alt_weight": 0.6416
+        "weight": 0.2651,
+        "alt_weight": 0.6166
       }
     ]
   },
@@ -171,8 +171,8 @@
       "exit_day": 3
     },
     "promotions": 0,
-    "last_run_asof": "2026-12-08",
-    "trials_total": 3843,
+    "last_run_asof": "2026-12-09",
+    "trials_total": 3896,
     "parliament": [
       {
         "strategy": "turn_of_month",
@@ -180,8 +180,8 @@
           "entry_day": 25,
           "exit_day": 3
         },
-        "weight": 0.445,
-        "alt_weight": 0.5916
+        "weight": 0.4478,
+        "alt_weight": 0.2917
       },
       {
         "strategy": "ibs",
@@ -189,17 +189,20 @@
           "entry": 0.2,
           "exit": 0.8
         },
-        "weight": 0.3522,
-        "alt_weight": 0.2417
+        "weight": 0.3525,
+        "alt_weight": 0.1667
       },
       {
-        "strategy": "supertrend",
+        "strategy": "ml",
         "params": {
-          "period": 10,
-          "mult": 3.0
+          "model": "gb",
+          "threshold": 0.55,
+          "train_window": 250,
+          "retrain_every": 20,
+          "pool": "universe"
         },
-        "weight": 0.2028,
-        "alt_weight": 0.1667
+        "weight": 0.1997,
+        "alt_weight": 0.5416
       }
     ]
   },
@@ -835,7 +838,7 @@
       "meta": true
     },
     "promotions": 0,
-    "trials_total": 3499,
+    "trials_total": 3552,
     "parliament": [
       {
         "strategy": "ml",
@@ -848,8 +851,8 @@
           "label": "triple",
           "meta": true
         },
-        "weight": 0.4604,
-        "alt_weight": 0.6666
+        "weight": 0.4209,
+        "alt_weight": 0.1667
       },
       {
         "strategy": "ml",
@@ -860,17 +863,26 @@
           "retrain_every": 20,
           "calibrate": "isotonic"
         },
-        "weight": 0.3923,
+        "weight": 0.3615,
         "alt_weight": 0.1667
       },
       {
-        "strategy": "buy_hold",
-        "params": {},
-        "weight": 0.1473,
-        "alt_weight": 0.1667
+        "strategy": "ml",
+        "params": {
+          "model": "gb",
+          "threshold": 0.55,
+          "train_window": 250,
+          "retrain_every": 20,
+          "calibrate": "sigmoid",
+          "label": "cost",
+          "meta": true,
+          "label_cost": 0.0012
+        },
+        "weight": 0.2176,
+        "alt_weight": 0.6666
       }
     ],
-    "last_run_asof": "2026-12-08"
+    "last_run_asof": "2026-12-09"
   },
   "us_stock:SLV": {
     "strategy": "cross_rank",
@@ -879,7 +891,7 @@
       "top_frac": 0.3
     },
     "promotions": 0,
-    "trials_total": 3645,
+    "trials_total": 3698,
     "parliament": [
       {
         "strategy": "cross_rank",
@@ -887,7 +899,7 @@
           "lookback": 20,
           "top_frac": 0.3
         },
-        "weight": 0.3914,
+        "weight": 0.3791,
         "alt_weight": 0.1667
       },
       {
@@ -898,8 +910,8 @@
           "train_window": 250,
           "retrain_every": 20
         },
-        "weight": 0.381,
-        "alt_weight": 0.4917
+        "weight": 0.356,
+        "alt_weight": 0.4667
       },
       {
         "strategy": "ml",
@@ -910,23 +922,23 @@
           "retrain_every": 20,
           "calibrate": "isotonic"
         },
-        "weight": 0.2275,
-        "alt_weight": 0.3417
+        "weight": 0.2649,
+        "alt_weight": 0.3667
       }
     ],
-    "last_run_asof": "2026-12-08"
+    "last_run_asof": "2026-12-09"
   },
   "us_stock:TLT": {
     "strategy": "expiry_week",
     "params": {},
     "promotions": 0,
-    "trials_total": 3269,
+    "trials_total": 3318,
     "parliament": [
       {
         "strategy": "expiry_week",
         "params": {},
-        "weight": 0.4858,
-        "alt_weight": 0.6666
+        "weight": 0.485,
+        "alt_weight": 0.6416
       },
       {
         "strategy": "dual_thrust",
@@ -935,8 +947,8 @@
           "k1": 0.5,
           "k2": 0.5
         },
-        "weight": 0.277,
-        "alt_weight": 0.1667
+        "weight": 0.2782,
+        "alt_weight": 0.1917
       },
       {
         "strategy": "ml",
@@ -948,23 +960,23 @@
           "label": "cost",
           "label_cost": 0.003
         },
-        "weight": 0.2372,
+        "weight": 0.2369,
         "alt_weight": 0.1667
       }
     ],
-    "last_run_asof": "2026-12-08"
+    "last_run_asof": "2026-12-09"
   },
   "us_stock:IEF": {
     "strategy": "fomc_drift",
     "params": {},
     "promotions": 0,
-    "trials_total": 3271,
+    "trials_total": 3320,
     "parliament": [
       {
         "strategy": "fomc_drift",
         "params": {},
-        "weight": 0.3885,
-        "alt_weight": 0.6666
+        "weight": 0.3697,
+        "alt_weight": 0.1667
       },
       {
         "strategy": "ml",
@@ -976,8 +988,8 @@
           "label": "cost",
           "label_cost": 0.003
         },
-        "weight": 0.3358,
-        "alt_weight": 0.1667
+        "weight": 0.3456,
+        "alt_weight": 0.6666
       },
       {
         "strategy": "ma_cross",
@@ -985,11 +997,11 @@
           "fast": 20,
           "slow": 60
         },
-        "weight": 0.2757,
+        "weight": 0.2848,
         "alt_weight": 0.1667
       }
     ],
-    "last_run_asof": "2026-12-08"
+    "last_run_asof": "2026-12-09"
   },
   "us_stock:LQD": {
     "strategy": "ml",
@@ -1001,7 +1013,7 @@
       "calibrate": "sigmoid"
     },
     "promotions": 0,
-    "trials_total": 3285,
+    "trials_total": 3338,
     "parliament": [
       {
         "strategy": "ml",
@@ -1012,22 +1024,30 @@
           "retrain_every": 20,
           "calibrate": "sigmoid"
         },
-        "weight": 1.0
+        "weight": 0.7851,
+        "alt_weight": 0.75
+      },
+      {
+        "strategy": "buy_hold",
+        "params": {},
+        "weight": 0.2149,
+        "alt_weight": 0.25
       }
     ],
-    "last_run_asof": "2026-12-08"
+    "last_run_asof": "2026-12-09"
   },
   "us_stock:TIP": {
-    "strategy": "ml",
-    "params": {
-      "model": "logreg",
-      "threshold": 0.55,
-      "train_window": 250,
-      "retrain_every": 20
-    },
+    "strategy": "expiry_week",
+    "params": {},
     "promotions": 0,
-    "trials_total": 3278,
+    "trials_total": 3331,
     "parliament": [
+      {
+        "strategy": "expiry_week",
+        "params": {},
+        "weight": 0.3638,
+        "alt_weight": 0.5166
+      },
       {
         "strategy": "ml",
         "params": {
@@ -1036,14 +1056,8 @@
           "train_window": 250,
           "retrain_every": 20
         },
-        "weight": 0.3713,
-        "alt_weight": 0.3417
-      },
-      {
-        "strategy": "expiry_week",
-        "params": {},
-        "weight": 0.3648,
-        "alt_weight": 0.4917
+        "weight": 0.3616,
+        "alt_weight": 0.3167
       },
       {
         "strategy": "ml",
@@ -1054,11 +1068,11 @@
           "retrain_every": 20,
           "calibrate": "sigmoid"
         },
-        "weight": 0.2639,
+        "weight": 0.2745,
         "alt_weight": 0.1667
       }
     ],
-    "last_run_asof": "2026-12-08"
+    "last_run_asof": "2026-12-09"
   },
   "us_stock:DBC": {
     "strategy": "psar",
