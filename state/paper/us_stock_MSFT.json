@@ -1,8 +1,8 @@
 {
-  "cash": 9199.300072023034,
-  "quantity": 1.5652319725473487,
-  "avg_price": 483.2261056955349,
-  "last_bar": "2026-12-08 00:00:00",
+  "cash": 7530.06532915364,
+  "quantity": 5.1470544150333195,
+  "avg_price": 471.0645269477573,
+  "last_bar": "2026-12-09 00:00:00",
   "history": [
     {
       "date": "2026-08-05",
@@ -4014,11 +4014,62 @@
       "bar_partial": null,
       "data_source": "yfinance",
       "prob_up_cal": 0.5133
+    },
+    {
+      "date": "2026-12-09",
+      "price": 457.8900146484375,
+      "weight": 0.0526,
+      "held_weight": 0.2384,
+      "fractional_lot": false,
+      "equity": 9886.85,
+      "return_pct": -1.13,
+      "hit_rate": 0.46846846846846846,
+      "hit_n": 111,
+      "hit_lo": 0.3782506952330096,
+      "hit_hi": 0.5607957826983323,
+      "hit_conclusive": false,
+      "live_hit": 0.5211267605633803,
+      "live_hit_n": 71,
+      "live_hit_flat": 0,
+      "hit_flat": 0,
+      "champion": {
+        "model": "gb",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "label": "triple"
+      },
+      "reason": "매수 +5% — 그라디언트부스팅 모델이 내일 상승확률을 약 53%로 추정(기준 55% 초과) · 사이징: 신호 원비중 10% → 변동성 타깃 조절 후 5% · 참고: 전 종목 합산으로 모델이 53%±10%p라 말한 556번의 실제 상승 비율 50% (95% 신뢰구간 46%~54% · 보합 4일 포함 · 봉이 빠진 117번은 제외 · 이 종목 단독 표본은 5번으로 축적 중) · 🏛 의회 운용: ml 45% + rebalance_flow 32% + ml 23% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 465.75,
+        "bar": "2026-12-09 00:00:00",
+        "weight": 0.2416,
+        "decided_bar": "2026-12-08 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "f645cea269fd",
+      "data_sha256": "4a82625a85db390b517102e574c209ec2409c15846a64e2b08135f8c3be8b329",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.5304077885903887,
+      "drift_psi": 0.1248,
+      "drift_grade": "안정",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
-    "weight": 0.2416,
-    "decided_bar": "2026-12-08 00:00:00"
+    "weight": 0.0526,
+    "decided_bar": "2026-12-09 00:00:00"
   },
   "market": "us_stock",
   "symbol": "MSFT",
