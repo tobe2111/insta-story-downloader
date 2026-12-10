@@ -7,8 +7,8 @@
         "slow": 60
       },
       "promotions": 0,
-      "last_run_asof": "2026-12-09",
-      "trials_total": 4827,
+      "last_run_asof": "2026-12-10",
+      "trials_total": 4880,
       "parliament": [
         {
           "strategy": "ma_cross",
@@ -16,25 +16,25 @@
             "fast": 20,
             "slow": 60
           },
-          "weight": 0.6345,
-          "alt_weight": 0.2167
+          "weight": 0.6285,
+          "alt_weight": 0.2417
         },
         {
           "strategy": "rebalance_flow",
           "params": {},
-          "weight": 0.2011,
-          "alt_weight": 0.3417
+          "weight": 0.1933,
+          "alt_weight": 0.3167
         },
         {
           "strategy": "ml",
           "params": {
-            "model": "logreg",
+            "model": "gb",
             "threshold": 0.55,
             "train_window": 250,
             "retrain_every": 20,
-            "calibrate": "sigmoid"
+            "pool": "universe"
           },
-          "weight": 0.1645,
+          "weight": 0.1782,
           "alt_weight": 0.4417
         }
       ]
@@ -47,7 +47,7 @@
       },
       "promoted_at": "2026-08-19",
       "promotions": 1,
-      "trials_total": 4766,
+      "trials_total": 4819,
       "parliament": [
         {
           "strategy": "ma_cross",
@@ -55,15 +55,15 @@
             "fast": 20,
             "slow": 60
           },
-          "weight": 0.6748,
-          "alt_weight": 0.3667
+          "weight": 0.6838,
+          "alt_weight": 0.6416
         },
         {
           "strategy": "bollinger",
           "params": {
             "mode": "squeeze"
           },
-          "weight": 0.1744,
+          "weight": 0.1746,
           "alt_weight": 0.1917
         },
         {
@@ -74,11 +74,11 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.1508,
-          "alt_weight": 0.4417
+          "weight": 0.1416,
+          "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "crypto:SOL/USDT": {
       "strategy": "bollinger",
@@ -86,16 +86,16 @@
         "mode": "squeeze"
       },
       "promotions": 0,
-      "last_run_asof": "2026-12-09",
-      "trials_total": 4493,
+      "last_run_asof": "2026-12-10",
+      "trials_total": 4542,
       "parliament": [
         {
           "strategy": "bollinger",
           "params": {
             "mode": "squeeze"
           },
-          "weight": 0.4839,
-          "alt_weight": 0.2417
+          "weight": 0.5926,
+          "alt_weight": 0.55
         },
         {
           "strategy": "ml",
@@ -107,20 +107,8 @@
             "label": "triple",
             "meta": true
           },
-          "weight": 0.3274,
-          "alt_weight": 0.2167
-        },
-        {
-          "strategy": "ml",
-          "params": {
-            "model": "logreg",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "calibrate": "sigmoid"
-          },
-          "weight": 0.1887,
-          "alt_weight": 0.5416
+          "weight": 0.4074,
+          "alt_weight": 0.45
         }
       ]
     },
@@ -134,8 +122,8 @@
         "calibrate": "isotonic"
       },
       "promotions": 0,
-      "last_run_asof": "2026-12-09",
-      "trials_total": 3970,
+      "last_run_asof": "2026-12-10",
+      "trials_total": 4022,
       "parliament": [
         {
           "strategy": "ml",
@@ -146,22 +134,23 @@
             "retrain_every": 20,
             "calibrate": "isotonic"
           },
-          "weight": 0.3895,
-          "alt_weight": 0.2167
-        },
-        {
-          "strategy": "bollinger",
-          "params": {
-            "mode": "reversion"
-          },
-          "weight": 0.3454,
-          "alt_weight": 0.1667
+          "weight": 0.4414,
+          "alt_weight": 0.1917
         },
         {
           "strategy": "rebalance_flow",
           "params": {},
-          "weight": 0.2651,
-          "alt_weight": 0.6166
+          "weight": 0.334,
+          "alt_weight": 0.6416
+        },
+        {
+          "strategy": "cross_rank",
+          "params": {
+            "lookback": 60,
+            "top_frac": 0.3
+          },
+          "weight": 0.2246,
+          "alt_weight": 0.1667
         }
       ]
     },
@@ -172,8 +161,8 @@
         "exit_day": 3
       },
       "promotions": 0,
-      "last_run_asof": "2026-12-09",
-      "trials_total": 3896,
+      "last_run_asof": "2026-12-10",
+      "trials_total": 3949,
       "parliament": [
         {
           "strategy": "turn_of_month",
@@ -181,8 +170,8 @@
             "entry_day": 25,
             "exit_day": 3
           },
-          "weight": 0.4478,
-          "alt_weight": 0.2917
+          "weight": 0.4537,
+          "alt_weight": 0.6666
         },
         {
           "strategy": "ibs",
@@ -190,20 +179,17 @@
             "entry": 0.2,
             "exit": 0.8
           },
-          "weight": 0.3525,
+          "weight": 0.3485,
           "alt_weight": 0.1667
         },
         {
-          "strategy": "ml",
+          "strategy": "supertrend",
           "params": {
-            "model": "gb",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "pool": "universe"
+            "period": 10,
+            "mult": 3.0
           },
-          "weight": 0.1997,
-          "alt_weight": 0.5416
+          "weight": 0.1978,
+          "alt_weight": 0.1667
         }
       ]
     },
@@ -211,13 +197,13 @@
       "strategy": "rebalance_flow",
       "params": {},
       "promotions": 0,
-      "last_run_asof": "2026-12-09",
-      "trials_total": 3341,
+      "last_run_asof": "2026-12-10",
+      "trials_total": 3390,
       "parliament": [
         {
           "strategy": "rebalance_flow",
           "params": {},
-          "weight": 0.4453,
+          "weight": 0.4391,
           "alt_weight": 0.6666
         },
         {
@@ -226,7 +212,7 @@
             "lookback": 20,
             "top_frac": 0.3
           },
-          "weight": 0.298,
+          "weight": 0.303,
           "alt_weight": 0.1667
         },
         {
@@ -237,7 +223,7 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.2567,
+          "weight": 0.2579,
           "alt_weight": 0.1667
         }
       ]
@@ -321,7 +307,7 @@
         "slow": 60
       },
       "promotions": 0,
-      "trials_total": 4772,
+      "trials_total": 4825,
       "parliament": [
         {
           "strategy": "ma_cross",
@@ -329,7 +315,7 @@
             "fast": 20,
             "slow": 60
           },
-          "weight": 0.6203,
+          "weight": 0.6087,
           "alt_weight": 0.6666
         },
         {
@@ -338,7 +324,7 @@
             "lookback": 60,
             "top_frac": 0.3
           },
-          "weight": 0.3112,
+          "weight": 0.3266,
           "alt_weight": 0.1667
         },
         {
@@ -351,22 +337,22 @@
             "label": "triple",
             "meta": true
           },
-          "weight": 0.0685,
+          "weight": 0.0648,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "crypto:XRP/USDT": {
       "strategy": "psar",
       "params": {},
       "promotions": 0,
-      "trials_total": 4621,
+      "trials_total": 4670,
       "parliament": [
         {
           "strategy": "psar",
           "params": {},
-          "weight": 0.527,
+          "weight": 0.5309,
           "alt_weight": 0.625
         },
         {
@@ -375,11 +361,11 @@
             "window": 55,
             "exit_window": 20
           },
-          "weight": 0.473,
+          "weight": 0.4691,
           "alt_weight": 0.375
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:MSFT": {
       "strategy": "ml",
@@ -391,7 +377,7 @@
         "label": "triple"
       },
       "promotions": 0,
-      "trials_total": 3231,
+      "trials_total": 3284,
       "parliament": [
         {
           "strategy": "ml",
@@ -402,14 +388,14 @@
             "retrain_every": 20,
             "label": "triple"
           },
-          "weight": 0.4452,
-          "alt_weight": 0.3917
+          "weight": 0.4301,
+          "alt_weight": 0.2917
         },
         {
           "strategy": "rebalance_flow",
           "params": {},
-          "weight": 0.309,
-          "alt_weight": 0.4417
+          "weight": 0.3012,
+          "alt_weight": 0.3667
         },
         {
           "strategy": "ml",
@@ -421,11 +407,11 @@
             "label": "cost",
             "label_cost": 0.0012
           },
-          "weight": 0.2458,
-          "alt_weight": 0.1667
+          "weight": 0.2687,
+          "alt_weight": 0.3417
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:AAPL": {
       "strategy": "bollinger",
@@ -433,20 +419,20 @@
         "mode": "reversion"
       },
       "promotions": 0,
-      "trials_total": 3316,
+      "trials_total": 3365,
       "parliament": [
         {
           "strategy": "bollinger",
           "params": {
             "mode": "reversion"
           },
-          "weight": 0.5869,
+          "weight": 0.5902,
           "alt_weight": 0.4917
         },
         {
           "strategy": "expiry_week",
           "params": {},
-          "weight": 0.2198,
+          "weight": 0.2234,
           "alt_weight": 0.3417
         },
         {
@@ -455,11 +441,11 @@
             "entry_window": 20,
             "exit_window": 10
           },
-          "weight": 0.1933,
+          "weight": 0.1864,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:AMZN": {
       "strategy": "ml",
@@ -650,7 +636,7 @@
         "sample_weight": "decay"
       },
       "promotions": 0,
-      "trials_total": 3338,
+      "trials_total": 3391,
       "parliament": [
         {
           "strategy": "ml",
@@ -661,16 +647,16 @@
             "retrain_every": 20,
             "sample_weight": "decay"
           },
-          "weight": 0.5339,
-          "alt_weight": 0.6666
+          "weight": 0.4935,
+          "alt_weight": 0.1667
         },
         {
           "strategy": "bollinger",
           "params": {
             "mode": "reversion"
           },
-          "weight": 0.2525,
-          "alt_weight": 0.1667
+          "weight": 0.2755,
+          "alt_weight": 0.6666
         },
         {
           "strategy": "ml",
@@ -683,46 +669,29 @@
             "label": "cost",
             "label_cost": 0.003
           },
-          "weight": 0.2137,
+          "weight": 0.2311,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "kr_stock:005380.KS": {
-      "strategy": "ml",
+      "strategy": "turn_of_month",
       "params": {
-        "model": "logreg",
-        "threshold": 0.55,
-        "train_window": 250,
-        "retrain_every": 20,
-        "label": "triple",
-        "meta": true
+        "entry_day": 25,
+        "exit_day": 3
       },
       "promotions": 0,
-      "trials_total": 3337,
+      "trials_total": 3390,
       "parliament": [
-        {
-          "strategy": "ml",
-          "params": {
-            "model": "logreg",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "label": "triple",
-            "meta": true
-          },
-          "weight": 0.3961,
-          "alt_weight": 0.1667
-        },
         {
           "strategy": "turn_of_month",
           "params": {
             "entry_day": 25,
             "exit_day": 3
           },
-          "weight": 0.3664,
-          "alt_weight": 0.6666
+          "weight": 0.5658,
+          "alt_weight": 0.75
         },
         {
           "strategy": "cross_rank",
@@ -730,11 +699,11 @@
             "lookback": 20,
             "top_frac": 0.3
           },
-          "weight": 0.2375,
-          "alt_weight": 0.1667
+          "weight": 0.4342,
+          "alt_weight": 0.25
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "kr_stock:051910.KS": {
       "strategy": "turn_of_month",
@@ -743,7 +712,7 @@
         "exit_day": 3
       },
       "promotions": 0,
-      "trials_total": 3341,
+      "trials_total": 3394,
       "parliament": [
         {
           "strategy": "turn_of_month",
@@ -751,8 +720,8 @@
             "entry_day": 25,
             "exit_day": 3
           },
-          "weight": 0.5376,
-          "alt_weight": 0.4417
+          "weight": 0.5124,
+          "alt_weight": 0.2667
         },
         {
           "strategy": "ml",
@@ -764,20 +733,22 @@
             "label": "cost",
             "label_cost": 0.003
           },
-          "weight": 0.2791,
-          "alt_weight": 0.3917
+          "weight": 0.3001,
+          "alt_weight": 0.2167
         },
         {
-          "strategy": "ibs",
+          "strategy": "ml",
           "params": {
-            "entry": 0.2,
-            "exit": 0.8
+            "model": "vote",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20
           },
-          "weight": 0.1833,
-          "alt_weight": 0.1667
+          "weight": 0.1875,
+          "alt_weight": 0.5166
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "kr_stock:105560.KS": {
       "strategy": "ml",
@@ -789,7 +760,7 @@
         "label": "triple"
       },
       "promotions": 0,
-      "trials_total": 3029,
+      "trials_total": 3082,
       "parliament": [
         {
           "strategy": "ml",
@@ -800,8 +771,17 @@
             "retrain_every": 20,
             "label": "triple"
           },
-          "weight": 0.3614,
-          "alt_weight": 0.6666
+          "weight": 0.4419,
+          "alt_weight": 0.3167
+        },
+        {
+          "strategy": "breakout",
+          "params": {
+            "window": 55,
+            "exit_window": 20
+          },
+          "weight": 0.3299,
+          "alt_weight": 0.1667
         },
         {
           "strategy": "ml",
@@ -810,22 +790,14 @@
             "threshold": 0.55,
             "train_window": 250,
             "retrain_every": 20,
-            "sizing": "binary"
+            "label": "triple",
+            "meta": true
           },
-          "weight": 0.3454,
-          "alt_weight": 0.1667
-        },
-        {
-          "strategy": "breakout",
-          "params": {
-            "window": 55,
-            "exit_window": 20
-          },
-          "weight": 0.2932,
-          "alt_weight": 0.1667
+          "weight": 0.2282,
+          "alt_weight": 0.5166
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:GLD": {
       "strategy": "ml",
@@ -839,7 +811,7 @@
         "meta": true
       },
       "promotions": 0,
-      "trials_total": 3552,
+      "trials_total": 3605,
       "parliament": [
         {
           "strategy": "ml",
@@ -852,8 +824,8 @@
             "label": "triple",
             "meta": true
           },
-          "weight": 0.4209,
-          "alt_weight": 0.1667
+          "weight": 0.5489,
+          "alt_weight": 0.75
         },
         {
           "strategy": "ml",
@@ -864,26 +836,11 @@
             "retrain_every": 20,
             "calibrate": "isotonic"
           },
-          "weight": 0.3615,
-          "alt_weight": 0.1667
-        },
-        {
-          "strategy": "ml",
-          "params": {
-            "model": "gb",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "calibrate": "sigmoid",
-            "label": "cost",
-            "meta": true,
-            "label_cost": 0.0012
-          },
-          "weight": 0.2176,
-          "alt_weight": 0.6666
+          "weight": 0.4511,
+          "alt_weight": 0.25
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:SLV": {
       "strategy": "cross_rank",
@@ -892,7 +849,7 @@
         "top_frac": 0.3
       },
       "promotions": 0,
-      "trials_total": 3698,
+      "trials_total": 3751,
       "parliament": [
         {
           "strategy": "cross_rank",
@@ -900,7 +857,7 @@
             "lookback": 20,
             "top_frac": 0.3
           },
-          "weight": 0.3791,
+          "weight": 0.379,
           "alt_weight": 0.1667
         },
         {
@@ -911,8 +868,8 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.356,
-          "alt_weight": 0.4667
+          "weight": 0.3452,
+          "alt_weight": 0.2917
         },
         {
           "strategy": "ml",
@@ -923,23 +880,23 @@
             "retrain_every": 20,
             "calibrate": "isotonic"
           },
-          "weight": 0.2649,
-          "alt_weight": 0.3667
+          "weight": 0.2758,
+          "alt_weight": 0.5416
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:TLT": {
       "strategy": "expiry_week",
       "params": {},
       "promotions": 0,
-      "trials_total": 3318,
+      "trials_total": 3367,
       "parliament": [
         {
           "strategy": "expiry_week",
           "params": {},
-          "weight": 0.485,
-          "alt_weight": 0.6416
+          "weight": 0.488,
+          "alt_weight": 0.6166
         },
         {
           "strategy": "dual_thrust",
@@ -948,8 +905,8 @@
             "k1": 0.5,
             "k2": 0.5
           },
-          "weight": 0.2782,
-          "alt_weight": 0.1917
+          "weight": 0.2841,
+          "alt_weight": 0.2167
         },
         {
           "strategy": "ml",
@@ -961,22 +918,22 @@
             "label": "cost",
             "label_cost": 0.003
           },
-          "weight": 0.2369,
+          "weight": 0.228,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:IEF": {
       "strategy": "fomc_drift",
       "params": {},
       "promotions": 0,
-      "trials_total": 3320,
+      "trials_total": 3369,
       "parliament": [
         {
           "strategy": "fomc_drift",
           "params": {},
-          "weight": 0.3697,
+          "weight": 0.3532,
           "alt_weight": 0.1667
         },
         {
@@ -989,8 +946,8 @@
             "label": "cost",
             "label_cost": 0.003
           },
-          "weight": 0.3456,
-          "alt_weight": 0.6666
+          "weight": 0.3509,
+          "alt_weight": 0.5916
         },
         {
           "strategy": "ma_cross",
@@ -998,11 +955,11 @@
             "fast": 20,
             "slow": 60
           },
-          "weight": 0.2848,
-          "alt_weight": 0.1667
+          "weight": 0.2959,
+          "alt_weight": 0.2417
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:LQD": {
       "strategy": "ml",
@@ -1014,7 +971,7 @@
         "calibrate": "sigmoid"
       },
       "promotions": 0,
-      "trials_total": 3338,
+      "trials_total": 3391,
       "parliament": [
         {
           "strategy": "ml",
@@ -1025,30 +982,41 @@
             "retrain_every": 20,
             "calibrate": "sigmoid"
           },
-          "weight": 0.7851,
-          "alt_weight": 0.75
+          "weight": 0.5916,
+          "alt_weight": 0.6666
         },
         {
           "strategy": "buy_hold",
           "params": {},
-          "weight": 0.2149,
-          "alt_weight": 0.25
+          "weight": 0.2065,
+          "alt_weight": 0.1667
+        },
+        {
+          "strategy": "ml",
+          "params": {
+            "model": "gb",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "calibrate": "sigmoid"
+          },
+          "weight": 0.2019,
+          "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:TIP": {
-      "strategy": "expiry_week",
-      "params": {},
+      "strategy": "ml",
+      "params": {
+        "model": "logreg",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20
+      },
       "promotions": 0,
-      "trials_total": 3331,
+      "trials_total": 3380,
       "parliament": [
-        {
-          "strategy": "expiry_week",
-          "params": {},
-          "weight": 0.3638,
-          "alt_weight": 0.5166
-        },
         {
           "strategy": "ml",
           "params": {
@@ -1057,34 +1025,37 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.3616,
+          "weight": 0.3876,
+          "alt_weight": 0.5166
+        },
+        {
+          "strategy": "expiry_week",
+          "params": {},
+          "weight": 0.3873,
           "alt_weight": 0.3167
         },
         {
-          "strategy": "ml",
+          "strategy": "cross_rank",
           "params": {
-            "model": "logreg",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "calibrate": "sigmoid"
+            "lookback": 20,
+            "top_frac": 0.3
           },
-          "weight": 0.2745,
+          "weight": 0.2251,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:DBC": {
       "strategy": "psar",
       "params": {},
       "promotions": 0,
-      "trials_total": 2830,
+      "trials_total": 2879,
       "parliament": [
         {
           "strategy": "psar",
           "params": {},
-          "weight": 0.6834,
+          "weight": 0.6705,
           "alt_weight": 0.6666
         },
         {
@@ -1096,7 +1067,7 @@
             "retrain_every": 20,
             "sizing": "binary"
           },
-          "weight": 0.2134,
+          "weight": 0.2208,
           "alt_weight": 0.1667
         },
         {
@@ -1105,11 +1076,11 @@
             "fast": 20,
             "slow": 60
           },
-          "weight": 0.1032,
+          "weight": 0.1087,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:XLE": {
       "strategy": "supertrend",
@@ -1118,7 +1089,7 @@
         "mult": 3.0
       },
       "promotions": 0,
-      "trials_total": 3020,
+      "trials_total": 3073,
       "parliament": [
         {
           "strategy": "supertrend",
@@ -1126,8 +1097,8 @@
             "period": 10,
             "mult": 3.0
           },
-          "weight": 0.4594,
-          "alt_weight": 0.2917
+          "weight": 0.4535,
+          "alt_weight": 0.6666
         },
         {
           "strategy": "breakout",
@@ -1135,7 +1106,7 @@
             "window": 55,
             "exit_window": 20
           },
-          "weight": 0.3244,
+          "weight": 0.3202,
           "alt_weight": 0.1667
         },
         {
@@ -1146,11 +1117,11 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.2162,
-          "alt_weight": 0.5416
+          "weight": 0.2262,
+          "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:XLU": {
       "strategy": "ml",
@@ -1164,7 +1135,7 @@
         "sizing": "binary"
       },
       "promotions": 0,
-      "trials_total": 3020,
+      "trials_total": 3073,
       "parliament": [
         {
           "strategy": "ml",
@@ -1177,7 +1148,7 @@
             "meta": true,
             "sizing": "binary"
           },
-          "weight": 0.3785,
+          "weight": 0.3604,
           "alt_weight": 0.1667
         },
         {
@@ -1192,17 +1163,17 @@
             "sizing": "binary",
             "calibrate": "sigmoid"
           },
-          "weight": 0.3266,
+          "weight": 0.3348,
           "alt_weight": 0.3667
         },
         {
           "strategy": "rebalance_flow",
           "params": {},
-          "weight": 0.2949,
+          "weight": 0.3049,
           "alt_weight": 0.4667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:XLP": {
       "strategy": "turtle",
@@ -1211,7 +1182,7 @@
         "exit_window": 10
       },
       "promotions": 0,
-      "trials_total": 2875,
+      "trials_total": 2928,
       "parliament": [
         {
           "strategy": "turtle",
@@ -1219,28 +1190,25 @@
             "entry_window": 20,
             "exit_window": 10
           },
-          "weight": 0.4456,
-          "alt_weight": 0.3917
+          "weight": 0.4269,
+          "alt_weight": 0.3667
         },
         {
           "strategy": "bollinger",
           "params": {
             "mode": "reversion"
           },
-          "weight": 0.346,
-          "alt_weight": 0.4417
+          "weight": 0.3735,
+          "alt_weight": 0.4667
         },
         {
-          "strategy": "ma_cross",
-          "params": {
-            "fast": 20,
-            "slow": 60
-          },
-          "weight": 0.2084,
+          "strategy": "expiry_week",
+          "params": {},
+          "weight": 0.1995,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:VNQ": {
       "strategy": "ml",
@@ -1252,7 +1220,7 @@
         "label": "triple"
       },
       "promotions": 0,
-      "trials_total": 3121,
+      "trials_total": 3174,
       "parliament": [
         {
           "strategy": "ml",
@@ -1263,46 +1231,40 @@
             "retrain_every": 20,
             "label": "triple"
           },
-          "weight": 0.5188,
-          "alt_weight": 0.5416
+          "weight": 0.5221,
+          "alt_weight": 0.5666
         },
         {
           "strategy": "rebalance_flow",
           "params": {},
-          "weight": 0.2729,
-          "alt_weight": 0.2917
+          "weight": 0.2767,
+          "alt_weight": 0.2667
         },
         {
-          "strategy": "dual_thrust",
+          "strategy": "breakout",
           "params": {
-            "window": 4,
-            "k1": 0.5,
-            "k2": 0.5
+            "window": 55,
+            "exit_window": 20
           },
-          "weight": 0.2083,
+          "weight": 0.2012,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:UUP": {
-      "strategy": "ma_cross",
+      "strategy": "ml",
       "params": {
-        "fast": 20,
-        "slow": 60
+        "model": "logreg",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "label": "triple",
+        "meta": true
       },
       "promotions": 0,
-      "trials_total": 3060,
+      "trials_total": 3113,
       "parliament": [
-        {
-          "strategy": "ma_cross",
-          "params": {
-            "fast": 20,
-            "slow": 60
-          },
-          "weight": 0.3469,
-          "alt_weight": 0.1667
-        },
         {
           "strategy": "ml",
           "params": {
@@ -1313,31 +1275,40 @@
             "label": "triple",
             "meta": true
           },
-          "weight": 0.3455,
+          "weight": 0.3553,
           "alt_weight": 0.6416
+        },
+        {
+          "strategy": "ma_cross",
+          "params": {
+            "fast": 20,
+            "slow": 60
+          },
+          "weight": 0.3442,
+          "alt_weight": 0.1667
         },
         {
           "strategy": "ml",
           "params": {
             "label": "triple"
           },
-          "weight": 0.3075,
+          "weight": 0.3005,
           "alt_weight": 0.1917
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:EWJ": {
       "strategy": "fomc_drift",
       "params": {},
       "promotions": 0,
-      "trials_total": 3058,
+      "trials_total": 3107,
       "parliament": [
         {
           "strategy": "fomc_drift",
           "params": {},
-          "weight": 0.4451,
-          "alt_weight": 0.5416
+          "weight": 0.4391,
+          "alt_weight": 0.2417
         },
         {
           "strategy": "ml",
@@ -1347,45 +1318,35 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.3102,
+          "weight": 0.3282,
           "alt_weight": 0.1667
         },
         {
           "strategy": "ml",
           "params": {
-            "model": "logreg",
+            "model": "gb",
             "threshold": 0.55,
             "train_window": 250,
             "retrain_every": 20,
-            "label": "triple",
-            "meta": true
+            "pool": "universe"
           },
-          "weight": 0.2447,
-          "alt_weight": 0.2917
+          "weight": 0.2326,
+          "alt_weight": 0.5916
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:VGK": {
       "strategy": "fomc_drift",
       "params": {},
       "promotions": 0,
-      "trials_total": 3121,
+      "trials_total": 3170,
       "parliament": [
         {
           "strategy": "fomc_drift",
           "params": {},
-          "weight": 0.3477,
-          "alt_weight": 0.4917
-        },
-        {
-          "strategy": "cross_rank",
-          "params": {
-            "lookback": 20,
-            "top_frac": 0.3
-          },
-          "weight": 0.3266,
-          "alt_weight": 0.1667
+          "weight": 0.341,
+          "alt_weight": 0.4417
         },
         {
           "strategy": "ml",
@@ -1395,11 +1356,20 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.3258,
-          "alt_weight": 0.3417
+          "weight": 0.337,
+          "alt_weight": 0.3917
+        },
+        {
+          "strategy": "cross_rank",
+          "params": {
+            "lookback": 20,
+            "top_frac": 0.3
+          },
+          "weight": 0.322,
+          "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:EEM": {
       "strategy": "ml",
@@ -1412,7 +1382,7 @@
         "label_cost": 0.0012
       },
       "promotions": 0,
-      "trials_total": 3177,
+      "trials_total": 3230,
       "parliament": [
         {
           "strategy": "ml",
@@ -1424,7 +1394,7 @@
             "label": "cost",
             "label_cost": 0.0012
           },
-          "weight": 0.3707,
+          "weight": 0.3615,
           "alt_weight": 0.1667
         },
         {
@@ -1437,8 +1407,8 @@
             "label": "cost",
             "label_cost": 0.0012
           },
-          "weight": 0.3479,
-          "alt_weight": 0.5666
+          "weight": 0.3554,
+          "alt_weight": 0.6666
         },
         {
           "strategy": "ml",
@@ -1451,34 +1421,21 @@
             "label_cost": 0.0012,
             "meta": true
           },
-          "weight": 0.2815,
-          "alt_weight": 0.2667
+          "weight": 0.2831,
+          "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:GOOGL": {
-      "strategy": "connors_rsi2",
+      "strategy": "turn_of_month",
       "params": {
-        "rsi_period": 2,
-        "entry": 10.0,
-        "exit_ma": 5,
-        "trend_window": 200
+        "entry_day": 25,
+        "exit_day": 3
       },
       "promotions": 0,
-      "trials_total": 3019,
+      "trials_total": 3072,
       "parliament": [
-        {
-          "strategy": "connors_rsi2",
-          "params": {
-            "rsi_period": 2,
-            "entry": 10.0,
-            "exit_ma": 5,
-            "trend_window": 200
-          },
-          "weight": 0.3798,
-          "alt_weight": 0.4167
-        },
         {
           "strategy": "turn_of_month",
           "params": {
@@ -1489,6 +1446,17 @@
           "alt_weight": 0.2167
         },
         {
+          "strategy": "connors_rsi2",
+          "params": {
+            "rsi_period": 2,
+            "entry": 10.0,
+            "exit_ma": 5,
+            "trend_window": 200
+          },
+          "weight": 0.3742,
+          "alt_weight": 0.4667
+        },
+        {
           "strategy": "ml",
           "params": {
             "model": "logreg",
@@ -1496,11 +1464,11 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.2429,
-          "alt_weight": 0.3667
+          "weight": 0.2484,
+          "alt_weight": 0.3167
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "us_stock:GOOG": {
       "strategy": "ml",
@@ -1513,7 +1481,7 @@
         "label": "triple"
       },
       "promotions": 0,
-      "trials_total": 3385,
+      "trials_total": 3438,
       "parliament": [
         {
           "strategy": "ml",
@@ -1525,8 +1493,8 @@
             "pool": "universe",
             "label": "triple"
           },
-          "weight": 0.4462,
-          "alt_weight": 0.4667
+          "weight": 0.4229,
+          "alt_weight": 0.4417
         },
         {
           "strategy": "ml",
@@ -1538,7 +1506,7 @@
             "pool": "universe",
             "sample_weight": "decay"
           },
-          "weight": 0.3531,
+          "weight": 0.3334,
           "alt_weight": 0.1667
         },
         {
@@ -1552,11 +1520,11 @@
             "label": "triple",
             "sample_weight": "decay"
           },
-          "weight": 0.2008,
-          "alt_weight": 0.3667
+          "weight": 0.2438,
+          "alt_weight": 0.3917
         }
       ],
-      "last_run_asof": "2026-12-09"
+      "last_run_asof": "2026-12-10"
     },
     "kr_stock:133690.KS": {
       "strategy": "ichimoku",
@@ -233209,8 +233177,8 @@
     },
     "us_stock:AAPL": {
       "start_cash": 10000.0,
-      "equity": 10060.83,
-      "return_pct": 0.61,
+      "equity": 10026.04,
+      "return_pct": 0.26,
       "mdd_pct": -1.22,
       "history": [
         {
@@ -237449,13 +237417,60 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 341.42999267578125,
+          "weight": 0.25,
+          "held_weight": 0.1093,
+          "fractional_lot": false,
+          "equity": 10026.04,
+          "return_pct": 0.26,
+          "hit_rate": 0.5300859598853869,
+          "hit_n": 349,
+          "hit_lo": 0.477680055887294,
+          "hit_hi": 0.5818367357835295,
+          "hit_conclusive": false,
+          "live_hit": 0.5,
+          "live_hit_n": 62,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {
+            "mode": "reversion"
+          },
+          "reason": "매수 +25% — bollinger 전략 신호에 따름 · 🏛 의회 운용: bollinger 59% + expiry_week 22% + turtle 19% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 348.200012,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.1565,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "a5ad7892d6f17bc7b9950e94f893bb37a0ec66e2f20315fab2d9bfd209ed63fa",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.2078,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:AMZN": {
       "start_cash": 10000.0,
-      "equity": 10245.13,
-      "return_pct": 2.45,
+      "equity": 10169.51,
+      "return_pct": 1.7,
       "mdd_pct": -3.02,
       "history": [
         {
@@ -241810,14 +241825,67 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 249.88999938964844,
+          "weight": 0.1681,
+          "held_weight": 0.2426,
+          "fractional_lot": false,
+          "equity": 10169.51,
+          "return_pct": 1.7,
+          "hit_rate": 0.46,
+          "hit_n": 100,
+          "hit_lo": 0.36560643853331865,
+          "hit_hi": 0.5573531460647615,
+          "hit_conclusive": false,
+          "live_hit": 0.453125,
+          "live_hit_n": 64,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {
+            "model": "logreg",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "sizing": "binary",
+            "label": "cost",
+            "label_cost": 0.003
+          },
+          "reason": "매수 +17% — 로지스틱회귀 모델이 내일 상승확률을 약 50%로 추정(기준 55% 초과) · 사이징: 신호 원비중 33% → 변동성 타깃 조절 후 17% · 참고: 이 종목에서 모델이 50%±10%p라 말한 최근 41번의 실제 상승 비율 51% (95% 신뢰구간 36%~66% · 봉이 빠진 3번은 제외) · 🏛 의회 운용: ml 46% + ml 33% + ml 21% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 254.779999,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.2308,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "41ca9c2d8912338875580cc71573b668726b0953ce18d752456535af559d0567",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.5015645194248819,
+          "drift_psi": 0.209,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:DBC": {
       "start_cash": 10000.0,
-      "equity": 10081.54,
-      "return_pct": 0.82,
-      "mdd_pct": -3.2,
+      "equity": 10045.86,
+      "return_pct": 0.46,
+      "mdd_pct": -3.25,
       "history": [
         {
           "date": "2026-08-21",
@@ -245182,6 +245250,51 @@
           "fill_cost": 0.0006,
           "code_sha": "f645cea269fd",
           "data_sha256": "cd43d480969ff1aaf8b4f3474032c4d6559fd739cd824ddfac60bdf1543b033e",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.3609,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 29.309999465942383,
+          "weight": 0.0,
+          "held_weight": 0.2479,
+          "fractional_lot": false,
+          "equity": 10045.86,
+          "return_pct": 0.46,
+          "hit_rate": 0.5508474576271186,
+          "hit_n": 354,
+          "hit_lo": 0.4987612051539327,
+          "hit_hi": 0.6018419667522961,
+          "hit_conclusive": false,
+          "live_hit": 0.49122807017543857,
+          "live_hit_n": 57,
+          "live_hit_flat": 1,
+          "hit_flat": 4,
+          "champion": {},
+          "reason": "관망 (현금) — psar 전략 신호에 따름 · 🏛 의회 운용: psar 67% + ml 22% + ma_cross 11% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 29.65,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.25,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "210479a0806e2581fadbbc5b8c27ac924e4caca59dcdd9ba74091d383052ce9b",
           "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
           "prob_up": null,
@@ -249039,13 +249152,65 @@
           "bar_partial": null,
           "data_source": "yfinance",
           "prob_up_cal": 0.5043
+        },
+        {
+          "date": "2026-12-10",
+          "price": 57.0,
+          "weight": 0.0,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 9723.86,
+          "return_pct": -2.76,
+          "hit_rate": 0.5132743362831859,
+          "hit_n": 113,
+          "hit_lo": 0.4222063746832804,
+          "hit_hi": 0.6034694120228243,
+          "hit_conclusive": false,
+          "live_hit": 0.4444444444444444,
+          "live_hit_n": 63,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {
+            "model": "gb",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "label": "cost",
+            "label_cost": 0.0012
+          },
+          "reason": "관망 (현금) — 그라디언트부스팅 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 36% + ml 36% + ml 28% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 58.27,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "b0658f22e28de2646fb3fd71fce0e1973fc21fdfd0a612b6e2155a5ec3e7e15c",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.45865071341336117,
+          "drift_psi": 0.2738,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:EWJ": {
       "start_cash": 10000.0,
-      "equity": 9952.97,
-      "return_pct": -0.47,
+      "equity": 9927.12,
+      "return_pct": -0.73,
       "mdd_pct": -3.23,
       "history": [
         {
@@ -252648,13 +252813,58 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 87.11000061035156,
+          "weight": 0.0181,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 9927.12,
+          "return_pct": -0.73,
+          "hit_rate": 0.4864864864864865,
+          "hit_n": 111,
+          "hit_lo": 0.39552234608017617,
+          "hit_hi": 0.578354715890399,
+          "hit_conclusive": false,
+          "live_hit": 0.45901639344262296,
+          "live_hit_n": 61,
+          "live_hit_flat": 2,
+          "hit_flat": 3,
+          "champion": {},
+          "reason": "관망 (현금) — fomc_drift 전략 신호에 따름 · 🏛 의회 운용: fomc_drift 44% + ml 33% + ml 23% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 89.239998,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "5155e3bc485cdf194338313dc1287b27cb22e59b984e7efd48517695357188e9",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.1229,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:GLD": {
       "start_cash": 10000.0,
-      "equity": 10021.08,
-      "return_pct": 0.21,
+      "equity": 10009.16,
+      "return_pct": 0.09,
       "mdd_pct": -0.4,
       "history": [
         {
@@ -256286,13 +256496,66 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 338.1400146484375,
+          "weight": 0.0,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 10009.16,
+          "return_pct": 0.09,
+          "hit_rate": 0.5288461538461539,
+          "hit_n": 104,
+          "hit_lo": 0.4336003819768207,
+          "hit_hi": 0.6220367747419223,
+          "hit_conclusive": false,
+          "live_hit": 0.4782608695652174,
+          "live_hit_n": 46,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {
+            "model": "logreg",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "calibrate": "sigmoid",
+            "label": "triple",
+            "meta": true
+          },
+          "reason": "관망 (현금) — 로지스틱회귀 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 55% + ml 45% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 346.670013,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "7f180982d9e13eafb8a8238d149b3e39968806745b3378c5171202b4528d3ff4",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.3675,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:GOOG": {
       "start_cash": 10000.0,
-      "equity": 9769.3,
-      "return_pct": -2.31,
+      "equity": 9748.34,
+      "return_pct": -2.52,
       "mdd_pct": -3.51,
       "history": [
         {
@@ -260227,6 +260490,59 @@
           "accounting": "next_open_v2",
           "prob_up": 0.6314649082369517,
           "drift_psi": 0.1611,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance",
+          "prob_up_cal": 0.4424
+        },
+        {
+          "date": "2026-12-10",
+          "price": 268.3399963378906,
+          "weight": 0.04,
+          "held_weight": 0.08,
+          "fractional_lot": false,
+          "equity": 9748.34,
+          "return_pct": -2.52,
+          "hit_rate": 0.5104166666666666,
+          "hit_n": 96,
+          "hit_lo": 0.41195862420919654,
+          "hit_hi": 0.6080731060515364,
+          "hit_conclusive": false,
+          "live_hit": 0.4406779661016949,
+          "live_hit_n": 59,
+          "live_hit_flat": 0,
+          "hit_flat": 1,
+          "champion": {
+            "model": "gb",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "pool": "universe",
+            "label": "triple"
+          },
+          "reason": "소액 매수 +4.0% — 그라디언트부스팅·풀링(전 종목 합산 학습) 모델이 내일 상승확률을 약 64%로 추정(기준 55% 초과) · 최근 변동성이 커서 위험 조절이 비중을 낮게 잡음 · 사이징: 신호 원비중 8% → 변동성 타깃 조절 후 4% · 참고: 전 종목 합산으로 모델이 64%±10%p라 말한 396번의 실제 상승 비율 47% (95% 신뢰구간 42%~52% · 보합 5일 포함 · 봉이 빠진 117번은 제외 · 이 종목 단독 표본은 16번으로 축적 중) · 🏛 의회 운용: ml 42% + ml 33% + ml 24% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 275.38501,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.082,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "d5d0de2c458e02fbed8cca533ebd0705d3946704d515801fd253fa9645d8d3ad",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.6386941102223107,
+          "drift_psi": 0.1748,
           "drift_grade": "안정",
           "drift_ref": {
             "p50": 0.1904,
@@ -264238,13 +264554,61 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 271.9800109863281,
+          "weight": 0.0,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 10075.21,
+          "return_pct": 0.75,
+          "hit_rate": 0.4976303317535545,
+          "hit_n": 211,
+          "hit_lo": 0.43081336224933364,
+          "hit_hi": 0.5645320457163489,
+          "hit_conclusive": false,
+          "live_hit": 0.5161290322580645,
+          "live_hit_n": 62,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {
+            "entry_day": 25,
+            "exit_day": 3
+          },
+          "reason": "관망 (현금) — turn_of_month 전략 신호에 따름 · 🏛 의회 운용: turn_of_month 38% + connors_rsi2 37% + ml 25% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 279.424988,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "83e1d4058078e9cbbc98aff3269177078aa13cf72a8eb8920b17c9c42729d92c",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.2391,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:IEF": {
       "start_cash": 10000.0,
-      "equity": 9910.03,
-      "return_pct": -0.9,
+      "equity": 9932.02,
+      "return_pct": -0.68,
       "mdd_pct": -1.8,
       "history": [
         {
@@ -268020,13 +268384,58 @@
           "kelly_cap": null,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 91.5199966430664,
+          "weight": 0.8877,
+          "held_weight": 0.8548,
+          "fractional_lot": false,
+          "equity": 9932.02,
+          "return_pct": -0.68,
+          "hit_rate": 0.47577092511013214,
+          "hit_n": 227,
+          "hit_lo": 0.4117472673738426,
+          "hit_hi": 0.5406010095398506,
+          "hit_conclusive": false,
+          "live_hit": 0.2777777777777778,
+          "live_hit_n": 18,
+          "live_hit_flat": 1,
+          "hit_flat": 3,
+          "champion": {},
+          "reason": "매수 +89% — fomc_drift 전략 신호에 따름 · 🏛 의회 운용: fomc_drift 35% + ml 35% + ma_cross 30% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 91.18,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.8543,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "96bde0b637bf4249fa9820ac1b15f6ea17cef8b9a4e511dded513924dfde7fdf",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.5634,
+          "drift_grade": "드리프트",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": null,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:LQD": {
       "start_cash": 10000.0,
-      "equity": 9846.59,
-      "return_pct": -1.53,
+      "equity": 9850.13,
+      "return_pct": -1.5,
       "mdd_pct": -2.02,
       "history": [
         {
@@ -271845,6 +272254,57 @@
           "kelly_cap": null,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 103.75,
+          "weight": 0.6195,
+          "held_weight": 0.6448,
+          "fractional_lot": false,
+          "equity": 9850.13,
+          "return_pct": -1.5,
+          "hit_rate": 0.5166240409207161,
+          "hit_n": 391,
+          "hit_lo": 0.4671702583559122,
+          "hit_hi": 0.5657543372287476,
+          "hit_conclusive": false,
+          "live_hit": 0.43478260869565216,
+          "live_hit_n": 23,
+          "live_hit_flat": 1,
+          "hit_flat": 8,
+          "champion": {
+            "model": "logreg",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "calibrate": "sigmoid"
+          },
+          "reason": "매수 +62% — 로지스틱회귀 모델이 내일 상승확률을 약 52%로 추정(기준 55% 초과) · 사이징: 신호 원비중 21% → 변동성 타깃 조절 후 62% · 참고: 이 종목에서 모델이 52%±10%p라 말한 최근 59번의 실제 상승 비율 49% (95% 신뢰구간 37%~62% · 보합 1일 포함 · 봉이 빠진 3번은 제외) · 🏛 의회 운용: ml 59% + buy_hold 21% + ml 20% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 103.629997,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.6447,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "e8d332969900720442a82577ee294e0ef5f864d8ae6dfebace12eccffdcd8e6b",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.5224745880712368,
+          "drift_psi": 0.1844,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": null,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
@@ -272129,9 +272589,9 @@
     },
     "us_stock:MSFT": {
       "start_cash": 10000.0,
-      "equity": 9886.85,
-      "return_pct": -1.13,
-      "mdd_pct": -4.89,
+      "equity": 9849.2,
+      "return_pct": -1.51,
+      "mdd_pct": -5.12,
       "history": [
         {
           "date": "2026-08-05",
@@ -276182,6 +276642,57 @@
           "accounting": "next_open_v2",
           "prob_up": 0.5304077885903887,
           "drift_psi": 0.1248,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 441.6000061035156,
+          "weight": 0.08,
+          "held_weight": 0.0513,
+          "fractional_lot": false,
+          "equity": 9849.2,
+          "return_pct": -1.51,
+          "hit_rate": 0.47368421052631576,
+          "hit_n": 114,
+          "hit_lo": 0.384386213899234,
+          "hit_hi": 0.5646979804769455,
+          "hit_conclusive": false,
+          "live_hit": 0.5138888888888888,
+          "live_hit_n": 72,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {
+            "model": "gb",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "label": "triple"
+          },
+          "reason": "매수 +8% — 그라디언트부스팅 모델이 내일 상승확률을 약 53%로 추정(기준 55% 초과) · 사이징: 신호 원비중 15% → 변동성 타깃 조절 후 8% · 참고: 전 종목 합산으로 모델이 53%±10%p라 말한 563번의 실제 상승 비율 50% (95% 신뢰구간 46%~54% · 보합 4일 포함 · 봉이 빠진 117번은 제외 · 이 종목 단독 표본은 5번으로 축적 중) · 🏛 의회 운용: ml 43% + rebalance_flow 30% + ml 27% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 453.412994,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0526,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "7c1b54255623f9f00e693cc5516a3abc4a58ef43fd6d0ebf6ea800cf0dbc8041",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.5280790282923675,
+          "drift_psi": 0.136,
           "drift_grade": "안정",
           "drift_ref": {
             "p50": 0.1904,
@@ -280434,13 +280945,58 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 125.56999969482422,
+          "weight": 0.0,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 9484.33,
+          "return_pct": -5.16,
+          "hit_rate": 0.4883720930232558,
+          "hit_n": 215,
+          "hit_lo": 0.4223475891841583,
+          "hit_hi": 0.5548048352177835,
+          "hit_conclusive": false,
+          "live_hit": 0.4,
+          "live_hit_n": 60,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {},
+          "reason": "관망 (현금) — rebalance_flow 전략 신호에 따름 · 🏛 의회 운용: rebalance_flow 44% + cross_rank 30% + ml 26% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 130.770004,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "355059c6d4f4cfd1377bc0bb7319c3640f7c17a853481c885aa4003108923b6d",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.4795,
+          "drift_grade": "드리프트",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:QQQ": {
       "start_cash": 10000.0,
-      "equity": 9689.1,
-      "return_pct": -3.11,
+      "equity": 9662.67,
+      "return_pct": -3.37,
       "mdd_pct": -6.07,
       "history": [
         {
@@ -284577,6 +285133,54 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 632.5999755859375,
+          "weight": 0.2174,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 9662.67,
+          "return_pct": -3.37,
+          "hit_rate": 0.5613496932515337,
+          "hit_n": 326,
+          "hit_lo": 0.5070779518044629,
+          "hit_hi": 0.6141923791665244,
+          "hit_conclusive": true,
+          "live_hit": 0.47540983606557374,
+          "live_hit_n": 61,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {
+            "entry_day": 25,
+            "exit_day": 3
+          },
+          "reason": "매수 +22% — turn_of_month 전략 신호에 따름 · 🏛 의회 운용: turn_of_month 45% + ibs 35% + supertrend 20% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 646.866028,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "c31d569b109d90af4f8be21f4a6519a3d09fb3c6648a521731a2f5d1377b4e88",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.1448,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
@@ -288425,13 +289029,61 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 39.27000045776367,
+          "weight": 0.0,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 10004.65,
+          "return_pct": 0.05,
+          "hit_rate": 0.5643153526970954,
+          "hit_n": 241,
+          "hit_lo": 0.501188181553344,
+          "hit_hi": 0.6254242895300014,
+          "hit_conclusive": true,
+          "live_hit": 0.4807692307692308,
+          "live_hit_n": 52,
+          "live_hit_flat": 0,
+          "hit_flat": 1,
+          "champion": {
+            "lookback": 20,
+            "top_frac": 0.3
+          },
+          "reason": "관망 (현금) — cross_rank 전략 신호에 따름 · 🏛 의회 운용: cross_rank 38% + ml 35% + ml 28% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 40.93,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "9133405d550c6b0cbc04578b71982901f2503142986f992e6f0da794297f4732",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.2134,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:SPY": {
       "start_cash": 10000.0,
-      "equity": 9842.81,
-      "return_pct": -1.57,
+      "equity": 9773.2,
+      "return_pct": -2.27,
       "mdd_pct": -3.4,
       "history": [
         {
@@ -292497,6 +293149,57 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 703.5,
+          "weight": 0.0003,
+          "held_weight": 0.2358,
+          "fractional_lot": false,
+          "equity": 9773.2,
+          "return_pct": -2.27,
+          "hit_rate": 0.5106382978723404,
+          "hit_n": 94,
+          "hit_lo": 0.41116709806344404,
+          "hit_hi": 0.6092741048604655,
+          "hit_conclusive": false,
+          "live_hit": 0.421875,
+          "live_hit_n": 64,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {
+            "model": "gb",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "calibrate": "isotonic"
+          },
+          "reason": "소액 매수 +0.0% — 그라디언트부스팅 모델이 내일 상승확률을 약 55%로 추정(기준 55% 초과) · 최근 변동성이 커서 위험 조절이 비중을 낮게 잡음 · 참고: 전 종목 합산으로 모델이 55%±10%p라 말한 539번의 실제 상승 비율 49% (95% 신뢰구간 45%~53% · 보합 4일 포함 · 봉이 빠진 117번은 제외 · 이 종목 단독 표본은 12번으로 축적 중) · 🏛 의회 운용: ml 44% + rebalance_flow 33% + cross_rank 22% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 717.960022,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.25,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "016fa9d24893e09c753f6ea875c9d2166055e51e3c4afc16cc1bef9afd08a010",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.5503303983506065,
+          "drift_psi": 0.2053,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
@@ -296296,6 +296999,57 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 104.94999694824219,
+          "weight": 0.25,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 9872.08,
+          "return_pct": -1.28,
+          "hit_rate": 0.5448717948717948,
+          "hit_n": 156,
+          "hit_lo": 0.4665844188811496,
+          "hit_hi": 0.6210022919625855,
+          "hit_conclusive": false,
+          "live_hit": 0.3870967741935484,
+          "live_hit_n": 31,
+          "live_hit_flat": 2,
+          "hit_flat": 7,
+          "champion": {
+            "model": "logreg",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20
+          },
+          "reason": "매수 +25% — 로지스틱회귀 모델이 내일 상승확률을 약 16%로 추정(기준 55% 초과) · 사이징: 신호 원비중 23% → 변동성 타깃 조절 후 25% · 참고: 전 종목 합산으로 모델이 16%±10%p라 말한 224번의 실제 상승 비율 50% (95% 신뢰구간 44%~56% · 보합 1일 포함 · 봉이 빠진 117번은 제외 · 이 종목 단독 표본은 11번으로 축적 중) · 🏛 의회 운용: ml 39% + expiry_week 39% + cross_rank 23% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 104.779999,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "a6beab26dc216de786da7088b76f03ed75944cadefa678e24965daf23f1cd634",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.1619011761447687,
+          "drift_psi": 0.2196,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance",
+          "prob_up_cal": 0.5128
         }
       ]
     },
@@ -299935,6 +300689,51 @@
           "prob_up": null,
           "drift_psi": 1.0251,
           "drift_grade": "심한 드리프트",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 81.55000305175781,
+          "weight": 0.0,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 10075.99,
+          "return_pct": 0.76,
+          "hit_rate": 0.552,
+          "hit_n": 250,
+          "hit_lo": 0.4900316768037911,
+          "hit_hi": 0.6123944030822481,
+          "hit_conclusive": false,
+          "live_hit": 0.5102040816326531,
+          "live_hit_n": 49,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {},
+          "reason": "관망 (현금) — expiry_week 전략 신호에 따름 · 🏛 의회 운용: expiry_week 49% + dual_thrust 28% + ml 23% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 81.129997,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "89866305afc944c2297b6aeda62697122c47c20ef25c67d73ff52d8a63497502",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.4773,
+          "drift_grade": "드리프트",
           "drift_ref": {
             "p50": 0.1904,
             "p95": 0.4432,
@@ -303931,9 +304730,9 @@
     },
     "us_stock:VGK": {
       "start_cash": 10000.0,
-      "equity": 9594.43,
-      "return_pct": -4.06,
-      "mdd_pct": -4.31,
+      "equity": 9563.58,
+      "return_pct": -4.36,
+      "mdd_pct": -4.41,
       "history": [
         {
           "date": "2026-08-21",
@@ -307595,13 +308394,58 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 84.16999816894531,
+          "weight": 0.0802,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 9563.58,
+          "return_pct": -4.36,
+          "hit_rate": 0.4806201550387597,
+          "hit_n": 129,
+          "hit_lo": 0.3962152136207532,
+          "hit_hi": 0.5661459744408179,
+          "hit_conclusive": false,
+          "live_hit": 0.3333333333333333,
+          "live_hit_n": 30,
+          "live_hit_flat": 1,
+          "hit_flat": 0,
+          "champion": {},
+          "reason": "매수 +8% — fomc_drift 전략 신호에 따름 · 🏛 의회 운용: fomc_drift 34% + ml 34% + cross_rank 32% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 86.150002,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "634004056095edd191d86dc36dd450a7e207aa8b750cbd7f09b4ace9c8e33c53",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.1574,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:VNQ": {
       "start_cash": 10000.0,
-      "equity": 9964.24,
-      "return_pct": -0.36,
+      "equity": 9918.46,
+      "return_pct": -0.82,
       "mdd_pct": -3.19,
       "history": [
         {
@@ -311472,6 +312316,58 @@
           "bar_partial": null,
           "data_source": "yfinance",
           "prob_up_cal": 0.4865
+        },
+        {
+          "date": "2026-12-10",
+          "price": 94.43000030517578,
+          "weight": 0.25,
+          "held_weight": 0.2356,
+          "fractional_lot": false,
+          "equity": 9918.46,
+          "return_pct": -0.82,
+          "hit_rate": 0.4766355140186916,
+          "hit_n": 214,
+          "hit_lo": 0.4107206937462206,
+          "hit_hi": 0.5433743918572638,
+          "hit_conclusive": false,
+          "live_hit": 0.45161290322580644,
+          "live_hit_n": 62,
+          "live_hit_flat": 0,
+          "hit_flat": 2,
+          "champion": {
+            "model": "gb",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "label": "triple"
+          },
+          "reason": "매수 +25% — 그라디언트부스팅 모델이 내일 상승확률을 약 77%로 추정(기준 55% 초과) · 참고: 이 종목에서 모델이 77%±10%p라 말한 최근 29번의 실제 상승 비율 41% (95% 신뢰구간 26%~59% · 봉이 빠진 3번은 제외) · 🏛 의회 운용: ml 52% + rebalance_flow 28% + breakout 20% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 95.919998,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.2387,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "33b86ca06e6e7adad4e9367125746a202e41542cefe68da2d3903096e9da562d",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.765047821336119,
+          "drift_psi": 0.2417,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance",
+          "prob_up_cal": 0.4891
         }
       ]
     },
@@ -315204,13 +316100,61 @@
           "kelly_cap": 0.25,
           "bar_partial": null,
           "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 61.790000915527344,
+          "weight": 0.0097,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 9926.26,
+          "return_pct": -0.74,
+          "hit_rate": 0.5467128027681661,
+          "hit_n": 289,
+          "hit_lo": 0.4890794952642159,
+          "hit_hi": 0.6031205200341572,
+          "hit_conclusive": false,
+          "live_hit": 0.5671641791044776,
+          "live_hit_n": 67,
+          "live_hit_flat": 0,
+          "hit_flat": 1,
+          "champion": {
+            "period": 10,
+            "mult": 3.0
+          },
+          "reason": "관망 (현금) — supertrend 전략 신호에 따름 · 🏛 의회 운용: supertrend 45% + breakout 32% + ml 23% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 62.68,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "92dc232bd52d777e95d61b20becb686a6be506d5ad04583a749de5771a87267b",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.2698,
+          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
         }
       ]
     },
     "us_stock:XLP": {
       "start_cash": 10000.0,
-      "equity": 9989.1,
-      "return_pct": -0.11,
+      "equity": 9945.47,
+      "return_pct": -0.55,
       "mdd_pct": -1.57,
       "history": [
         {
@@ -318923,6 +319867,54 @@
           "accounting": "next_open_v2",
           "prob_up": null,
           "drift_psi": 0.1023,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance"
+        },
+        {
+          "date": "2026-12-10",
+          "price": 89.91000366210938,
+          "weight": 0.25,
+          "held_weight": 0.2665,
+          "fractional_lot": false,
+          "equity": 9945.47,
+          "return_pct": -0.55,
+          "hit_rate": 0.521311475409836,
+          "hit_n": 305,
+          "hit_lo": 0.46533188705533945,
+          "hit_hi": 0.5767608880112317,
+          "hit_conclusive": false,
+          "live_hit": 0.5454545454545454,
+          "live_hit_n": 55,
+          "live_hit_flat": 0,
+          "hit_flat": 3,
+          "champion": {
+            "entry_window": 20,
+            "exit_window": 10
+          },
+          "reason": "매수 +25% — turtle 전략 신호에 따름 · 🏛 의회 운용: turtle 43% + bollinger 37% + expiry_week 20% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 90.559998,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.25,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "6513ab753f27ff8773a6017568b31e52b0ac3b98846df1b728917da0b822d42e",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.1198,
           "drift_grade": "안정",
           "drift_ref": {
             "p50": 0.1904,
@@ -322833,6 +323825,60 @@
           "bar_partial": null,
           "data_source": "yfinance",
           "prob_up_cal": 0.4909
+        },
+        {
+          "date": "2026-12-10",
+          "price": 42.880001068115234,
+          "weight": 0.25,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 10102.57,
+          "return_pct": 1.03,
+          "hit_rate": 0.5416666666666666,
+          "hit_n": 48,
+          "hit_lo": 0.4029083309494732,
+          "hit_hi": 0.6742497814544648,
+          "hit_conclusive": false,
+          "live_hit": 0.5384615384615384,
+          "live_hit_n": 39,
+          "live_hit_flat": 1,
+          "hit_flat": 0,
+          "champion": {
+            "model": "logreg",
+            "threshold": 0.6,
+            "train_window": 250,
+            "retrain_every": 20,
+            "label": "triple",
+            "meta": true,
+            "sizing": "binary"
+          },
+          "reason": "매수 +25% — 로지스틱회귀 모델이 내일 상승확률을 약 8%로 추정(기준 60% 초과) · 사이징: 신호 원비중 33% → 변동성 타깃 조절 후 25% · 참고: 전 종목 합산으로 모델이 8%±10%p라 말한 207번의 실제 상승 비율 49% (95% 신뢰구간 43%~56% · 보합 2일 포함 · 봉이 빠진 117번은 제외 · 이 종목 단독 표본은 8번으로 축적 중) · 🏛 의회 운용: ml 36% + ml 33% + rebalance_flow 30% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": {
+            "price": 43.400002,
+            "bar": "2026-12-10 00:00:00",
+            "weight": 0.0,
+            "decided_bar": "2026-12-09 00:00:00"
+          },
+          "fill_cost": 0.0006,
+          "code_sha": "bc223dd5e6e1",
+          "data_sha256": "6bcc911fe9baad37df34801fb426b8d53e9d3b097f9b7b41592f6dbc4a159234",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.081086386485969,
+          "drift_psi": 0.1553,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": null,
+          "data_source": "yfinance",
+          "prob_up_cal": 0.4911
         }
       ]
     }
@@ -322840,316 +323886,6 @@
   "updated": "2026-12-10",
   "swaps": [],
   "retrain_recent": [
-    {
-      "asof": "2026-12-06",
-      "night": "2026-12-06",
-      "key": "crypto:ETH/USDT",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4607
-    },
-    {
-      "asof": "2026-12-06",
-      "night": "2026-12-06",
-      "key": "crypto:SOL/USDT",
-      "promoted": false,
-      "n_candidates": 48,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4346
-    },
-    {
-      "asof": "2026-12-06",
-      "night": "2026-12-06",
-      "key": "crypto:BNB/USDT",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4613
-    },
-    {
-      "asof": "2026-12-06",
-      "night": "2026-12-06",
-      "key": "crypto:XRP/USDT",
-      "promoted": false,
-      "n_candidates": 51,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 4474
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-07",
-      "key": "crypto:BTC/USDT",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4721
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-07",
-      "key": "crypto:ETH/USDT",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4660
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-07",
-      "key": "crypto:SOL/USDT",
-      "promoted": false,
-      "n_candidates": 48,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4395
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-07",
-      "key": "crypto:BNB/USDT",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4666
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-07",
-      "key": "crypto:XRP/USDT",
-      "promoted": false,
-      "n_candidates": 48,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4523
-    },
-    {
-      "asof": "2026-12-08",
-      "night": "2026-12-08",
-      "key": "crypto:BTC/USDT",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4774
-    },
-    {
-      "asof": "2026-12-08",
-      "night": "2026-12-08",
-      "key": "crypto:ETH/USDT",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4713
-    },
-    {
-      "asof": "2026-12-08",
-      "night": "2026-12-08",
-      "key": "crypto:SOL/USDT",
-      "promoted": false,
-      "n_candidates": 48,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4444
-    },
-    {
-      "asof": "2026-12-08",
-      "night": "2026-12-08",
-      "key": "crypto:BNB/USDT",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4719
-    },
-    {
-      "asof": "2026-12-08",
-      "night": "2026-12-08",
-      "key": "crypto:XRP/USDT",
-      "promoted": false,
-      "n_candidates": 48,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4572
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:SPY",
-      "promoted": false,
-      "n_candidates": 48,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 3868
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:QQQ",
-      "promoted": false,
-      "n_candidates": 51,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3790
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:GLD",
-      "promoted": false,
-      "n_candidates": 45,
-      "vacuous": false,
-      "inert": 3,
-      "trials_total": 3447
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:SLV",
-      "promoted": false,
-      "n_candidates": 51,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3592
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:TLT",
-      "promoted": false,
-      "n_candidates": 47,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3220
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:IEF",
-      "promoted": false,
-      "n_candidates": 47,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3222
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:LQD",
-      "promoted": false,
-      "n_candidates": 50,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3232
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:TIP",
-      "promoted": false,
-      "n_candidates": 51,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3225
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:DBC",
-      "promoted": false,
-      "n_candidates": 47,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 2732
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:XLE",
-      "promoted": false,
-      "n_candidates": 51,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 2914
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:XLU",
-      "promoted": false,
-      "n_candidates": 45,
-      "vacuous": false,
-      "inert": 4,
-      "trials_total": 2914
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:XLP",
-      "promoted": false,
-      "n_candidates": 51,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 2769
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:VNQ",
-      "promoted": false,
-      "n_candidates": 50,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3015
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:UUP",
-      "promoted": false,
-      "n_candidates": 50,
-      "vacuous": false,
-      "inert": 2,
-      "trials_total": 2954
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:EWJ",
-      "promoted": false,
-      "n_candidates": 47,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 2960
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:VGK",
-      "promoted": false,
-      "n_candidates": 51,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3019
-    },
-    {
-      "asof": "2026-12-07",
-      "night": "2026-12-08",
-      "key": "us_stock:EEM",
-      "promoted": false,
-      "n_candidates": 49,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3071
-    },
     {
       "asof": "2026-12-07",
       "night": "2026-12-08",
@@ -324039,6 +324775,316 @@
       "vacuous": false,
       "inert": 1,
       "trials_total": 3270
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-10",
+      "key": "kr_stock:035420.KS",
+      "promoted": false,
+      "n_candidates": 50,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3391
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-10",
+      "key": "kr_stock:005380.KS",
+      "promoted": false,
+      "n_candidates": 47,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 3390
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-10",
+      "key": "kr_stock:051910.KS",
+      "promoted": false,
+      "n_candidates": 52,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 3394
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-10",
+      "key": "kr_stock:105560.KS",
+      "promoted": false,
+      "n_candidates": 48,
+      "vacuous": false,
+      "inert": 3,
+      "trials_total": 3082
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-10",
+      "key": "crypto:BTC/USDT",
+      "promoted": false,
+      "n_candidates": 52,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 4880
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-10",
+      "key": "crypto:ETH/USDT",
+      "promoted": false,
+      "n_candidates": 52,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 4819
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-10",
+      "key": "crypto:SOL/USDT",
+      "promoted": false,
+      "n_candidates": 48,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 4542
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-10",
+      "key": "crypto:BNB/USDT",
+      "promoted": false,
+      "n_candidates": 52,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 4825
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-10",
+      "key": "crypto:XRP/USDT",
+      "promoted": false,
+      "n_candidates": 48,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 4670
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:SPY",
+      "promoted": false,
+      "n_candidates": 48,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 4022
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:QQQ",
+      "promoted": false,
+      "n_candidates": 51,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3949
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:GLD",
+      "promoted": false,
+      "n_candidates": 47,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3605
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:SLV",
+      "promoted": false,
+      "n_candidates": 52,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 3751
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:TLT",
+      "promoted": false,
+      "n_candidates": 47,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3367
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:IEF",
+      "promoted": false,
+      "n_candidates": 46,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 3369
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:LQD",
+      "promoted": false,
+      "n_candidates": 50,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3391
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:TIP",
+      "promoted": false,
+      "n_candidates": 46,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 3380
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:DBC",
+      "promoted": false,
+      "n_candidates": 47,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 2879
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:XLE",
+      "promoted": false,
+      "n_candidates": 51,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3073
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:XLU",
+      "promoted": false,
+      "n_candidates": 46,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 3073
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:XLP",
+      "promoted": false,
+      "n_candidates": 51,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 2928
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:VNQ",
+      "promoted": false,
+      "n_candidates": 49,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 3174
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:UUP",
+      "promoted": false,
+      "n_candidates": 50,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 3113
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:EWJ",
+      "promoted": false,
+      "n_candidates": 47,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3107
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:VGK",
+      "promoted": false,
+      "n_candidates": 47,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3170
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:EEM",
+      "promoted": false,
+      "n_candidates": 50,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3230
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:AAPL",
+      "promoted": false,
+      "n_candidates": 48,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 3365
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:MSFT",
+      "promoted": false,
+      "n_candidates": 48,
+      "vacuous": false,
+      "inert": 3,
+      "trials_total": 3284
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:NVDA",
+      "promoted": false,
+      "n_candidates": 48,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 3390
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:GOOGL",
+      "promoted": false,
+      "n_candidates": 52,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 3072
+    },
+    {
+      "asof": "2026-12-10",
+      "night": "2026-12-11",
+      "key": "us_stock:GOOG",
+      "promoted": false,
+      "n_candidates": 47,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 3438
     }
   ],
   "live_url": null,
@@ -324056,14 +325102,14 @@
           {
             "bench": "us_stock:QQQ",
             "bench_name": "나스닥100(QQQ)",
-            "n": 78,
-            "beta": 0.055,
-            "corr": 0.214,
-            "alpha_bp": -5.35,
-            "t": -1.03,
+            "n": 79,
+            "beta": 0.051,
+            "corr": 0.201,
+            "alpha_bp": -4.96,
+            "t": -0.96,
             "significant": false,
             "from": "2026-08-14",
-            "to": "2026-12-09"
+            "to": "2026-12-10"
           },
           {
             "bench": "kr_stock:069500.KS",
@@ -324095,19 +325141,19 @@
         "track": "intraday_us",
         "label": "미국주식 장중",
         "calendar": "America/New_York",
-        "days": 80,
+        "days": 81,
         "vs": [
           {
             "bench": "us_stock:QQQ",
             "bench_name": "나스닥100(QQQ)",
-            "n": 76,
-            "beta": 0.124,
-            "corr": 0.84,
-            "alpha_bp": -1.31,
-            "t": -0.77,
+            "n": 77,
+            "beta": 0.121,
+            "corr": 0.832,
+            "alpha_bp": -0.98,
+            "t": -0.57,
             "significant": false,
             "from": "2026-08-20",
-            "to": "2026-12-09"
+            "to": "2026-12-10"
           }
         ]
       },
@@ -324115,24 +325161,24 @@
         "track": "intraday",
         "label": "코인 장중",
         "calendar": "UTC",
-        "days": 19,
+        "days": 18,
         "vs": [
           {
             "bench": "crypto:BTC/USDT",
             "bench_name": "비트코인",
-            "n": 18,
-            "beta": -0.002,
-            "corr": -0.023,
-            "alpha_bp": -21.02,
-            "t": -1.87,
+            "n": 17,
+            "beta": -0.004,
+            "corr": -0.035,
+            "alpha_bp": -22.5,
+            "t": -1.85,
             "significant": false,
-            "from": "2026-11-23",
+            "from": "2026-11-24",
             "to": "2026-12-10"
           },
           {
             "bench": "us_stock:QQQ",
             "bench_name": "나스닥100(QQQ)",
-            "n": 11,
+            "n": 12,
             "short": true
           }
         ]
@@ -324141,18 +325187,18 @@
         "track": "futures",
         "label": "코인 선물",
         "calendar": "UTC",
-        "days": 6,
+        "days": 5,
         "vs": [
           {
             "bench": "crypto:BTC/USDT",
             "bench_name": "비트코인",
-            "n": 5,
+            "n": 4,
             "short": true
           },
           {
             "bench": "us_stock:QQQ",
             "bench_name": "나스닥100(QQQ)",
-            "n": 2,
+            "n": 3,
             "short": true
           }
         ]
@@ -325595,7 +326641,7 @@
     },
     "history_points": 48,
     "strength_pct": 15,
-    "strength_why": "앞선다는 증거가 약하다(t=-2.75 < 1.35 또는 차이≤0) — 중립 유지.",
+    "strength_why": "앞선다는 증거가 약하다(t=-2.77 < 1.35 또는 차이≤0) — 중립 유지.",
     "uses": [
       {
         "where": "미국주식 ML 모델",
@@ -325728,8 +326774,8 @@
   "breadth": {
     "all": {
       "n": 42,
-      "effective_n": 9.11,
-      "mean_corr": 0.088,
+      "effective_n": 9.08,
+      "mean_corr": 0.0884,
       "pairs": 780
     },
     "crypto": {
@@ -325746,8 +326792,8 @@
     },
     "us_stock": {
       "n": 25,
-      "effective_n": 4.85,
-      "mean_corr": 0.1731,
+      "effective_n": 4.59,
+      "mean_corr": 0.1855,
       "pairs": 253
     },
     "note": "종목 수가 아니라 **정보의 양**입니다. 같이 움직이는 종목은 여러 개라도 한 개 몫이라, 실효 표본이 종목 수보다 훨씬 작을 수 있습니다. 자산군을 늘리는 이유가 이것입니다. 상관은 구간마다 변하므로 이 숫자는 지금 표본에서의 값이고 미래 보장이 아닙니다."
@@ -325773,7 +326819,7 @@
     "pairs": {
       "cadence:1h-15m": {
         "state": "표본 부족",
-        "n": 17,
+        "n": 18,
         "min_days": 20,
         "reason": "최소 20일 관찰 전에는 판정하지 않습니다",
         "experiment": "cadence_ladder",
@@ -325781,19 +326827,19 @@
       },
       "cadence:1h-5m": {
         "state": "표본 부족",
-        "n": 17,
+        "n": 18,
         "min_days": 20,
         "reason": "최소 20일 관찰 전에는 판정하지 않습니다",
         "experiment": "cadence_ladder",
         "comparisons": 3
       },
       "cadence:15m-5m": {
-        "state": "조기 판정: 열세",
+        "state": "진행 중",
         "n": 35,
-        "sum": -0.08268675,
-        "boundary": 0.08102155,
-        "mean_daily_pct": -0.23625,
-        "progress": 1.0,
+        "sum": -0.07509796,
+        "boundary": 0.07851082,
+        "mean_daily_pct": -0.21457,
+        "progress": 0.9565,
         "alpha": 0.016666666666666666,
         "rho": 30.0,
         "experiment": "cadence_ladder",
@@ -325801,7 +326847,7 @@
       },
       "limit_shadow:market-limit": {
         "state": "표본 부족",
-        "n": 17,
+        "n": 18,
         "min_days": 20,
         "reason": "최소 20일 관찰 전에는 판정하지 않습니다",
         "experiment": "limit_shadow",
@@ -325809,26 +326855,26 @@
         "adoption_hold": {
           "rule": "미체결율 20% 초과면 채택 보류 — 체결 안 되는 이득은 이득이 아닙니다",
           "unfilled_pct": 79.4,
-          "filled": 239,
-          "unfilled": 920,
+          "filled": 241,
+          "unfilled": 928,
           "held": true
         }
       },
       "us_limit_shadow:market-limit": {
         "state": "진행 중",
-        "n": 83,
-        "sum": -0.00443142,
-        "boundary": 0.03266644,
-        "mean_daily_pct": -0.00534,
-        "progress": 0.1357,
+        "n": 84,
+        "sum": -0.00455682,
+        "boundary": 0.03263283,
+        "mean_daily_pct": -0.00542,
+        "progress": 0.1396,
         "alpha": 0.05,
         "rho": 30.0,
         "experiment": "us_limit_shadow",
         "comparisons": 1,
         "adoption_hold": {
           "rule": "미체결율 20% 초과면 채택 보류 — 체결 안 되는 이득은 이득이 아닙니다",
-          "unfilled_pct": 2.1,
-          "filled": 331,
+          "unfilled_pct": 2.0,
+          "filled": 343,
           "unfilled": 7,
           "held": false
         }
@@ -325954,11 +327000,11 @@
       },
       "us_cadence:1h-15m": {
         "state": "진행 중",
-        "n": 83,
-        "sum": 0.0128076,
-        "boundary": 0.05359422,
-        "mean_daily_pct": 0.01543,
-        "progress": 0.239,
+        "n": 84,
+        "sum": 0.01451885,
+        "boundary": 0.0538222,
+        "mean_daily_pct": 0.01728,
+        "progress": 0.2698,
         "alpha": 0.016666666666666666,
         "rho": 30.0,
         "experiment": "intraday_us",
@@ -326418,8 +327464,8 @@
   },
   "audition_gap": {
     "measured": true,
-    "nights": 115,
-    "latest_night": "2026-12-10",
+    "nights": 116,
+    "latest_night": "2026-12-11",
     "roster": 40,
     "threshold": 5,
     "worst": 1,
@@ -326432,81 +327478,82 @@
     "items": [
       {
         "cat": "증시",
-        "title": "코스피, 장중 오름폭 축소...코스닥, 한때 하락 전환 - YTN",
-        "source": "YTN",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE8tVUswVk5QOHNmblBkV2dKMXJZSkpmTXFYTmdXXzl2S3YySlUtaFJ5Rng2bFVuWUk0TE9oUi0tR3dGVGNoUExQUktrQkF2blZTYTcwV1NIaU4xVkM5VHhMZ0NEMWh3TnRrNWpWSDVqSQ?oc=5",
-        "time": "Thu, 10 Dec 2026 03:47:00 GMT"
-      },
-      {
-        "cat": "증시",
-        "title": "[증시-마감] 코스피, 美 금리인상에도 1%대 상승…5,351.09 마감 - 연합인포맥스",
-        "source": "연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE05cmZaNDJhTkhENFFUR0NCVUxEa085Q19EREJQSWIxNldKd0pxMVFsRTQySTFoRWd4dXNGR2lwYXEtRXNGZlNySlV0X1BtTDBCdHhFVHBfcU1EYTN2TlE0cXdCdXdiQnoxdFRFano1R3Q?oc=5",
-        "time": "Thu, 10 Dec 2026 07:12:01 GMT"
-      },
-      {
-        "cat": "증시",
-        "title": "[포토] 반도체주 반등에 코스피 상승 마감 - 전자신문",
-        "source": "전자신문",
-        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFAzM3pJUHpkemdpOHNlNDdPclFLSEZ5T0tQMUw0TjRzYnRqS3ExMkY4M2lnM09OU0lXZEIxd2tzV1F4QmZGMTN4S0lFM1lxQQ?oc=5",
-        "time": "Thu, 10 Dec 2026 07:40:13 GMT"
-      },
-      {
-        "cat": "증시",
-        "title": "자본시장대전환위, 여당과 증시 개혁 입법 협력 논의 - 연합뉴스",
+        "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락…다우 3.1%↓ - 연합뉴스",
         "source": "연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xNHFlUldWOUlGXzJZTXJ4Y1VMMGprUGhGUWV1Z0ppUVF4aG4tS2hyTWNPaU90RGd2Y0RibnpwdGhFOTVzZTdfY1BJV2NYR2hzbEp0RlA5YVRvQWfSAWBBVV95cUxNMUFybVA0bUdIZFJQSkVXbmF6YkctS056azJVbE1VSFpRUHpjSlNIS1ltc21iRmNqN3JzVkNETGwtNFBYNVNQWnk5dUdSNzVmLUphTndoMnk2cG1wOHlqX3k?oc=5",
-        "time": "Thu, 10 Dec 2026 08:34:36 GMT"
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lTk1xNG8zSEN1dDBYOU91RWhRNDRteERxelBjVnl4UG5STDVfN3N5dzhaaXhhMVJvTVA1TlAxSFFPaTk2VElDOWRoVE1uZHAwRFk4cmc3MlBlbDTSAWBBVV95cUxPZU9YR05vbDdzdFpYbzlibjdLNUx6ZTBKLWtwWG1sbGpfU0k1bEpKUEwxY3RaUDBBVzJQdERoTTNET1FncUxPZ1kzYWpMY3RfT1g5cFRGdG9vdG5Sckh3QVo?oc=5",
+        "time": "Thu, 10 Dec 2026 21:16:11 GMT"
       },
       {
-        "cat": "금리·환율",
-        "title": "연준 3개월만에 또 0.25%p 금리 인상 - VOA 한국어 홈페이지",
-        "source": "VOA 한국어 홈페이지",
-        "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBsdXI0akJOOV9nOWpmdnBoa0RvMEdtLWJ4azQtZzVFWjdIbEwtcVNSNGNZamp3SVZhMXpYeUUwU0Vwemw4TGxuYXNZNjlpWW1WSVpGV29td1FJY29vUUNQQ0Fn0gFkQVVfeXFMUF84SlFvN2Jid2JSOVdDTEpNN1Z6Q2lEeGF4VUY5SFVmM0hiVE9fXzlqZFpGTjRsR2F6TzY3ckxKNEJGb2dtVXpsLUdZamdKWVFObzFTanJiaU92ZlFTS3hrTTgwNA?oc=5",
-        "time": "Wed, 09 Dec 2026 21:01:59 GMT"
+        "cat": "증시",
+        "title": "[글로벌증시] 뉴욕증시, 긴축·AI투자 불안…나스닥 3.03%↓ - 연합뉴스TV",
+        "source": "연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtUTE2MGZEY1BEZldCeGtkTXVXbE53N2tjNHVsU01reDVSUFVWdkRYbURjN2l0Y2tjLUdMWjFuVThwWHQ5TjBNTExSb0QxbE13aHEycm84Wmhxdk56QkdHRndiWkR6anM?oc=5",
+        "time": "Thu, 10 Dec 2026 21:48:00 GMT"
       },
       {
-        "cat": "금리·환율",
-        "title": "미국 연준, 기준금리 0.25%p 인상‥내년 2차례 추가 인상 시사 - MBC 뉴스",
-        "source": "MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBkWDdwcGpHQ0lMWmhyWnc0S0VPQVctZkJVendrMk02Qkk5RFBUUjJuZXNnZFZrQW5FZzRBbkphbUpHYkZrTnNuSnVrLTFPd3dveXQxMUF6WmVReFdPbnVHa014clJoMkRveWNSS2ltM0prVnpu0gF0QVVfeXFMUHl1TEZVWUxuTWRkMFl3ajVaTWpXUDdrVlVpR0wtaGdtY0hNbC10MUVDakxFUXlZaGYwdFRVV2lUbmhwanBMakRkQURHeExCUlEyWmljUDJndFpUVkhJUElMZnRoSHJVWjlIamhoU3BBRW9ZMUw?oc=5",
-        "time": "Wed, 09 Dec 2026 19:09:24 GMT"
-      },
-      {
-        "cat": "금리·환율",
-        "title": "美 연준, 만장일치로 금리 0.25%p 인상… 내년에도 두 차례 추가 인상 시사 - 조선일보",
+        "cat": "증시",
+        "title": "AI 데이터센터 공사 중단에 추가 긴축 우려까지… 다우·나스닥 3% 넘게 급락 - 조선일보",
         "source": "조선일보",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUDd0OXdTYl9lNFFONXYtOUZFaFRGVlNfaHhjdjJQRDl6SkdqaFluQ0Z6UkpUXzZPVlllUEJxZ29zT1lxdEVDV1BPd1FQaTViWFZFdXNOQ3VoNnBZNHVfckNDYUNadXplTFZ6bHFHeXRpS0dRLWlib0pSU0hkaC16YzNNUFpqMldy?oc=5",
-        "time": "Wed, 09 Dec 2026 20:17:44 GMT"
+        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNeUF1TUZvenZ5U2VMRWNlZjdSX28yVzBfZUFIVmVfY3lLNkpWUTZLU0tfeUlTT2RHaUN2WkE3UGpVR1FLTnJjREw5WEQ3bGRkb3BlRE9nencxMkQwLTR6YUpMT1VDWDJvRjgteWN4clNtaTBPazVmVUNHUzNPcjh4VnZ6MmtfVjRU?oc=5",
+        "time": "Thu, 10 Dec 2026 21:19:00 GMT",
+        "sym": "us_stock:QQQ"
+      },
+      {
+        "cat": "증시",
+        "title": "뉴욕증시, 추가 긴축·AI 투자 불안에 일제히 급락‥다우 3.1%↓ - MBC 뉴스",
+        "source": "MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QOXVidUNvcm9PS25qX2hSbzlLbDViWGNDVnZvUlVLVlVjcHdsT0o1YktTOWZqVzk5bDRUMFJSTDVzZzZESjJ0d2VCenRLQmY0RnBnOEpIdzVhcUN3eVotREtHSFBnNHFNcGlSdXhraWNiLXVf0gF0QVVfeXFMT1A2NC1IQk9UME5LTGY3UkJWR3l0TURYRkoyUkpUSlRvUVFuVXFib2UtLXlsem8xR1ZlbjlEaWs0a0s0eWtHU09qZVRDNFpCOG9FSkthQ21qQlJzTlFpbXkxbktvaExUaU4zYlF5X0MtZTBuRWc?oc=5",
+        "time": "Thu, 10 Dec 2026 21:40:33 GMT"
       },
       {
         "cat": "금리·환율",
-        "title": "연준, 석달만에 다시 금리 인상…내년 '두번 인상' 시사(상보) - 연합인포맥스",
-        "source": "연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE04RzJHcUlERHdCNGd1RFQtZkJhdFVrV2FjWkphcVMxdTdWbkNNQlE1ZnBnUjZWU0paRHJBSDVndEg0X3dWS3l1amM5dVF1Zmp0M0k3cXJpSnNuRmhCWDBmV3FxaFNOa2JRRUg1Q1dLVHE?oc=5",
-        "time": "Wed, 09 Dec 2026 21:21:00 GMT"
+        "title": "이 부총리 \"미 금리인상에도 금융시장 안정적…증안펀드 가동 준비\" - 정책브리핑",
+        "source": "정책브리핑",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1nWW1sRzc5aVIxVi1CdTV1ZGtVTEU5RWxuWm00TF9aWWczS0F3SDdtMGVoLVRvcUFpWGtNTmlrV2Y4a1lMc2ZBZkYzNXppOTNFbXpBVmk4aURJTEJ4bVMwODRZY1BEOVhxN0Foeg?oc=5",
+        "time": "Thu, 10 Dec 2026 14:48:28 GMT"
+      },
+      {
+        "cat": "금리·환율",
+        "title": "연준의 금리 인상, 주식시장에 호재일까 악재일까? - CME Group",
+        "source": "CME Group",
+        "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQOTlVUl9ReVhQRk1wSGVsdGNPblhZWDM3bHBLaFpDSkg0MHl6aVVxRFl1OFZnUWpBWGo2c1JmbktzOHhZRmQtcllRVjZHamdOcTdsdm00M0VHdHFHOTZwdDk0WG1UOVlsNXhuNnRROXBoeEgzYTlZX2FSSlFoZFZ3blVYR0lvVkU?oc=5",
+        "time": "Thu, 10 Dec 2026 18:42:22 GMT"
+      },
+      {
+        "cat": "금리·환율",
+        "title": "12월 미국 FOMC, 금리 올리고 내년에도 긴축 이어간다 - 네이버페이 머니스토리",
+        "source": "네이버페이 머니스토리",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBXNFM4YU1ZX1VZdG5KRUdMZFUwblR6bU91MVdqQjJhMHc4UUxWMWJvTmRIZTltWVY1QTN4c1RGOU42SmhKWVQxeWpyR1dYcDg0X3c?oc=5",
+        "time": "Thu, 10 Dec 2026 01:00:34 GMT"
+      },
+      {
+        "cat": "금리·환율",
+        "title": "은행, 우대금리 줄여 대출금리 올리는 ‘꼼수’ - 경향신문",
+        "source": "경향신문",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBUakM5aXI2RUNBSGpLalNnNHYtcFZJSHBlV0tpTVVLVi1VWTR4bmlWaTlDOXp6WnU4Zm5tS1VlT2JoQlA0QjFXYmphQnVpSkJEbU41cUNuRTZxZw?oc=5",
+        "time": "Thu, 10 Dec 2026 21:00:00 GMT"
+      },
+      {
+        "cat": "코인",
+        "title": "비트코인·이더리움 현물 주문 한도 줄인다…바이비트, 14일부터 적용 - 제민일보",
+        "source": "제민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1iN0xGaDlSc2VlUGdGckhmUkNJVG9xN1ctLUVBTi0xVHVGRHRWMFFKTm9GQWE1dEl0WkVsSlRCMFdwZmNCVXI5WE1ZVnRyT1hfOS1fVVFyZlJWUkRIdjVEVjR2Q2U3dw?oc=5",
+        "time": "Thu, 10 Dec 2026 13:04:57 GMT",
+        "sym": "crypto:ETH/USDT"
       },
       {
         "cat": "코인",
         "title": "AI 암호 경고에 더 흔들린 비트코인…서명 교체 시한, 이더리움은 2029년 비트코인은 ‘미정’[엠블록레터] - 매일경제 마켓",
         "source": "매일경제 마켓",
         "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFA4Sy1YcEFYSWoxMm5pdlRlNzFfeUNBaGZvVjhtd0tIbnlydTR0X2RCQXg1THVTeXJDUmdFS3AzSmtYY1g2YUdqYnl0Z29oTkZUUXc?oc=5",
-        "time": "Wed, 09 Dec 2026 04:33:36 GMT",
-        "sym": "crypto:ETH/USDT"
+        "time": "Wed, 09 Dec 2026 04:33:36 GMT"
       },
       {
         "cat": "코인",
-        "title": "비트코인 한 달 만에 반 토막, AI 때문이라고? 암호화폐 폭락 이유와 전망🔐 - 뉴닉",
-        "source": "뉴닉",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1qSzFPWTFvYm0zTHM1NndQUTV4dkgyZEU5RXAwVC1mZndiamc3RUUwOExfS2d0X05ObVQ4TjF5bGVrOWszZTZZNUdkcFUtRkgzUW13?oc=5",
-        "time": "Tue, 08 Dec 2026 06:42:21 GMT"
-      },
-      {
-        "cat": "코인",
-        "title": "비트코인·이더리움·리플 연준 금리 결정 앞두고 상승세 유지…워시 발언에 촉각 - 코인리더스",
-        "source": "코인리더스",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFA3N0NlcmxLWWEySG00TFZLSFJXM0dRc1BUVWFFYVNHRldjcHgzMlNiVXQ1bzRSa2NIdVF6akpNZWNHaTVObExkd0xR?oc=5",
-        "time": "Wed, 09 Dec 2026 11:01:00 GMT"
+        "title": "[인기 검색 코인 톱15] 비트코인·이더리움 반등…아이오텍스 132% 폭등 - 이투데이",
+        "source": "이투데이",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE4tcFd3R1hnTm1HU3lCQnN1cFFvUHpudE5Na3pXcUViREdFRmZHNlpJNzIzSzU2R0NlWnZleUJwcDNlVkpaNGdUQTFvRmNJZ1JSOC1WbA?oc=5",
+        "time": "Thu, 10 Dec 2026 09:15:00 GMT"
       },
       {
         "cat": "코인",
@@ -326517,18 +327564,18 @@
       },
       {
         "cat": "종목",
-        "title": "구글 연구진 \"양자컴퓨터 연결하면 21초 만에 비트코인 암호 해독\" - 뉴스1",
-        "source": "뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE04Ty1laHVYeDc1bXFsZ2N5VVdscHBzSl9GS2lwcmpuOTlKNmd2S1dCemVHb1gtaFhPZ1JvejdmbU9iX0lrdVNuUF9SQkhNY0R4N1hBWDNYS0RuRWR3ZEV2SnBCekJfQQ?oc=5",
-        "time": "Thu, 10 Dec 2026 01:46:40 GMT",
+        "title": "업비트, 1조원대 비트코인 지갑 이전…사후 공지에 투자자 한때 불안 - 전자신문",
+        "source": "전자신문",
+        "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE02MkUxNl9od3lZc0o0V1ZuWjBwRUN5aE9MLV9melJrN1UwYjY4b21XY0kxakV0OEpmSVFaWnFOS3lCX3ZncXpLYU43MW1tdw?oc=5",
+        "time": "Thu, 10 Dec 2026 07:41:32 GMT",
         "sym": "crypto:BTC/USDT"
       },
       {
         "cat": "종목",
-        "title": "업비트, 비트코인 콜드월렛 ‘새 주소’로 옮겼다…양자 위협 대비 본격화 - 마켓인",
-        "source": "마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE90bnluWkVnSDQwcHFCYU1GdUNZYzZncEVsNVhiUGdjb2RJS3lFaHg1c2pZRmozVFZWbHRUWTVQbGxSZDZFaGc1MzdsMHg0ZHA3bjdJcWdsNHVWLTdUeElYalU3QWt5UHZNQTZqZDRlMGJuS00?oc=5",
-        "time": "Thu, 10 Dec 2026 10:05:00 GMT",
+        "title": "\"암호붕괴 당장은 아냐\"…비트코인, 저가매수에 5만달러 회복 - 머니투데이",
+        "source": "머니투데이",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1jQWtpLVU2M2hiT2ZXRndBeWV3VFZkT1dFVzNPTlk2ODAwTDdOMjNBY2JZR3hWNDZOX0MxQ3drR3dvdm1OaUFKcXRsYnBiVFU0ZFpmNDUzU1AyZTZ1Mk0zU1NfbEJNM2ZC0gFuQVVfeXFMTVZQanlhX3pzU1JOQ0xfcGQyTWZmcHhNdzludEVlck1vVzVsVUdnWnl4R0MzeEVWYVplRXNBV0NBM3VPeXY4Y3o5bE9Oem5YYUpodWdTSTNSTXR6dXlJZVpXZjRnUE5fSGUwMFU4LXc?oc=5",
+        "time": "Thu, 10 Dec 2026 05:14:26 GMT",
         "sym": "crypto:BTC/USDT"
       },
       {
@@ -326541,27 +327588,19 @@
       },
       {
         "cat": "종목",
+        "title": "연준 또 금리 올렸다…솔라나 고점서 80% 날아갔다 - 코인리더스",
+        "source": "코인리더스",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE5oRDYzY2MwUzZROXJoQzNWejBJeFJCdTVINXpnbG55bmEtZlpnUWlRWndDbHBoQ2tCREh6YTIyUmY4TXpVRzhVS0Zn?oc=5",
+        "time": "Thu, 10 Dec 2026 19:52:41 GMT",
+        "sym": "crypto:SOL/USDT"
+      },
+      {
+        "cat": "종목",
         "title": "솔라나, 구형 프로그램 배포 막는다…'sBPFv3' 의무화 예고 - 블루밍비트",
         "source": "블루밍비트",
         "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lelMwRGx0SWJXamZxWnl0dF9vODl4Vjh2OFltSUZCQ2MzaG9leVRzUnlVU3hTejctUk5HcklMY0RNaUpfUmxWX1VMbFhyOHcx?oc=5",
         "time": "Thu, 10 Dec 2026 02:49:16 GMT",
         "sym": "crypto:SOL/USDT"
-      },
-      {
-        "cat": "종목",
-        "title": "솔라나, 양자컴퓨터 위협에 선제 대응 추진…마스터카드·스트라이프·코인베이스 동참 - CoinDesk",
-        "source": "CoinDesk",
-        "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOeHlJYmVFSXZSV0ZaZ3RISWZwOGMtSXg1Y3VYZWJlWERtUHJRRjdDSmlfc21sQmtBV3RvQkcyRTRodXhtLWNXdDhhT0d0cV9JT3pJa1Vzai1STnVMaTlMUGVrSTlFajRaMlJjaGMtQmxvWk5tZmlzTUgxWWhNNlFFT1F6QzZkandYSGRwNjdobFN3WlBVVG1kaEFJQmJtV2x3aF9CM3pwVTE3N0tuVXk2SHNiclBKTFFOSHktTmc3QVRxenhrUndzVzhEOTI?oc=5",
-        "time": "Wed, 09 Dec 2026 18:33:05 GMT",
-        "sym": "crypto:SOL/USDT"
-      },
-      {
-        "cat": "종목",
-        "title": "삼성전자, SK하닉과 달랐다…'12월 주가 상승' 예측한 이유 [분석+] - 한국경제",
-        "source": "한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAzVXczdVJxdUtyT3BSblZwOUpHdU93Tmxhb3FLamt6akVJMWVVbDlCcXVxdEpobUxTVUpVVXM3TnBwY3RYM1ZyUk1VS1pPYWdIaHpPY2ZZQVpvdw?oc=5",
-        "time": "Wed, 09 Dec 2026 11:00:02 GMT",
-        "sym": "kr_stock:005930.KS"
       },
       {
         "cat": "종목",
@@ -326573,7 +327612,15 @@
       },
       {
         "cat": "종목",
-        "title": "삼아알미늄ㆍ효성 등 코스피200 새 얼굴 11곳 '상승' - 매일일보",
+        "title": "삼성전자 주가 장중 2%대 올라, 마이크론 주가 급등과 브로드컴 호실적에 반도체주 강세 - 비즈니스포스트",
+        "source": "비즈니스포스트",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5hNHNTcUNESU5OQmVIZWpGZ0xxMWItRjFRUEk2cHp0QkFxMll6YU1OSDNoMmw5N0JZc2VvMUpMcnJxMmF3ZTBkWWx6TkJZbnV4MG0yQ1NCMjlJZ0RtUnp3RkRUQ0hpX0I1WHd4dDU1NlB1b0k?oc=5",
+        "time": "Thu, 10 Dec 2026 01:26:00 GMT",
+        "sym": "kr_stock:005930.KS"
+      },
+      {
+        "cat": "종목",
+        "title": "삼아알미늄ㆍ효성 등 코스피200 새 얼굴 11곳 중 10개 '상승' - 매일일보",
         "source": "매일일보",
         "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ienE1ejhYSHpCSkJCeHpWYU9HclNVVVRpZlRoYng5SGhMOHZIRHg3aENhUFBNVmluRkxjWHVZQzRtc0VpRXF2ZzFwNEVrMnhrUDZTdjBKbjVsc2J2dVh4aFN6U04?oc=5",
         "time": "Thu, 10 Dec 2026 05:49:09 GMT",
@@ -326589,34 +327636,26 @@
       },
       {
         "cat": "종목",
-        "title": "Nvidia, 지연 제출한 10-Q에서 거액 벌금 가능성 경고…주가 보합권 - Investing.com 한국어",
+        "title": "엔비디아 5.5% 급락…10월 고점 대비 반토막에 '데드크로스' - 뉴스1",
+        "source": "뉴스1",
+        "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1zTUdxQzRNeWp6OWxrc185ejdaYzdYaXBHWmwwc2pJdGdWbFE3c0V6ckJQeUxnalZIbG5VbTdJTVlCejVESWltdTB1bGdoR3A2MEtGMzNzM2o?oc=5",
+        "time": "Thu, 10 Dec 2026 21:28:13 GMT",
+        "sym": "us_stock:NVDA"
+      },
+      {
+        "cat": "종목",
+        "title": "엔비디아 주가, 오늘 하락하는 이유는? - Investing.com 한국어",
         "source": "Investing.com 한국어",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBtcndHcmhyTl9KWnJxVzJsOTNBN2tKQWhvWDhEVzA5anVwQ1VtZm9LTkZabXQ5YTktOGtJaDhSTWVSYVp4V0FxUWZ0Sm92a0c3NkdyWlduSkFJenBXOWlZYmZIeDBvbExSYVZHaXRNVmI?oc=5",
-        "time": "Wed, 09 Dec 2026 21:48:00 GMT",
+        "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53aDRhaHQxWjdZUzY1WXhDd1BIaVZvQzZidXZTSzhrNUl2ZFFBR092VXZVblhjSm56ZTkwb3NfYUpuZXc1dWNjelVjT3haNHBpYXZRcU81ZWRxaG13V2FnLWs1d292OEtLS25qN3dJTGgyUEdfOGVn?oc=5",
+        "time": "Thu, 10 Dec 2026 15:13:00 GMT",
         "sym": "us_stock:NVDA"
       },
       {
         "cat": "종목",
-        "title": "엔비디아, 주가 2.4% 반등 소식…분기보고서 공개 여부에 월가 촉각 - 제민일보",
-        "source": "제민일보",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1pclpQTjA2ZEt5Q1R0WEdfT3E2a3ExWGFkTnl2QjJYMS1wLWtVelRUSGMwdk8xSWd1TnN3YjczQ1NlZWE2OUpYT3RMNTljbDdNbzE3dEZldW9ISUpGaVljWHFmaC1zN1U?oc=5",
-        "time": "Wed, 09 Dec 2026 19:10:52 GMT",
-        "sym": "us_stock:NVDA"
-      },
-      {
-        "cat": "종목",
-        "title": "나스닥 23시간 개장 첫날…엔비디아 낙폭 확 줄었다 - 한국경제",
-        "source": "한국경제",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1hallTbmZqd1o1RVYtZkhVM2ZvYTljWDd6WW0xVjZ6SU1wNzB2S3hLdnlGTkhES2FhR09sQ24wSThxYWJPNGN0RExHVEN0UmdYTm1hSkYtclVZUQ?oc=5",
-        "time": "Mon, 07 Dec 2026 08:53:27 GMT",
-        "sym": "us_stock:QQQ"
-      },
-      {
-        "cat": "종목",
-        "title": "앤트로픽 합류하는 ‘나스닥100’, 보호예수 해제 잇따라 투자 주의 - 서울경제",
-        "source": "서울경제",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1NRVZYSTYzekF0NFRTTk1FSFVRT0xmWnZvcWlPLU1uSVpmY04wWGYySDI1VzRpX2VXbmVOc1c4VVZOOThxdFI2RjNFWklITHNzMmfSAVNBVV95cUxQdlhkYlVacG0wLWNKUjB2WVV1ZHh0Q3FkRlIySHVNS2xPYzNGV1hYWVRYZmctX1N6eXpGNnR6YnRfR2Q5UFB6bTZjYlF2U2U1OTYtcw?oc=5",
-        "time": "Thu, 10 Dec 2026 09:01:08 GMT",
+        "title": "나스닥100 선물, 아시아 장서 낙폭 확대…1.71%↓ - 연합인포맥스",
+        "source": "연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5ha01TWDlNMmxBYl9nMUhOZk82M1F0N2RfSTZ3V2RVU2paSFNkOWJvX2E4R0l0NFVhX3pGZE5GX0Vma2VYOUJ2TXd2REZCT20yX1RtYlRfVV9MTjRBNGNjbXZXemNsaVBRUFE4TnNvaWXSAXRBVV95cUxOYTFUYk1HUnJONUR0QkN0eUk2MlJfLTd2Yk9uTmoyT2oxdHdzeWstdUpOcEktal9jN0djUnBhQUR2R1ZKRVF5a3dRcjAyNldKcW11OXBvX1VWSmVVU3RfcVRHWmRqbHJ3MDlVb1ZpM21RWlZIVg?oc=5",
+        "time": "Thu, 10 Dec 2026 03:47:13 GMT",
         "sym": "us_stock:QQQ"
       },
       {
@@ -326629,10 +327668,10 @@
       },
       {
         "cat": "종목",
-        "title": "[서울데이터랩]미국 증시 혼조 마감…반도체 강세에 나스닥·나스닥100 상승 - 서울신문",
-        "source": "서울신문",
-        "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1NS0dDbm83OGtzWWFYbE9ZTzFUaUx6RTZzc0hXbGk2QUx1UElBSnlQNVZvVzhIbXBaMENhXzE2UHFWcUltUmxvZHJfQjR3UHRLWXliTHhCZ3NWTUdyckVjNXhUcjVSaHp4djV3UDZsb3VISWF5Qmd4dXQ0QVNJUQ?oc=5",
-        "time": "Wed, 09 Dec 2026 21:10:12 GMT",
+        "title": "미국증시 마감 1시간 前...4대지수 & 엔비디아·AI주·게임주 '추락' - 초이스경제",
+        "source": "초이스경제",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44T1lrTk03UmRCb1BkTk1LSW5zdllsVGFDbmdCY2VjLVRrWG9jMlh0U24yTTE4TmZudVYwNGxjNldpeGtmSDFGWEphVlFZRzg0YWtHTVdWMklENlZzaTFGWU8xNUlldEFScU1PWWp0UdIBc0FVX3lxTE44c19YS2xRenk4aG52NjRvUzVvdHM0TUhnMFY0UjZFLWZJdGpaaUxZVGtvZl9fRm1PZHQ2S0VzbXF6OFF3WDdacW5IaDllSnE5UEVGT1k0RlMtY19oT1hIS3pXRm1pVGNUZ25pc1NPNUxYcEk?oc=5",
+        "time": "Thu, 10 Dec 2026 20:42:23 GMT",
         "sym": "us_stock:SPY"
       }
     ],
@@ -326663,15 +327702,15 @@
         "key": "t10y2y",
         "name": "장단기 금리차",
         "unit": "%p",
-        "value": 0.14,
-        "date": "2026-12-09"
+        "value": 0.15,
+        "date": "2026-12-10"
       },
       {
         "key": "hy_spread",
         "name": "하이일드 스프레드",
         "unit": "%p",
-        "value": 3.6,
-        "date": "2026-12-08"
+        "value": 3.65,
+        "date": "2026-12-09"
       },
       {
         "key": "usd_idx",
@@ -326685,8 +327724,8 @@
         "key": "t10yie",
         "name": "10년 기대인플레",
         "unit": "%",
-        "value": 2.11,
-        "date": "2026-12-09"
+        "value": 2.13,
+        "date": "2026-12-10"
       }
     ],
     "note": "금리 곡선 정상 · 신용 스트레스 보통 · 달러 보합",
@@ -326765,22 +327804,13 @@
   },
   "run_health": {
     "retrain": {
-      "date": "2026-12-10",
-      "runs": 3,
-      "ok": 31,
+      "date": "2026-12-11",
+      "runs": 1,
+      "ok": 22,
       "failed": 0,
       "skipped": 5,
       "ok_keys": [
-        "kr_stock:000660.KS",
-        "kr_stock:005930.KS",
-        "kr_stock:069500.KS",
-        "kr_stock:132030.KS",
-        "kr_stock:133690.KS",
-        "kr_stock:148070.KS",
-        "kr_stock:228790.KS",
-        "kr_stock:273130.KS",
         "us_stock:AAPL",
-        "us_stock:AMZN",
         "us_stock:DBC",
         "us_stock:EEM",
         "us_stock:EWJ",
@@ -326813,26 +327843,8 @@
       "failed_keys": [],
       "errors": {},
       "roster": 40,
-      "not_reached": 4,
+      "not_reached": 13,
       "not_reached_keys": [
-        "kr_stock:005380.KS",
-        "kr_stock:035420.KS",
-        "kr_stock:051910.KS",
-        "kr_stock:105560.KS"
-      ]
-    },
-    "paper": {
-      "date": "2026-12-10",
-      "runs": 3,
-      "ok": 40,
-      "failed": 0,
-      "skipped": 0,
-      "ok_keys": [
-        "crypto:BNB/USDT",
-        "crypto:BTC/USDT",
-        "crypto:ETH/USDT",
-        "crypto:SOL/USDT",
-        "crypto:XRP/USDT",
         "kr_stock:000660.KS",
         "kr_stock:005380.KS",
         "kr_stock:005930.KS",
@@ -326845,6 +327857,16 @@
         "kr_stock:148070.KS",
         "kr_stock:228790.KS",
         "kr_stock:273130.KS",
+        "us_stock:AMZN"
+      ]
+    },
+    "paper": {
+      "date": "2026-12-11",
+      "runs": 1,
+      "ok": 22,
+      "failed": 1,
+      "skipped": 17,
+      "ok_keys": [
         "us_stock:AAPL",
         "us_stock:AMZN",
         "us_stock:DBC",
@@ -326862,16 +327884,37 @@
         "us_stock:SPY",
         "us_stock:TIP",
         "us_stock:TLT",
-        "us_stock:UUP",
         "us_stock:VGK",
         "us_stock:VNQ",
         "us_stock:XLE",
         "us_stock:XLP",
         "us_stock:XLU"
       ],
-      "skipped_keys": [],
-      "failed_keys": [],
-      "errors": {}
+      "skipped_keys": [
+        "crypto:BNB/USDT",
+        "crypto:BTC/USDT",
+        "crypto:ETH/USDT",
+        "crypto:SOL/USDT",
+        "crypto:XRP/USDT",
+        "kr_stock:000660.KS",
+        "kr_stock:005380.KS",
+        "kr_stock:005930.KS",
+        "kr_stock:035420.KS",
+        "kr_stock:051910.KS",
+        "kr_stock:069500.KS",
+        "kr_stock:105560.KS",
+        "kr_stock:132030.KS",
+        "kr_stock:133690.KS",
+        "kr_stock:148070.KS",
+        "kr_stock:228790.KS",
+        "kr_stock:273130.KS"
+      ],
+      "failed_keys": [
+        "us_stock:UUP"
+      ],
+      "errors": {
+        "us_stock:UUP": "us_stock/UUP: 데이터 무결성 위반 {'gaps': 181, 'ohlc_violations': 1} — 기록하지 않습니다."
+      }
     }
   },
   "weekly": {
@@ -329117,10 +330160,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.2,
-        "equity": 10060.83,
+        "return_pct": -0.14,
+        "equity": 10026.04,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:AMZN": {
@@ -329233,10 +330276,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.11,
-        "equity": 10245.13,
+        "return_pct": -0.63,
+        "equity": 10169.51,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:DBC": {
@@ -329337,10 +330380,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": -0.03,
-        "equity": 10081.54,
+        "return_pct": -0.38,
+        "equity": 10045.86,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:EEM": {
@@ -329444,7 +330487,7 @@
         "return_pct": 0.0,
         "equity": 9723.86,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:EWJ": {
@@ -329545,10 +330588,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.09,
-        "equity": 9952.97,
+        "return_pct": -0.17,
+        "equity": 9927.12,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:GLD": {
@@ -329649,10 +330692,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.11,
-        "equity": 10021.08,
+        "return_pct": -0.01,
+        "equity": 10009.16,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:GOOG": {
@@ -329753,10 +330796,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.0,
-        "equity": 9769.3,
+        "return_pct": -0.21,
+        "equity": 9748.34,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:GOOGL": {
@@ -329860,7 +330903,7 @@
         "return_pct": 0.28,
         "equity": 10075.21,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:IEF": {
@@ -329961,10 +331004,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.03,
-        "equity": 9910.03,
+        "return_pct": 0.25,
+        "equity": 9932.02,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:LQD": {
@@ -330065,10 +331108,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.0,
-        "equity": 9846.59,
+        "return_pct": 0.04,
+        "equity": 9850.13,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:META": {
@@ -330195,10 +331238,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.14,
-        "equity": 9886.85,
+        "return_pct": -0.24,
+        "equity": 9849.2,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:NVDA": {
@@ -330314,7 +331357,7 @@
         "return_pct": 0.0,
         "equity": 9484.33,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:QQQ": {
@@ -330427,10 +331470,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": -0.03,
-        "equity": 9689.1,
+        "return_pct": -0.3,
+        "equity": 9662.67,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:SLV": {
@@ -330534,7 +331577,7 @@
         "return_pct": 0.0,
         "equity": 10004.65,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:SPY": {
@@ -330647,10 +331690,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": -0.11,
-        "equity": 9842.81,
+        "return_pct": -0.82,
+        "equity": 9773.2,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:TIP": {
@@ -330754,7 +331797,7 @@
         "return_pct": 0.0,
         "equity": 9872.08,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:TLT": {
@@ -330858,7 +331901,7 @@
         "return_pct": 0.1,
         "equity": 10075.99,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:TSLA": {
@@ -331077,10 +332120,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.12,
-        "equity": 9594.43,
+        "return_pct": -0.2,
+        "equity": 9563.58,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:VNQ": {
@@ -331181,10 +332224,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": 0.3,
-        "equity": 9964.24,
+        "return_pct": -0.16,
+        "equity": 9918.46,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:XLE": {
@@ -331288,7 +332331,7 @@
         "return_pct": -0.1,
         "equity": 9926.26,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:XLP": {
@@ -331389,10 +332432,10 @@
         "n_days": 5
       },
       "2026-12-07": {
-        "return_pct": -0.36,
-        "equity": 9989.1,
+        "return_pct": -0.8,
+        "equity": 9945.47,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     },
     "us_stock:XLU": {
@@ -331496,7 +332539,7 @@
         "return_pct": 0.0,
         "equity": 10102.57,
         "deposit": null,
-        "n_days": 3
+        "n_days": 4
       }
     }
   },
@@ -331510,44 +332553,44 @@
     "note": "챔피언을 뽑은 것과 같은 데이터에서 잰 값입니다(인샘플). 종목 간 상관이 있어 유효 표본은 종목 수보다 작습니다.",
     "all": {
       "n": 40,
-      "wins": 29,
-      "win_rate": 0.725,
-      "sharpe_mean": 0.3735,
-      "sharpe_sd": 0.5732,
-      "t": 4.1215
+      "wins": 27,
+      "win_rate": 0.675,
+      "sharpe_mean": 0.3834,
+      "sharpe_sd": 0.6099,
+      "t": 3.9757
     },
     "stocks": {
       "n": 35,
-      "wins": 25,
-      "win_rate": 0.7143,
-      "sharpe_mean": 0.3572,
-      "sharpe_sd": 0.5916,
-      "t": 3.5718
+      "wins": 23,
+      "win_rate": 0.6571,
+      "sharpe_mean": 0.3681,
+      "sharpe_sd": 0.6333,
+      "t": 3.439
     },
     "markets": {
       "crypto": {
         "n": 5,
         "wins": 4,
         "win_rate": 0.8,
-        "sharpe_mean": 0.488,
-        "sharpe_sd": 0.4579,
-        "t": 2.383
+        "sharpe_mean": 0.4904,
+        "sharpe_sd": 0.4493,
+        "t": 2.4408
       },
       "kr_stock": {
         "n": 12,
         "wins": 9,
         "win_rate": 0.75,
-        "sharpe_mean": 0.5238,
-        "sharpe_sd": 0.7195,
-        "t": 2.5217
+        "sharpe_mean": 0.5312,
+        "sharpe_sd": 0.7873,
+        "t": 2.3374
       },
       "us_stock": {
         "n": 23,
-        "wins": 16,
-        "win_rate": 0.6957,
-        "sharpe_mean": 0.2703,
-        "sharpe_sd": 0.5089,
-        "t": 2.5468
+        "wins": 14,
+        "win_rate": 0.6087,
+        "sharpe_mean": 0.283,
+        "sharpe_sd": 0.5364,
+        "t": 2.5302
       }
     },
     "symbols": [
@@ -331560,12 +332603,28 @@
         "sharpe": 1.6921
       },
       {
+        "key": "us_stock:GOOG",
+        "market": "us_stock",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": 0.143206,
+        "sharpe": 1.1435
+      },
+      {
+        "key": "kr_stock:035420.KS",
+        "market": "kr_stock",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": 0.220172,
+        "sharpe": 1.0502
+      },
+      {
         "key": "crypto:BNB/USDT",
         "market": "crypto",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.434336,
-        "sharpe": 1.0329
+        "asof": "2026-12-10",
+        "total_return": 0.435047,
+        "sharpe": 1.0342
       },
       {
         "key": "kr_stock:005930.KS",
@@ -331595,25 +332654,17 @@
         "key": "us_stock:GLD",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.143999,
-        "sharpe": 0.9296
-      },
-      {
-        "key": "us_stock:SPY",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.109373,
-        "sharpe": 0.8901
+        "asof": "2026-12-10",
+        "total_return": 0.153615,
+        "sharpe": 0.9702
       },
       {
         "key": "us_stock:UUP",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.130951,
-        "sharpe": 0.8666
+        "asof": "2026-12-10",
+        "total_return": 0.082164,
+        "sharpe": 0.885
       },
       {
         "key": "us_stock:AMZN",
@@ -331627,9 +332678,17 @@
         "key": "us_stock:AAPL",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.429841,
-        "sharpe": 0.8397
+        "asof": "2026-12-10",
+        "total_return": 0.429191,
+        "sharpe": 0.8387
+      },
+      {
+        "key": "us_stock:EEM",
+        "market": "us_stock",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": 0.15605,
+        "sharpe": 0.7933
       },
       {
         "key": "kr_stock:132030.KS",
@@ -331638,14 +332697,6 @@
         "asof": "2026-12-10",
         "total_return": 0.331517,
         "sharpe": 0.7774
-      },
-      {
-        "key": "us_stock:XLP",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.213792,
-        "sharpe": 0.7738
       },
       {
         "key": "kr_stock:000660.KS",
@@ -331667,39 +332718,47 @@
         "key": "crypto:XRP/USDT",
         "market": "crypto",
         "bars": 800,
-        "asof": "2026-12-09",
+        "asof": "2026-12-10",
         "total_return": 0.236575,
         "sharpe": 0.6779
-      },
-      {
-        "key": "us_stock:EEM",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.120523,
-        "sharpe": 0.6738
       },
       {
         "key": "crypto:ETH/USDT",
         "market": "crypto",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.208963,
-        "sharpe": 0.6615
+        "asof": "2026-12-10",
+        "total_return": 0.199937,
+        "sharpe": 0.6385
       },
       {
-        "key": "kr_stock:035420.KS",
-        "market": "kr_stock",
+        "key": "us_stock:SPY",
+        "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.10244,
-        "sharpe": 0.5721
+        "asof": "2026-12-10",
+        "total_return": 0.072932,
+        "sharpe": 0.6151
+      },
+      {
+        "key": "us_stock:XLP",
+        "market": "us_stock",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": 0.160162,
+        "sharpe": 0.5955
+      },
+      {
+        "key": "us_stock:MSFT",
+        "market": "us_stock",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": 0.168342,
+        "sharpe": 0.5815
       },
       {
         "key": "us_stock:SLV",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
+        "asof": "2026-12-10",
         "total_return": 0.240961,
         "sharpe": 0.5197
       },
@@ -331707,79 +332766,47 @@
         "key": "us_stock:DBC",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.174611,
-        "sharpe": 0.4905
+        "asof": "2026-12-10",
+        "total_return": 0.154001,
+        "sharpe": 0.4409
       },
       {
         "key": "us_stock:NVDA",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
+        "asof": "2026-12-10",
         "total_return": 0.091696,
         "sharpe": 0.4326
-      },
-      {
-        "key": "us_stock:GOOG",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.058209,
-        "sharpe": 0.392
-      },
-      {
-        "key": "us_stock:MSFT",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.092288,
-        "sharpe": 0.3688
-      },
-      {
-        "key": "us_stock:GOOGL",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.057515,
-        "sharpe": 0.2256
-      },
-      {
-        "key": "crypto:SOL/USDT",
-        "market": "crypto",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.035493,
-        "sharpe": 0.211
-      },
-      {
-        "key": "us_stock:LQD",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.004437,
-        "sharpe": 0.1766
-      },
-      {
-        "key": "us_stock:VNQ",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.034688,
-        "sharpe": 0.1732
       },
       {
         "key": "kr_stock:105560.KS",
         "market": "kr_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": 0.022338,
-        "sharpe": 0.1241
+        "asof": "2026-12-10",
+        "total_return": 0.075736,
+        "sharpe": 0.3121
+      },
+      {
+        "key": "us_stock:GOOGL",
+        "market": "us_stock",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": 0.088033,
+        "sharpe": 0.2554
+      },
+      {
+        "key": "crypto:SOL/USDT",
+        "market": "crypto",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": 0.040818,
+        "sharpe": 0.2349
       },
       {
         "key": "us_stock:IEF",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
+        "asof": "2026-12-10",
         "total_return": 0.000179,
         "sharpe": 0.0121
       },
@@ -331787,73 +332814,89 @@
         "key": "us_stock:XLE",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
+        "asof": "2026-12-10",
         "total_return": -0.032264,
         "sharpe": 0.0034
       },
       {
-        "key": "kr_stock:005380.KS",
-        "market": "kr_stock",
+        "key": "us_stock:VNQ",
+        "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": -0.00602,
-        "sharpe": -0.0229
-      },
-      {
-        "key": "crypto:BTC/USDT",
-        "market": "crypto",
-        "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": -0.073506,
-        "sharpe": -0.1435
+        "asof": "2026-12-10",
+        "total_return": -0.03855,
+        "sharpe": -0.111
       },
       {
         "key": "us_stock:TLT",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": -0.035985,
-        "sharpe": -0.1756
+        "asof": "2026-12-10",
+        "total_return": -0.024903,
+        "sharpe": -0.1131
+      },
+      {
+        "key": "us_stock:TIP",
+        "market": "us_stock",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": -0.006938,
+        "sharpe": -0.1204
+      },
+      {
+        "key": "crypto:BTC/USDT",
+        "market": "crypto",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": -0.070307,
+        "sharpe": -0.1335
       },
       {
         "key": "us_stock:QQQ",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": -0.087044,
+        "asof": "2026-12-10",
+        "total_return": -0.087045,
         "sharpe": -0.2476
       },
       {
         "key": "us_stock:EWJ",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
+        "asof": "2026-12-10",
         "total_return": -0.028745,
         "sharpe": -0.2506
       },
       {
-        "key": "us_stock:TIP",
+        "key": "us_stock:LQD",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": -0.025667,
-        "sharpe": -0.36
+        "asof": "2026-12-10",
+        "total_return": -0.007217,
+        "sharpe": -0.2994
       },
       {
         "key": "us_stock:XLU",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": -0.093719,
-        "sharpe": -0.4107
+        "asof": "2026-12-10",
+        "total_return": -0.077483,
+        "sharpe": -0.3277
       },
       {
         "key": "kr_stock:051910.KS",
         "market": "kr_stock",
         "bars": 800,
-        "asof": "2026-12-09",
+        "asof": "2026-12-10",
         "total_return": -0.208801,
         "sharpe": -0.483
+      },
+      {
+        "key": "kr_stock:005380.KS",
+        "market": "kr_stock",
+        "bars": 800,
+        "asof": "2026-12-10",
+        "total_return": -0.226536,
+        "sharpe": -0.5999
       },
       {
         "key": "kr_stock:228790.KS",
@@ -331867,15 +332910,15 @@
         "key": "us_stock:VGK",
         "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-09",
-        "total_return": -0.106109,
+        "asof": "2026-12-10",
+        "total_return": -0.106108,
         "sharpe": -0.9632
       }
     ]
   },
   "fill_check": {
     "window": 90,
-    "total_fills": 1610,
+    "total_fills": 1620,
     "markets": {
       "kr_stock": {
         "n": 542,
@@ -331886,9 +332929,9 @@
         "optimistic": false
       },
       "us_stock": {
-        "n": 1068,
+        "n": 1078,
         "mean_abs_gap_bp": 86.6,
-        "mean_adverse_bp": 5.1,
+        "mean_adverse_bp": 5.5,
         "worst_adverse_bp": 3306.8,
         "assumed_bp": 6.0,
         "optimistic": false
@@ -331905,35 +332948,35 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 6.769855231958388e-10,
-      "pbo": 0.8293650793650794,
+      "dsr": 6.65239918706817e-10,
+      "pbo": 0.8412698412698413,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.10344062543709787,
-      "cpcv_min_sharpe": -1.7196975735965092,
+      "cpcv_worst_return": -0.10344062543711574,
+      "cpcv_min_sharpe": -1.7196975735965754,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:SPY": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.0017805120968641952,
-      "pbo": 0.11507936507936507,
+      "dsr": 0.0010939576902662118,
+      "pbo": 0.25793650793650796,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.12718220038753658,
-      "cpcv_min_sharpe": -0.5525598186553564,
+      "cpcv_worst_return": -0.071464627726192,
+      "cpcv_min_sharpe": -0.28658450614020914,
       "skipped": null,
-      "peak_only": true
+      "peak_only": false
     },
     "crypto:ETH/USDT": {
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 0.001514223148438465,
+      "dsr": 0.0015003459001462494,
       "pbo": 0.0992063492063492,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.023468365285245096,
-      "cpcv_min_sharpe": -0.3074641733344633,
+      "cpcv_worst_return": -0.02339803432063836,
+      "cpcv_min_sharpe": -0.30648208385005055,
       "skipped": null,
       "peak_only": true
     },
@@ -331941,11 +332984,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 1.5881179504795284e-07,
+      "dsr": 1.5645172279921127e-07,
       "pbo": 0.34523809523809523,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.16724046971377116,
-      "cpcv_min_sharpe": -1.6719192809349268,
+      "cpcv_worst_return": -0.16718211775299263,
+      "cpcv_min_sharpe": -1.6712654700237108,
       "skipped": null,
       "peak_only": false
     },
@@ -331953,11 +332996,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 0.0005649383725667145,
+      "dsr": 0.000559317988850061,
       "pbo": 0.3134920634920635,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.15680120819627996,
-      "cpcv_min_sharpe": -1.185810744453388,
+      "cpcv_worst_return": -0.1567625180683262,
+      "cpcv_min_sharpe": -1.1854828964700919,
       "skipped": null,
       "peak_only": true
     },
@@ -331965,71 +333008,71 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 0.00010738671583160331,
+      "dsr": 0.00010618904389253503,
       "pbo": 0.15079365079365079,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.12932238731687506,
-      "cpcv_min_sharpe": -1.6080905677495005,
+      "cpcv_worst_return": -0.1293092289077784,
+      "cpcv_min_sharpe": -1.60791173570734,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:QQQ": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.006497006460671251,
-      "pbo": 0.047619047619047616,
+      "dsr": 0.0060933604117673346,
+      "pbo": 0.05952380952380952,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1905433383247681,
-      "cpcv_min_sharpe": -0.8140742451391964,
-      "skipped": null,
-      "peak_only": false
-    },
-    "us_stock:NVDA": {
-      "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-09",
-      "dsr": 0.03506508782885431,
-      "pbo": 0.7976190476190477,
-      "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.11957924185283997,
-      "cpcv_min_sharpe": -0.45228108571620196,
-      "skipped": null,
-      "peak_only": false
-    },
-    "us_stock:MSFT": {
-      "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-09",
-      "dsr": 0.004752559940033041,
-      "pbo": 0.9801587301587301,
-      "cost_basis_bp": 6.0,
-      "cpcv_worst_return": 0.0031848222526800196,
-      "cpcv_min_sharpe": 0.04459309364954181,
-      "skipped": null,
-      "peak_only": false
-    },
-    "us_stock:AAPL": {
-      "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-09",
-      "dsr": 1.1953902950723183e-05,
-      "pbo": 0.8293650793650794,
-      "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.02560777264491465,
-      "cpcv_min_sharpe": -0.16029908551240002,
+      "cpcv_worst_return": -0.15938221516294548,
+      "cpcv_min_sharpe": -0.6716881640481036,
       "skipped": null,
       "peak_only": true
     },
+    "us_stock:NVDA": {
+      "strategy": "ml",
+      "bars": 799,
+      "asof": "2026-12-09",
+      "dsr": 0.02933963165951159,
+      "pbo": 0.9523809523809523,
+      "cost_basis_bp": 6.0,
+      "cpcv_worst_return": -0.11161809401544343,
+      "cpcv_min_sharpe": -0.4397404409316127,
+      "skipped": null,
+      "peak_only": true
+    },
+    "us_stock:MSFT": {
+      "strategy": "ml",
+      "bars": 799,
+      "asof": "2026-12-09",
+      "dsr": 0.007219383759802633,
+      "pbo": 0.9841269841269841,
+      "cost_basis_bp": 6.0,
+      "cpcv_worst_return": 0.03637279164973184,
+      "cpcv_min_sharpe": 0.22772206802111677,
+      "skipped": null,
+      "peak_only": true
+    },
+    "us_stock:AAPL": {
+      "strategy": "ml",
+      "bars": 799,
+      "asof": "2026-12-09",
+      "dsr": 1.3294607571434636e-05,
+      "pbo": 0.623015873015873,
+      "cost_basis_bp": 6.0,
+      "cpcv_worst_return": -0.006990486883414304,
+      "cpcv_min_sharpe": -0.03931310994330877,
+      "skipped": null,
+      "peak_only": false
+    },
     "us_stock:AMZN": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.00297045409545027,
-      "pbo": 0.007936507936507936,
+      "dsr": 0.0021069612167829987,
+      "pbo": 0.0,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.18149314747718293,
-      "cpcv_min_sharpe": -0.9026981605820511,
+      "cpcv_worst_return": -0.07729994810664409,
+      "cpcv_min_sharpe": -0.49485074948735097,
       "skipped": null,
       "peak_only": false
     },
@@ -332059,287 +333102,287 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 0.06029378827895204,
-      "pbo": 0.623015873015873,
+      "dsr": 0.05981509815309172,
+      "pbo": 0.6904761904761905,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": 0.10021863895332217,
-      "cpcv_min_sharpe": 0.5017505490469556,
+      "cpcv_worst_return": 0.10059042721238143,
+      "cpcv_min_sharpe": 0.4998045952539114,
       "skipped": null,
       "peak_only": false
     },
     "kr_stock:005930.KS": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-10",
-      "dsr": 0.006601083694700749,
-      "pbo": 0.14285714285714285,
+      "asof": "2026-12-09",
+      "dsr": 0.0039835727106870555,
+      "pbo": 0.09523809523809523,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": -0.05217150452461661,
-      "cpcv_min_sharpe": -0.2527464681900587,
+      "cpcv_worst_return": -0.10226587960524958,
+      "cpcv_min_sharpe": -0.5627733511895736,
       "skipped": null,
       "peak_only": false
     },
     "kr_stock:000660.KS": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-10",
-      "dsr": 0.3555879077694173,
-      "pbo": 0.9087301587301587,
+      "asof": "2026-12-09",
+      "dsr": 0.2480152594433399,
+      "pbo": 0.503968253968254,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": 0.07450043991978395,
-      "cpcv_min_sharpe": 0.5476457804069701,
+      "cpcv_worst_return": 0.043806869801890747,
+      "cpcv_min_sharpe": 0.4185074700212803,
       "skipped": null,
       "peak_only": true
     },
     "kr_stock:035420.KS": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-10",
-      "dsr": 0.00024313497159400566,
-      "pbo": 0.8373015873015873,
+      "asof": "2026-12-09",
+      "dsr": 0.00015358701752909987,
+      "pbo": 0.5555555555555556,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": 0.0035453840246675306,
-      "cpcv_min_sharpe": 0.048345569774376984,
+      "cpcv_worst_return": 0.012492677355560922,
+      "cpcv_min_sharpe": 0.11285094063014821,
       "skipped": null,
-      "peak_only": true
+      "peak_only": false
     },
     "kr_stock:005380.KS": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-10",
-      "dsr": 0.00020699049523142943,
-      "pbo": 0.7380952380952381,
+      "asof": "2026-12-09",
+      "dsr": 0.00043277811288744417,
+      "pbo": 0.9682539682539683,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": -0.08782569782390326,
-      "cpcv_min_sharpe": -0.8966845056708604,
+      "cpcv_worst_return": -0.045244199704801535,
+      "cpcv_min_sharpe": -0.4531982463774488,
       "skipped": null,
-      "peak_only": true
+      "peak_only": false
     },
     "kr_stock:051910.KS": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-10",
-      "dsr": 0.010631948518952827,
-      "pbo": 0.5515873015873016,
+      "asof": "2026-12-09",
+      "dsr": 0.007645224547498608,
+      "pbo": 0.8373015873015873,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": 0.07373902090224815,
-      "cpcv_min_sharpe": 0.6116284570828653,
+      "cpcv_worst_return": 0.058894466255428934,
+      "cpcv_min_sharpe": 0.3840699224866053,
       "skipped": null,
-      "peak_only": false
+      "peak_only": true
     },
     "kr_stock:105560.KS": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-10",
-      "dsr": 0.005287431906108142,
-      "pbo": 0.12301587301587301,
+      "asof": "2026-12-09",
+      "dsr": 0.004891634049463078,
+      "pbo": 0.13095238095238096,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": -0.03486222566852848,
-      "cpcv_min_sharpe": -0.20183732041282354,
+      "cpcv_worst_return": -0.061323127069597305,
+      "cpcv_min_sharpe": -0.3474831273365793,
       "skipped": null,
-      "peak_only": true
+      "peak_only": false
     },
     "us_stock:GLD": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.00033457744843018444,
-      "pbo": 0.1984126984126984,
+      "dsr": 0.0001781623271339683,
+      "pbo": 0.376984126984127,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.02876434513952497,
-      "cpcv_min_sharpe": -0.14303123645037855,
+      "cpcv_worst_return": -0.03183547474774073,
+      "cpcv_min_sharpe": -0.16956723081844968,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:SLV": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 4.303092166957345e-05,
-      "pbo": 0.4523809523809524,
+      "dsr": 5.3945890793660745e-05,
+      "pbo": 0.3373015873015873,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.06440561248083854,
-      "cpcv_min_sharpe": -0.3441975557533505,
+      "cpcv_worst_return": 0.036718202694150825,
+      "cpcv_min_sharpe": 0.22353104040924746,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:TLT": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 3.846196324208684e-07,
-      "pbo": 0.5555555555555556,
+      "dsr": 3.120230133712987e-07,
+      "pbo": 0.7896825396825397,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1346438028078668,
-      "cpcv_min_sharpe": -1.1146579011343034,
+      "cpcv_worst_return": -0.14703519547319843,
+      "cpcv_min_sharpe": -1.2579533372055807,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:IEF": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 8.64078902873544e-09,
-      "pbo": 0.0,
+      "dsr": 4.371241757450406e-09,
+      "pbo": 0.015873015873015872,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.12602763031942554,
-      "cpcv_min_sharpe": -1.8251185987147904,
+      "cpcv_worst_return": -0.12417718711693437,
+      "cpcv_min_sharpe": -1.8523057116917003,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:LQD": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 8.593743990259473e-06,
+      "dsr": 8.411049377599067e-06,
       "pbo": 0.0,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.03659725492339372,
-      "cpcv_min_sharpe": -0.3804002032199492,
+      "cpcv_worst_return": -0.02219140485839466,
+      "cpcv_min_sharpe": -0.22197113294047946,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:TIP": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 7.886580277727262e-12,
-      "pbo": 0.4642857142857143,
+      "dsr": 1.1783685138766486e-11,
+      "pbo": 0.32142857142857145,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.12870148377588542,
-      "cpcv_min_sharpe": -2.2975175856362746,
+      "cpcv_worst_return": -0.12326279639608562,
+      "cpcv_min_sharpe": -2.174493053229438,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:DBC": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.00023542445941560075,
-      "pbo": 0.1349206349206349,
+      "dsr": 0.00034598769667421037,
+      "pbo": 0.1984126984126984,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.11825106579158551,
-      "cpcv_min_sharpe": -0.6668576593148733,
+      "cpcv_worst_return": -0.12754236217669646,
+      "cpcv_min_sharpe": -0.7290968760827321,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:XLE": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 4.18278001266259e-05,
-      "pbo": 0.6468253968253969,
+      "dsr": 2.2034045780383593e-05,
+      "pbo": 0.44841269841269843,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.07692737597918209,
-      "cpcv_min_sharpe": -0.5645389162111958,
+      "cpcv_worst_return": -0.056054865990919245,
+      "cpcv_min_sharpe": -0.4305677407960814,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:XLU": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 5.550473435411707e-05,
-      "pbo": 0.26587301587301587,
+      "dsr": 2.410052038620547e-05,
+      "pbo": 0.36904761904761907,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.07270190207649263,
-      "cpcv_min_sharpe": -0.4459995406022127,
+      "cpcv_worst_return": -0.09123428259043742,
+      "cpcv_min_sharpe": -0.585833296972501,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:XLP": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.00015560346453369345,
-      "pbo": 0.8690476190476191,
+      "dsr": 0.00012576396909919074,
+      "pbo": 0.8492063492063492,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.07375873113582054,
-      "cpcv_min_sharpe": -0.4738754106702137,
+      "cpcv_worst_return": -0.06317790896851838,
+      "cpcv_min_sharpe": -0.4548649701060863,
       "skipped": null,
-      "peak_only": false
+      "peak_only": true
     },
     "us_stock:VNQ": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 2.4321545563255054e-05,
-      "pbo": 0.6825396825396826,
+      "dsr": 1.319216872058826e-05,
+      "pbo": 0.5396825396825397,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1951084140150965,
-      "cpcv_min_sharpe": -1.2835672986926459,
+      "cpcv_worst_return": -0.17232403210802827,
+      "cpcv_min_sharpe": -1.1124434961789957,
       "skipped": null,
-      "peak_only": false
+      "peak_only": true
     },
     "us_stock:UUP": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 2.2441160034969432e-05,
-      "pbo": 0.1865079365079365,
+      "dsr": 1.882414277365463e-05,
+      "pbo": 0.06746031746031746,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.07903120395606289,
-      "cpcv_min_sharpe": -0.9618967636566942,
+      "cpcv_worst_return": -0.07355731906136331,
+      "cpcv_min_sharpe": -0.9108208112558235,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:EWJ": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.008894297070575097,
-      "pbo": 0.9404761904761905,
+      "dsr": 0.006011039712065458,
+      "pbo": 0.7936507936507936,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": 0.0023056180101534984,
-      "cpcv_min_sharpe": 0.0396165884388853,
+      "cpcv_worst_return": 0.004894060452180993,
+      "cpcv_min_sharpe": 0.055690877535027904,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:VGK": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 1.4383856542232731e-05,
-      "pbo": 0.1984126984126984,
+      "dsr": 0.0001234260619508709,
+      "pbo": 0.876984126984127,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.002493363623442879,
-      "cpcv_min_sharpe": 0.006394846255853728,
+      "cpcv_worst_return": -0.017974968917733314,
+      "cpcv_min_sharpe": -0.09129269650800433,
       "skipped": null,
-      "peak_only": true
+      "peak_only": false
     },
     "us_stock:EEM": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.023218769395330352,
-      "pbo": 0.8134920634920635,
+      "dsr": 0.01845828644276376,
+      "pbo": 0.8571428571428571,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.01374120635523235,
-      "cpcv_min_sharpe": -0.054100761598351935,
+      "cpcv_worst_return": -0.032534709418496455,
+      "cpcv_min_sharpe": -0.163364114654573,
       "skipped": null,
-      "peak_only": true
+      "peak_only": false
     },
     "us_stock:GOOGL": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.0019896126951450266,
-      "pbo": 0.49603174603174605,
+      "dsr": 0.0009890712288290193,
+      "pbo": 0.42063492063492064,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.033799210227319576,
-      "cpcv_min_sharpe": -0.19703626446805614,
+      "cpcv_worst_return": -0.03205788067336213,
+      "cpcv_min_sharpe": -0.24563982145290386,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:GOOG": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-09",
-      "dsr": 0.0005229166547335296,
-      "pbo": 0.373015873015873,
+      "dsr": 0.00022355592710743277,
+      "pbo": 0.17063492063492064,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.09132412617625019,
-      "cpcv_min_sharpe": -0.6278945335401785,
+      "cpcv_worst_return": -0.11287718260988766,
+      "cpcv_min_sharpe": -0.7914630973203427,
       "skipped": null,
       "peak_only": false
     },
@@ -332347,11 +333390,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 0.02608985981389267,
-      "pbo": 0.3611111111111111,
+      "dsr": 0.025775031521795888,
+      "pbo": 0.376984126984127,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": 0.025165951115062812,
-      "cpcv_min_sharpe": 0.16401563850022802,
+      "cpcv_worst_return": 0.029879768546118957,
+      "cpcv_min_sharpe": 0.1895375514297396,
       "skipped": null,
       "peak_only": false
     },
@@ -332359,11 +333402,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 0.0049034831379320964,
+      "dsr": 0.0048357972580009845,
       "pbo": 0.5912698412698413,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": -0.03600193583624589,
-      "cpcv_min_sharpe": -0.27410104268310875,
+      "cpcv_worst_return": -0.036001935836247556,
+      "cpcv_min_sharpe": -0.274101042683126,
       "skipped": null,
       "peak_only": false
     },
@@ -332371,11 +333414,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 9.064094474986462e-10,
+      "dsr": 8.805142726053816e-10,
       "pbo": 0.031746031746031744,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": -0.15882258756720513,
-      "cpcv_min_sharpe": -2.009490346696736,
+      "cpcv_worst_return": -0.15882515263230657,
+      "cpcv_min_sharpe": -2.009529759217152,
       "skipped": null,
       "peak_only": true
     },
@@ -332383,11 +333426,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-10",
-      "dsr": 0.00043927439184832107,
-      "pbo": 0.7222222222222222,
+      "dsr": 0.00043278985760974997,
+      "pbo": 0.5833333333333334,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": 0.0807187431188896,
-      "cpcv_min_sharpe": 0.4220982938803555,
+      "cpcv_worst_return": 0.033058121239265326,
+      "cpcv_min_sharpe": 0.23311113669181024,
       "skipped": null,
       "peak_only": false
     },
@@ -332411,46 +333454,46 @@
     "max_seats": 3,
     "cap": 3,
     "diversified": true,
-    "distinct_specs": 48,
-    "top_spec_share": 0.0881,
-    "weight_gap": 0.2175,
+    "distinct_specs": 49,
+    "top_spec_share": 0.0832,
+    "weight_gap": 0.2033,
     "weight_gap_measured": 40
   },
   "provable": {
     "asof": "2026-12-10",
     "symbols": 42,
-    "bars_median": 800,
-    "trials_median": 3250,
+    "bars_median": 799,
+    "trials_median": 3277,
     "dsr_pass": 0.95,
-    "dsr_best": 0.3556,
+    "dsr_best": 0.248,
     "dsr_median": 0.0003,
     "passing": 0,
     "required_ann_sharpe": 2.96,
     "paths": [
       {
         "label": "지금 — 하루 1회 판단 · 3년",
-        "bars": 800,
+        "bars": 799,
         "required_ann_sharpe": 2.96
       },
       {
         "label": "종목을 묶어 한 모델로(실효 표본 1.78배)",
-        "bars": 1424,
+        "bars": 1422,
         "required_ann_sharpe": 2.21
       },
       {
         "label": "하루 1회 판단 · 6년",
-        "bars": 1600,
+        "bars": 1598,
         "required_ann_sharpe": 2.08
       },
       {
         "label": "1시간마다 판단 · 3년",
-        "bars": 4800,
+        "bars": 4794,
         "required_ann_sharpe": 1.2
       },
       {
         "label": "15분마다 판단 · 3년",
-        "bars": 20800,
-        "required_ann_sharpe": 0.57
+        "bars": 20774,
+        "required_ann_sharpe": 0.58
       }
     ],
     "note": "관문(0.95)은 결과를 보고 바꾸지 않는다 — 표본을 늘리는 것이 정공법이고, 장중 트랙이 그 실험이다."

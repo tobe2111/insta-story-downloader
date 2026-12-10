@@ -1,8 +1,8 @@
 {
-  "cash": 9846.594732547044,
-  "quantity": 0.0,
-  "avg_price": 0.0,
-  "last_bar": "2026-12-09 00:00:00",
+  "cash": 3498.4951084739632,
+  "quantity": 61.2206235297848,
+  "avg_price": 103.62999725341797,
+  "last_bar": "2026-12-10 00:00:00",
   "history": [
     {
       "date": "2026-08-21",
@@ -3820,11 +3820,62 @@
       "kelly_cap": null,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 103.75,
+      "weight": 0.6195,
+      "held_weight": 0.6448,
+      "fractional_lot": false,
+      "equity": 9850.13,
+      "return_pct": -1.5,
+      "hit_rate": 0.5166240409207161,
+      "hit_n": 391,
+      "hit_lo": 0.4671702583559122,
+      "hit_hi": 0.5657543372287476,
+      "hit_conclusive": false,
+      "live_hit": 0.43478260869565216,
+      "live_hit_n": 23,
+      "live_hit_flat": 1,
+      "hit_flat": 8,
+      "champion": {
+        "model": "logreg",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "calibrate": "sigmoid"
+      },
+      "reason": "매수 +62% — 로지스틱회귀 모델이 내일 상승확률을 약 52%로 추정(기준 55% 초과) · 사이징: 신호 원비중 21% → 변동성 타깃 조절 후 62% · 참고: 이 종목에서 모델이 52%±10%p라 말한 최근 59번의 실제 상승 비율 49% (95% 신뢰구간 37%~62% · 보합 1일 포함 · 봉이 빠진 3번은 제외) · 🏛 의회 운용: ml 59% + buy_hold 21% + ml 20% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 103.629997,
+        "bar": "2026-12-10 00:00:00",
+        "weight": 0.6447,
+        "decided_bar": "2026-12-09 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "bc223dd5e6e1",
+      "data_sha256": "e8d332969900720442a82577ee294e0ef5f864d8ae6dfebace12eccffdcd8e6b",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.5224745880712368,
+      "drift_psi": 0.1844,
+      "drift_grade": "안정",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": null,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
-    "weight": 0.6447,
-    "decided_bar": "2026-12-09 00:00:00"
+    "weight": 0.6195,
+    "decided_bar": "2026-12-10 00:00:00"
   },
   "market": "us_stock",
   "symbol": "LQD",
