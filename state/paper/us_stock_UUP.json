@@ -2,7 +2,7 @@
   "cash": 7632.810093353569,
   "quantity": 87.43962830668083,
   "avg_price": 29.079999923706055,
-  "last_bar": "2026-12-09 00:00:00",
+  "last_bar": "2026-12-10 00:00:00",
   "history": [
     {
       "date": "2026-08-21",
@@ -3696,11 +3696,64 @@
       "kelly_cap": 0.25,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-10",
+      "price": 30.270000457763672,
+      "weight": 0.25,
+      "held_weight": 0.2575,
+      "fractional_lot": false,
+      "equity": 10279.61,
+      "return_pct": 2.8,
+      "hit_rate": 0.539568345323741,
+      "hit_n": 278,
+      "hit_lo": 0.48083504378050035,
+      "hit_hi": 0.597222985978059,
+      "hit_conclusive": false,
+      "live_hit": 0.6551724137931034,
+      "live_hit_n": 58,
+      "live_hit_flat": 1,
+      "hit_flat": 11,
+      "champion": {
+        "model": "logreg",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "label": "triple",
+        "meta": true
+      },
+      "reason": "매수 +25% — 로지스틱회귀 모델이 내일 상승확률을 약 21%로 추정(기준 55% 초과) · 사이징: 신호 원비중 34% → 변동성 타깃 조절 후 25% · 참고: 전 종목 합산으로 모델이 21%±10%p라 말한 238번의 실제 상승 비율 50% (95% 신뢰구간 43%~56% · 보합 1일 포함 · 봉이 빠진 117번은 제외 · 이 종목 단독 표본은 5번으로 축적 중) · 🏛 의회 운용: ml 36% + ma_cross 34% + ml 30% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 30.059999,
+        "bar": "2026-12-10 00:00:00",
+        "weight": 0.25,
+        "decided_bar": "2026-12-09 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "3655cd5a34fe",
+      "data_sha256": "f9c796e78aa1917544ffcb07587d8ebb5dc811d0249bbaea41da65afeb7c9e61",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.2063251824727668,
+      "drift_psi": 0.093,
+      "drift_grade": "안정",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance",
+      "prob_up_cal": 0.5085
     }
   ],
   "pending": {
     "weight": 0.25,
-    "decided_bar": "2026-12-09 00:00:00"
+    "decided_bar": "2026-12-10 00:00:00"
   },
   "market": "us_stock",
   "symbol": "UUP",

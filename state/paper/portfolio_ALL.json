@@ -98432,118 +98432,1242 @@
       "twr_pct": -4.6,
       "day_pct": 0.14,
       "random_pctile": 99.5
+    },
+    {
+      "date": "2026-12-11",
+      "price": 87.18,
+      "weight": 0.4201,
+      "validation_stamp": "2026-12-11/42",
+      "equity": 954134.86,
+      "cost": 0.0,
+      "cost_paid": 9336.54,
+      "fx": {
+        "amount": 0.0,
+        "cost": 0.0,
+        "spread": 0.0025
+      },
+      "tax_estimate": {
+        "year": "2026",
+        "realized": {
+          "foreign": -52454.78,
+          "kr_etf_taxed": 451.94,
+          "exempt": -828.56,
+          "crypto": -15530.03
+        },
+        "foreign_deduction": 2500000,
+        "tax": {
+          "foreign": 0.0,
+          "kr_etf": 69.6,
+          "crypto": 0.0
+        },
+        "total": 69.6,
+        "note": "추정 — 다음 해 5월 납부분. 자산에서 빼지 않고 따로 적는다"
+      },
+      "bench_cost_rate": 0.000732,
+      "return_pct": -4.59,
+      "principal": 1000000.0,
+      "pnl": -45865.14,
+      "hit_rate": null,
+      "fills": [],
+      "impossible_amounts": null,
+      "pending_next_open": {
+        "us_stock:XLU": 0.0051,
+        "us_stock:GOOG": 0.0,
+        "us_stock:GOOGL": 0.0,
+        "us_stock:VNQ": 0.0077,
+        "us_stock:AAPL": 0.0077,
+        "us_stock:XLP": 0.0077,
+        "us_stock:UUP": 0.2466,
+        "us_stock:IEF": 0.0205,
+        "us_stock:LQD": 0.0205,
+        "us_stock:TIP": 0.0205,
+        "us_stock:TLT": 0.0205
+      },
+      "code_sha": "3655cd5a34fe",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "fx_usdkrw": 1317.1,
+      "bar_age_days": {
+        "crypto": 0,
+        "us_stock": 1,
+        "kr_stock": 0
+      },
+      "risk_scale": 1.0,
+      "paused": false,
+      "exposure_scale": 1.0,
+      "drawdown_pct": -7.73,
+      "alloc": {
+        "crypto:BTC/USDT": 0.0006,
+        "crypto:ETH/USDT": 0.0004,
+        "crypto:SOL/USDT": 0.0002,
+        "crypto:BNB/USDT": 0.0007,
+        "crypto:XRP/USDT": 0.0005,
+        "us_stock:SPY": 0.0011,
+        "us_stock:QQQ": 0.001,
+        "us_stock:GLD": 0.0035,
+        "us_stock:SLV": 0.0005,
+        "us_stock:TLT": 0.0066,
+        "us_stock:IEF": 0.0242,
+        "us_stock:LQD": 0.074,
+        "us_stock:TIP": 0.0705,
+        "us_stock:DBC": 0.0115,
+        "us_stock:XLE": 0.0044,
+        "us_stock:XLU": 0.0103,
+        "us_stock:XLP": 0.0108,
+        "us_stock:VNQ": 0.0122,
+        "us_stock:UUP": 0.075,
+        "us_stock:EWJ": 0.0016,
+        "us_stock:VGK": 0.0017,
+        "us_stock:EEM": 0.0009,
+        "us_stock:AAPL": 0.0071,
+        "us_stock:MSFT": 0.0028,
+        "us_stock:NVDA": 0.0001,
+        "us_stock:GOOGL": 0.0006,
+        "us_stock:GOOG": 0.0006,
+        "us_stock:AMZN": 0.0007,
+        "kr_stock:069500.KS": 0.0001,
+        "kr_stock:133690.KS": 0.0018,
+        "kr_stock:132030.KS": 0.0058,
+        "kr_stock:148070.KS": 0.075,
+        "kr_stock:228790.KS": 0.002,
+        "kr_stock:273130.KS": 0.075,
+        "kr_stock:005930.KS": 0.0001,
+        "kr_stock:000660.KS": 0.0001,
+        "kr_stock:035420.KS": 0.0007,
+        "kr_stock:005380.KS": 0.0005,
+        "kr_stock:051910.KS": 0.0003,
+        "kr_stock:105560.KS": 0.0013
+      },
+      "applied": {
+        "us_stock:SPY": 0.0026,
+        "us_stock:QQQ": 0.0026,
+        "us_stock:TLT": 0.0205,
+        "us_stock:IEF": 0.0205,
+        "us_stock:LQD": 0.0205,
+        "us_stock:TIP": 0.0205,
+        "us_stock:DBC": 0.0308,
+        "us_stock:XLE": 0.0051,
+        "us_stock:XLU": 0.0051,
+        "us_stock:XLP": 0.0077,
+        "us_stock:VNQ": 0.0077,
+        "us_stock:UUP": 0.2466,
+        "us_stock:EWJ": 0.0026,
+        "us_stock:VGK": 0.0026,
+        "us_stock:EEM": 0.0026,
+        "us_stock:AAPL": 0.0077,
+        "us_stock:MSFT": 0.0026,
+        "us_stock:AMZN": 0.0077,
+        "kr_stock:228790.KS": 0.0041
+      },
+      "alloc_method": "hrp",
+      "engine": {
+        "name": "trend_core",
+        "variant": "notional50",
+        "selected_by": "engine.json",
+        "asof": "2026-12-11",
+        "target_day": "2026-12-11",
+        "gross": 0.4201,
+        "asset_cap": 0.25,
+        "extra": {
+          "n": 33,
+          "skipped": null
+        }
+      },
+      "cash_waterfall": {
+        "budget_raw": 0.5045,
+        "budget": 0.4867,
+        "signal": 0.2936,
+        "risk": 1.0,
+        "gated": 0.1346,
+        "applied": 0.4201,
+        "cash": 0.5799,
+        "gate_counts": {
+          "full": 0,
+          "partial": 29,
+          "zero": 11
+        },
+        "deferred_lots": 8,
+        "symbols": 40,
+        "cap": 0.075
+      },
+      "vol_target": {
+        "target": 0.12,
+        "ex_ante": 0.00827,
+        "scale": 3.4061,
+        "damp": 1.0,
+        "applied": 3.4061,
+        "proven": false,
+        "reason": "적중률 50.8% (n=1690) — 95% 하한 48.4%가 50% 이하라 동전과 구별 불가"
+      },
+      "stale_marks": null,
+      "skipped_dust": [
+        "crypto:BNB/USDT",
+        "crypto:BTC/USDT",
+        "crypto:ETH/USDT",
+        "crypto:SOL/USDT",
+        "crypto:XRP/USDT",
+        "kr_stock:000660.KS",
+        "kr_stock:005380.KS",
+        "kr_stock:005930.KS",
+        "kr_stock:035420.KS",
+        "kr_stock:051910.KS",
+        "kr_stock:069500.KS",
+        "kr_stock:105560.KS",
+        "kr_stock:132030.KS",
+        "kr_stock:133690.KS",
+        "kr_stock:148070.KS",
+        "kr_stock:273130.KS",
+        "us_stock:BWX",
+        "us_stock:DBA",
+        "us_stock:DBB",
+        "us_stock:EFA",
+        "us_stock:EMB",
+        "us_stock:EWA",
+        "us_stock:EWC",
+        "us_stock:EWG",
+        "us_stock:EWT",
+        "us_stock:EWU",
+        "us_stock:EWY",
+        "us_stock:EWZ",
+        "us_stock:FXA",
+        "us_stock:FXE",
+        "us_stock:FXF",
+        "us_stock:FXI",
+        "us_stock:FXY",
+        "us_stock:GLD",
+        "us_stock:HYG",
+        "us_stock:IBB",
+        "us_stock:INDA",
+        "us_stock:IWM",
+        "us_stock:MDY",
+        "us_stock:MUB",
+        "us_stock:NVDA",
+        "us_stock:SHY",
+        "us_stock:SLV",
+        "us_stock:SMH",
+        "us_stock:UNG",
+        "us_stock:USO",
+        "us_stock:XLB",
+        "us_stock:XLF",
+        "us_stock:XLI",
+        "us_stock:XLK",
+        "us_stock:XLV",
+        "us_stock:XLY",
+        "us_stock:VGK",
+        "kr_stock:228790.KS",
+        "us_stock:SPY"
+      ],
+      "skipped_cooldown": [
+        "us_stock:EEM",
+        "us_stock:QQQ",
+        "us_stock:EWJ",
+        "us_stock:XLE",
+        "us_stock:MSFT",
+        "us_stock:DBC",
+        "us_stock:AMZN"
+      ],
+      "second_opinion": {
+        "checked": 28,
+        "mismatch": null,
+        "unmeasured": 12,
+        "unmeasured_why": {
+          "독립 소스 없음(같은 회사의 같은 자료뿐)": 12
+        },
+        "unmeasured_sample": {
+          "독립 소스 없음(같은 회사의 같은 자료뿐)": "독립 소스 없음(같은 회사의 같은 자료뿐)"
+        }
+      },
+      "turnover": {
+        "filled": 0,
+        "universe": 40,
+        "symbols_ratio": 0.0,
+        "traded": 0.1179
+      },
+      "feature_health": {
+        "optional_max": 10,
+        "optional_possible": 19,
+        "union": 17,
+        "optional_applicable": 17,
+        "coverage": 1.0,
+        "missing_everywhere": [
+          "x_frgn5",
+          "x_inst5"
+        ],
+        "thin": {
+          "floor": 0.5,
+          "features": {
+            "x_oi_chg5": 0.0775
+          },
+          "symbols": 5
+        },
+        "thinnest": {
+          "key": "kr_stock:000660.KS",
+          "n": 7,
+          "applicable": 9,
+          "coverage": 0.7778
+        },
+        "why_missing": {
+          "krx_flows": {
+            "reason": "RuntimeError: KRX가 2026-03-30~2026-12-11 구간에 빈 표를 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
+            "symbols": [
+              "kr_stock:000660.KS",
+              "kr_stock:005380.KS",
+              "kr_stock:005930.KS",
+              "kr_stock:035420.KS",
+              "kr_stock:051910.KS",
+              "kr_stock:069500.KS",
+              "kr_stock:105560.KS",
+              "kr_stock:132030.KS",
+              "kr_stock:133690.KS",
+              "kr_stock:148070.KS",
+              "kr_stock:228790.KS",
+              "kr_stock:273130.KS"
+            ]
+          },
+          "krx_value": {
+            "reason": "RuntimeError: KRX가 2023-06-10~2026-12-11 재무 표를 비워서 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
+            "symbols": [
+              "kr_stock:000660.KS",
+              "kr_stock:005380.KS",
+              "kr_stock:005930.KS",
+              "kr_stock:035420.KS",
+              "kr_stock:051910.KS",
+              "kr_stock:069500.KS",
+              "kr_stock:105560.KS",
+              "kr_stock:132030.KS",
+              "kr_stock:133690.KS",
+              "kr_stock:148070.KS",
+              "kr_stock:228790.KS",
+              "kr_stock:273130.KS"
+            ]
+          }
+        }
+      },
+      "earnings_guard": null,
+      "earnings_calendar": {
+        "symbols": 20,
+        "checked": 20,
+        "known": 6
+      },
+      "validation_gate": {
+        "crypto:BNB/USDT": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.21031746031746032,
+          "dsr": 0.0012372497059914833,
+          "why": "CPCV 최악 경로 수익률 -18.1% (기준: +0% 초과) · 과최적화 확률(PBO) 21% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "crypto:BTC/USDT": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.5357142857142857,
+          "dsr": 4.347355808675957e-11,
+          "why": "CPCV 최악 경로 수익률 -18.0% (기준: +0% 초과) · 과최적화 확률(PBO) 54% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "crypto:ETH/USDT": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.1626984126984127,
+          "dsr": 0.005322247097216459,
+          "why": "CPCV 최악 경로 수익률 -2.1% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "crypto:SOL/USDT": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.5515873015873016,
+          "dsr": 1.5132122576089202e-06,
+          "why": "CPCV 최악 경로 수익률 -15.1% (기준: +0% 초과) · 과최적화 확률(PBO) 55% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "crypto:XRP/USDT": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.24603174603174602,
+          "dsr": 0.0003587023656804744,
+          "why": "CPCV 최악 경로 수익률 -12.6% (기준: +0% 초과) · 과최적화 확률(PBO) 25% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "kr_stock:000660.KS": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.7658730158730159,
+          "dsr": 0.14220111206486574,
+          "why": "과최적화 확률(PBO) 77% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "kr_stock:005380.KS": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.8412698412698413,
+          "dsr": 0.00036940480802133413,
+          "why": "과최적화 확률(PBO) 84% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "kr_stock:005930.KS": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.5396825396825397,
+          "dsr": 0.007366038021067167,
+          "why": "CPCV 최악 경로 수익률 -1.9% (기준: +0% 초과) · 과최적화 확률(PBO) 54% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "kr_stock:035420.KS": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.5674603174603174,
+          "dsr": 0.0006620145794734578,
+          "why": "과최적화 확률(PBO) 57% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "kr_stock:051910.KS": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.6468253968253969,
+          "dsr": 0.004575695380719114,
+          "why": "과최적화 확률(PBO) 65% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "kr_stock:069500.KS": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.623015873015873,
+          "dsr": 0.05413811879480229,
+          "why": "과최적화 확률(PBO) 62% > 기준 20% · 보정 샤프(DSR) 0.05 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "kr_stock:105560.KS": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.17857142857142858,
+          "dsr": 0.006633493016882541,
+          "why": "CPCV 최악 경로 수익률 -3.5% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "kr_stock:132030.KS": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.6666666666666666,
+          "dsr": 0.0015319483750246277,
+          "why": "CPCV 최악 경로 수익률 -3.3% (기준: +0% 초과) · 과최적화 확률(PBO) 67% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "kr_stock:133690.KS": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.34523809523809523,
+          "dsr": 0.02674146810394218,
+          "why": "과최적화 확률(PBO) 35% > 기준 20% · 보정 샤프(DSR) 0.03 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "kr_stock:148070.KS": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.1984126984126984,
+          "dsr": 9.763068131718455e-11,
+          "why": "CPCV 최악 경로 수익률 -15.9% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "kr_stock:228790.KS": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.8015873015873016,
+          "dsr": 0.00026253572858675467,
+          "why": "과최적화 확률(PBO) 80% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "kr_stock:273130.KS": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.7698412698412699,
+          "dsr": 5.551115123125783e-17,
+          "why": "과최적화 확률(PBO) 77% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "us_stock:AAPL": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.6746031746031746,
+          "dsr": 1.3063645861732809e-05,
+          "why": "CPCV 최악 경로 수익률 -0.9% (기준: +0% 초과) · 과최적화 확률(PBO) 67% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:AMZN": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.0,
+          "dsr": 0.0020786983726491237,
+          "why": "CPCV 최악 경로 수익률 -4.8% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:DBC": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.16666666666666666,
+          "dsr": 0.00033968134548256756,
+          "why": "CPCV 최악 경로 수익률 -12.6% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:EEM": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.8690476190476191,
+          "dsr": 0.01827074869325379,
+          "why": "과최적화 확률(PBO) 87% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "us_stock:EWJ": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.7817460317460317,
+          "dsr": 0.005940670643193591,
+          "why": "과최적화 확률(PBO) 78% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "us_stock:GLD": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.3373015873015873,
+          "dsr": 0.00017569092237312844,
+          "why": "CPCV 최악 경로 수익률 -4.3% (기준: +0% 초과) · 과최적화 확률(PBO) 34% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:GOOG": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.17857142857142858,
+          "dsr": 0.00022055409390314695,
+          "why": "CPCV 최악 경로 수익률 -9.6% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:GOOGL": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.3531746031746032,
+          "dsr": 0.0009750856446096856,
+          "why": "CPCV 최악 경로 수익률 -4.4% (기준: +0% 초과) · 과최적화 확률(PBO) 35% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:IEF": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.031746031746031744,
+          "dsr": 4.252514618219294e-09,
+          "why": "CPCV 최악 경로 수익률 -14.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:LQD": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.0,
+          "dsr": 8.251068472631129e-06,
+          "why": "CPCV 최악 경로 수익률 -2.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:MSFT": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.9404761904761905,
+          "dsr": 0.007137598389958144,
+          "why": "과최적화 확률(PBO) 94% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "us_stock:NVDA": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.9404761904761905,
+          "dsr": 0.029077275067852515,
+          "why": "과최적화 확률(PBO) 94% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "us_stock:QQQ": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.05952380952380952,
+          "dsr": 0.0060299565144245615,
+          "why": "CPCV 최악 경로 수익률 -16.0% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:SLV": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.2857142857142857,
+          "dsr": 5.310544692893604e-05,
+          "why": "과최적화 확률(PBO) 29% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:SPY": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.15079365079365079,
+          "dsr": 0.001082655502990415,
+          "why": "CPCV 최악 경로 수익률 -8.1% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:TIP": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.34523809523809523,
+          "dsr": 1.1453893389301584e-11,
+          "why": "CPCV 최악 경로 수익률 -13.7% (기준: +0% 초과) · 과최적화 확률(PBO) 35% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:TLT": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.8214285714285714,
+          "dsr": 3.05789586652061e-07,
+          "why": "과최적화 확률(PBO) 82% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "us_stock:UUP": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.34523809523809523,
+          "dsr": 1.8441864465146285e-05,
+          "why": "CPCV 최악 경로 수익률 -11.8% (기준: +0% 초과) · 과최적화 확률(PBO) 35% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:VGK": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.8253968253968254,
+          "dsr": 0.00012150329428056716,
+          "why": "과최적화 확률(PBO) 83% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "us_stock:VNQ": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.5396825396825397,
+          "dsr": 1.2942307304253386e-05,
+          "why": "CPCV 최악 경로 수익률 -18.0% (기준: +0% 초과) · 과최적화 확률(PBO) 54% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:XLE": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.4007936507936508,
+          "dsr": 2.1591618217520203e-05,
+          "why": "CPCV 최악 경로 수익률 -5.9% (기준: +0% 초과) · 과최적화 확률(PBO) 40% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        },
+        "us_stock:XLP": {
+          "grade": "실패",
+          "scale": 0.0,
+          "pbo": 0.8412698412698413,
+          "dsr": 0.00012354458469887586,
+          "why": "과최적화 확률(PBO) 84% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        },
+        "us_stock:XLU": {
+          "grade": "경고",
+          "scale": 0.5,
+          "pbo": 0.29365079365079366,
+          "dsr": 2.3662126492796087e-05,
+          "why": "CPCV 최악 경로 수익률 -8.8% (기준: +0% 초과) · 과최적화 확률(PBO) 29% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        }
+      },
+      "kelly_caps": {
+        "crypto:BTC/USDT": 0.25,
+        "crypto:ETH/USDT": 0.25,
+        "crypto:SOL/USDT": 0.25,
+        "crypto:BNB/USDT": 0.25,
+        "crypto:XRP/USDT": 0.25,
+        "us_stock:SPY": 0.25,
+        "us_stock:QQQ": 0.25,
+        "us_stock:GLD": 0.25,
+        "us_stock:SLV": 0.25,
+        "us_stock:TLT": 0.25,
+        "us_stock:TIP": 0.25,
+        "us_stock:DBC": 0.25,
+        "us_stock:XLE": 0.25,
+        "us_stock:XLU": 0.25,
+        "us_stock:XLP": 0.25,
+        "us_stock:VNQ": 0.25,
+        "us_stock:UUP": 0.25,
+        "us_stock:EWJ": 0.25,
+        "us_stock:VGK": 0.25,
+        "us_stock:EEM": 0.25,
+        "us_stock:AAPL": 0.25,
+        "us_stock:MSFT": 0.25,
+        "us_stock:NVDA": 0.25,
+        "us_stock:GOOGL": 0.25,
+        "us_stock:GOOG": 0.25,
+        "us_stock:AMZN": 0.25,
+        "kr_stock:069500.KS": 0.25,
+        "kr_stock:133690.KS": 0.25,
+        "kr_stock:132030.KS": 0.25,
+        "kr_stock:148070.KS": 0.25,
+        "kr_stock:273130.KS": 0.25,
+        "kr_stock:005930.KS": 0.25,
+        "kr_stock:000660.KS": 0.25,
+        "kr_stock:035420.KS": 0.25,
+        "kr_stock:051910.KS": 0.25,
+        "kr_stock:105560.KS": 0.25
+      },
+      "xsec_tilt": {
+        "crypto:BTC/USDT": 1.0,
+        "crypto:ETH/USDT": 1.0,
+        "crypto:SOL/USDT": 1.0,
+        "crypto:BNB/USDT": 1.0,
+        "crypto:XRP/USDT": 1.0,
+        "us_stock:SPY": 0.75,
+        "us_stock:QQQ": 0.934,
+        "us_stock:GLD": 1.0,
+        "us_stock:SLV": 1.0,
+        "us_stock:TLT": 1.0,
+        "us_stock:IEF": 1.171,
+        "us_stock:LQD": 1.118,
+        "us_stock:TIP": 1.066,
+        "us_stock:DBC": 1.0,
+        "us_stock:XLE": 0.803,
+        "us_stock:XLU": 0.987,
+        "us_stock:XLP": 1.145,
+        "us_stock:VNQ": 1.013,
+        "us_stock:UUP": 1.197,
+        "us_stock:EWJ": 1.0,
+        "us_stock:VGK": 0.829,
+        "us_stock:EEM": 1.0,
+        "us_stock:AAPL": 1.092,
+        "us_stock:MSFT": 0.908,
+        "us_stock:NVDA": 1.0,
+        "us_stock:GOOGL": 1.0,
+        "us_stock:GOOG": 0.776,
+        "us_stock:AMZN": 1.039,
+        "kr_stock:069500.KS": 0.855,
+        "kr_stock:133690.KS": 1.0,
+        "kr_stock:132030.KS": 1.0,
+        "kr_stock:148070.KS": 1.237,
+        "kr_stock:228790.KS": 1.0,
+        "kr_stock:273130.KS": 1.237,
+        "kr_stock:005930.KS": 1.0,
+        "kr_stock:000660.KS": 1.0,
+        "kr_stock:035420.KS": 1.0,
+        "kr_stock:005380.KS": 0.961,
+        "kr_stock:051910.KS": 1.0,
+        "kr_stock:105560.KS": 0.882
+      },
+      "data_quality": {
+        "gaps": 6545,
+        "spikes": 6,
+        "zero_volume": 0
+      },
+      "champion": {
+        "symbols": 73,
+        "skipped": [],
+        "planned": 40,
+        "skipped_why": null
+      },
+      "lot_infeasible": {
+        "kr_stock:148070.KS": {
+          "budget": 31804.18,
+          "price": 111130.0,
+          "pool_left": 78836.35
+        },
+        "kr_stock:273130.KS": {
+          "budget": 31804.18,
+          "price": 114765.0,
+          "pool_left": 78836.35
+        },
+        "kr_stock:105560.KS": {
+          "budget": 1987.46,
+          "price": 143400.0,
+          "pool_left": 74966.35
+        },
+        "kr_stock:005380.KS": {
+          "budget": 1779.46,
+          "price": 271500.0,
+          "pool_left": 74966.35
+        },
+        "kr_stock:069500.KS": {
+          "budget": 1584.82,
+          "price": 78885.0,
+          "pool_left": 74966.35
+        },
+        "kr_stock:051910.KS": {
+          "budget": 1519.94,
+          "price": 246000.0,
+          "pool_left": 74966.35
+        },
+        "kr_stock:005930.KS": {
+          "budget": 1317.66,
+          "price": 175900.0,
+          "pool_left": 74966.35
+        },
+        "kr_stock:000660.KS": {
+          "budget": 1075.31,
+          "price": 1165000.0,
+          "pool_left": 74966.35
+        }
+      },
+      "lot_priority": {
+        "us_stock:SPY": {
+          "budget": 1987.46,
+          "spent": 2450.14,
+          "price": 926579.83,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:QQQ": {
+          "budget": 1987.46,
+          "spent": 2450.14,
+          "price": 833197.41,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:TLT": {
+          "budget": 15902.57,
+          "spent": 19604.68,
+          "price": 107409.51,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:IEF": {
+          "budget": 15902.57,
+          "spent": 19604.68,
+          "price": 120540.99,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:LQD": {
+          "budget": 15902.57,
+          "spent": 19604.68,
+          "price": 136649.12,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:TIP": {
+          "budget": 15902.57,
+          "spent": 19604.68,
+          "price": 138229.64,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:DBC": {
+          "budget": 23853.37,
+          "spent": 29406.43,
+          "price": 38604.2,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:XLE": {
+          "budget": 3975.88,
+          "spent": 4901.46,
+          "price": 81383.61,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:XLU": {
+          "budget": 3975.88,
+          "spent": 4901.46,
+          "price": 56477.25,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:XLP": {
+          "budget": 5963.34,
+          "spent": 7351.61,
+          "price": 118420.46,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:VNQ": {
+          "budget": 5963.34,
+          "spent": 7351.61,
+          "price": 124373.75,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:UUP": {
+          "budget": 190826.97,
+          "spent": 235251.47,
+          "price": 39868.62,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:EWJ": {
+          "budget": 1987.46,
+          "spent": 2450.14,
+          "price": 114732.58,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:VGK": {
+          "budget": 1987.46,
+          "spent": 2450.14,
+          "price": 110860.3,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:EEM": {
+          "budget": 1987.46,
+          "spent": 2450.14,
+          "price": 75074.7,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:AAPL": {
+          "budget": 5963.34,
+          "spent": 7351.61,
+          "price": 449697.44,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:MSFT": {
+          "budget": 1987.46,
+          "spent": 2450.14,
+          "price": 581631.36,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        },
+        "us_stock:AMZN": {
+          "budget": 5963.34,
+          "spent": 7351.61,
+          "price": 329130.11,
+          "gave_way": [
+            "kr_stock:000660.KS",
+            "kr_stock:005380.KS",
+            "kr_stock:005930.KS",
+            "kr_stock:051910.KS",
+            "kr_stock:069500.KS",
+            "kr_stock:105560.KS",
+            "kr_stock:148070.KS",
+            "kr_stock:273130.KS"
+          ]
+        }
+      },
+      "net_weight": 0.4201,
+      "cash_short": null,
+      "short_refused": null,
+      "fill_refused": null,
+      "data_source": {
+        "crypto:BTC/USDT": "okx",
+        "crypto:ETH/USDT": "okx",
+        "crypto:SOL/USDT": "okx",
+        "crypto:BNB/USDT": "okx",
+        "crypto:XRP/USDT": "okx",
+        "us_stock:SPY": "yfinance",
+        "us_stock:QQQ": "yfinance",
+        "us_stock:GLD": "yfinance",
+        "us_stock:SLV": "yfinance",
+        "us_stock:TLT": "yfinance",
+        "us_stock:IEF": "yfinance",
+        "us_stock:LQD": "yfinance",
+        "us_stock:TIP": "yfinance",
+        "us_stock:DBC": "yfinance",
+        "us_stock:XLE": "yfinance",
+        "us_stock:XLU": "yfinance",
+        "us_stock:XLP": "yfinance",
+        "us_stock:VNQ": "yfinance",
+        "us_stock:UUP": "yfinance",
+        "us_stock:EWJ": "yfinance",
+        "us_stock:VGK": "yfinance",
+        "us_stock:EEM": "yfinance",
+        "us_stock:AAPL": "yfinance",
+        "us_stock:MSFT": "yfinance",
+        "us_stock:NVDA": "yfinance",
+        "us_stock:GOOGL": "yfinance",
+        "us_stock:GOOG": "yfinance",
+        "us_stock:AMZN": "yfinance",
+        "kr_stock:069500.KS": "yfinance",
+        "kr_stock:133690.KS": "yfinance",
+        "kr_stock:132030.KS": "yfinance",
+        "kr_stock:148070.KS": "yfinance",
+        "kr_stock:228790.KS": "yfinance",
+        "kr_stock:273130.KS": "yfinance",
+        "kr_stock:005930.KS": "yfinance",
+        "kr_stock:000660.KS": "yfinance",
+        "kr_stock:035420.KS": "yfinance",
+        "kr_stock:005380.KS": "yfinance",
+        "kr_stock:051910.KS": "yfinance",
+        "kr_stock:105560.KS": "yfinance",
+        "us_stock:IWM": "yfinance",
+        "us_stock:MDY": "yfinance",
+        "us_stock:XLK": "yfinance",
+        "us_stock:XLF": "yfinance",
+        "us_stock:XLV": "yfinance",
+        "us_stock:XLI": "yfinance",
+        "us_stock:XLY": "yfinance",
+        "us_stock:XLB": "yfinance",
+        "us_stock:IBB": "yfinance",
+        "us_stock:SMH": "yfinance",
+        "us_stock:EFA": "yfinance",
+        "us_stock:EWZ": "yfinance",
+        "us_stock:FXI": "yfinance",
+        "us_stock:EWY": "yfinance",
+        "us_stock:EWT": "yfinance",
+        "us_stock:EWA": "yfinance",
+        "us_stock:EWC": "yfinance",
+        "us_stock:EWG": "yfinance",
+        "us_stock:EWU": "yfinance",
+        "us_stock:INDA": "yfinance",
+        "us_stock:SHY": "yfinance",
+        "us_stock:HYG": "yfinance",
+        "us_stock:EMB": "yfinance",
+        "us_stock:BWX": "yfinance",
+        "us_stock:MUB": "yfinance",
+        "us_stock:USO": "yfinance",
+        "us_stock:UNG": "yfinance",
+        "us_stock:DBA": "yfinance",
+        "us_stock:DBB": "yfinance",
+        "us_stock:FXE": "yfinance",
+        "us_stock:FXY": "yfinance",
+        "us_stock:FXF": "yfinance",
+        "us_stock:FXA": "yfinance"
+      },
+      "data_source_fallback": null,
+      "bar_partial": {
+        "crypto:BTC/USDT": 0.4846,
+        "crypto:ETH/USDT": 0.4847,
+        "crypto:SOL/USDT": 0.4847,
+        "crypto:BNB/USDT": 0.4848,
+        "crypto:XRP/USDT": 0.4849
+      },
+      "bars_short": null,
+      "rebalance_band": {
+        "crypto": {
+          "band": 0.15,
+          "source": "가정",
+          "symbol": null,
+          "roundtrip_bp": 30.0,
+          "n": 0,
+          "min_samples": 10,
+          "clipped": "하한"
+        },
+        "kr_stock": {
+          "band": 0.15,
+          "source": "실측",
+          "symbol": null,
+          "roundtrip_bp": 28.0,
+          "n": 545,
+          "min_samples": 10,
+          "clipped": "하한"
+        },
+        "us_stock": {
+          "band": 0.15,
+          "source": "실측",
+          "symbol": null,
+          "roundtrip_bp": 23.0,
+          "n": 1078,
+          "min_samples": 10,
+          "clipped": "하한"
+        }
+      },
+      "twr_pct": -4.59,
+      "day_pct": 0.02,
+      "random_pctile": 99.9
     }
   ],
   "_redo_point": {
-    "bar": "2026-12-10",
+    "bar": "2026-12-11",
     "state": {
       "market": "portfolio",
       "symbol": "ALL",
       "currency": "KRW",
       "start_cash": 1000000.0,
-      "cash": 616551.9966776777,
+      "cash": 619103.3556402622,
       "positions": {
         "us_stock:DBC": {
           "quantity": 0.735647826847142,
           "avg_price": 41898.49362511762,
-          "last_price": 38747.913447000086,
-          "last_price_bar": "2026-12-09"
+          "last_price": 39162.13948733825,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:AAPL": {
           "quantity": 0.020740311882656383,
           "avg_price": 454194.8741751495,
-          "last_price": 464410.8956578374,
-          "last_price_bar": "2026-12-09"
+          "last_price": 464031.169168286,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:XLE": {
           "quantity": 0.08617555180926394,
           "avg_price": 86532.42152669973,
-          "last_price": 82191.7459521927,
-          "last_price_bar": "2026-12-09"
+          "last_price": 82750.27341148071,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:EEM": {
           "quantity": 0.06259243418413346,
           "avg_price": 79271.00505571814,
-          "last_price": 76630.09351615608,
-          "last_price_bar": "2026-12-09"
+          "last_price": 77718.34057617188,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:EWJ": {
           "quantity": 0.040439769949989865,
           "avg_price": 119021.21507260585,
-          "last_price": 117594.79999955744,
-          "last_price_bar": "2026-12-09"
+          "last_price": 118711.4756980408,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:SPY": {
           "quantity": 0.0025683453656998286,
           "avg_price": 990737.0617125764,
-          "last_price": 950150.2080901861,
-          "last_price_bar": "2026-12-09"
+          "last_price": 954684.1920776367,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:AMZN": {
-          "quantity": 0.02147500552075588,
+          "quantity": 0.01399285120924178,
           "avg_price": 342229.9216242057,
-          "last_price": 340296.90555876493,
-          "last_price_bar": "2026-12-09"
+          "last_price": 339260.2994353026,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:XLU": {
           "quantity": 0.16679244400525098,
           "avg_price": 57882.43495186777,
-          "last_price": 57347.96109339595,
-          "last_price_bar": "2026-12-09"
+          "last_price": 57590.609234936535,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:VGK": {
           "quantity": 0.02209173409382318,
           "avg_price": 120676.83303173818,
-          "last_price": 113817.06890722364,
-          "last_price_bar": "2026-12-09"
+          "last_price": 114509.41305092163,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:MSFT": {
           "quantity": 0.0039739841002990745,
           "avg_price": 729678.198394239,
-          "last_price": 625528.2525767088,
-          "last_price_bar": "2026-12-09"
+          "last_price": 603160.205167383,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:VNQ": {
           "quantity": 0.07635192472186626,
           "avg_price": 127165.30925286484,
-          "last_price": 125832.33695303649,
-          "last_price_bar": "2026-12-09"
+          "last_price": 126825.79213225096,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:XLP": {
           "quantity": 0.07628033895649859,
           "avg_price": 122208.80977255851,
-          "last_price": 120651.08661035448,
-          "last_price_bar": "2026-12-09"
+          "last_price": 120384.39148848876,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:UUP": {
           "quantity": 5.724150431988004,
           "avg_price": 39078.866103527835,
-          "last_price": 39285.714330833405,
-          "last_price_bar": "2026-12-09"
+          "last_price": 39412.41959268646,
+          "last_price_bar": "2026-12-10"
         },
         "kr_stock:228790.KS": {
           "quantity": 0.9993504222255534,
           "avg_price": 3500.0,
-          "last_price": 3870.0,
-          "last_price_bar": "2026-12-09"
+          "last_price": 3930.0,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:QQQ": {
           "quantity": 0.005636047395566845,
           "avg_price": 858419.3219035909,
-          "last_price": 852257.2873005867,
-          "last_price_bar": "2026-12-09"
+          "last_price": 861079.6989996582,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:GOOG": {
           "quantity": 0.006342434776762192,
           "avg_price": 376810.84631903097,
-          "last_price": 367357.48845773935,
-          "last_price_bar": "2026-12-09"
+          "last_price": 366975.46129665524,
+          "last_price_bar": "2026-12-10"
         },
         "us_stock:GOOGL": {
           "quantity": 0.0062512594585819375,
           "avg_price": 382298.1686728634,
-          "last_price": 373247.05337268114,
-          "last_price_bar": "2026-12-09"
+          "last_price": 372178.65441506356,
+          "last_price_bar": "2026-12-10"
         }
       },
       "base_prices": {
@@ -98623,7 +99747,7 @@
         "us_stock:FXF": 142247.2887936188,
         "us_stock:FXA": 92734.98883219901
       },
-      "last_bar": "2026-12-09",
+      "last_bar": "2026-12-10",
       "deposits": [],
       "restarted": {
         "date": "2026-08-13",
@@ -98635,34 +99759,34 @@
       },
       "risk_scale": 1.0,
       "prev_weights": {
-        "crypto:BTC/USDT": 0.0,
-        "crypto:ETH/USDT": 0.018587,
-        "crypto:SOL/USDT": 0.0,
+        "crypto:BTC/USDT": 0.001493,
+        "crypto:ETH/USDT": 0.021499,
+        "crypto:SOL/USDT": 0.001494,
         "crypto:BNB/USDT": 0.0,
         "crypto:XRP/USDT": 0.0,
-        "us_stock:SPY": 0.370002,
-        "us_stock:QQQ": 0.21362,
-        "us_stock:GLD": 0.030916,
+        "us_stock:SPY": 0.362572,
+        "us_stock:QQQ": 0.0,
+        "us_stock:GLD": 0.0,
         "us_stock:SLV": 0.0,
         "us_stock:TLT": 0.0,
-        "us_stock:IEF": 0.647013,
-        "us_stock:LQD": 0.0,
+        "us_stock:IEF": 0.709203,
+        "us_stock:LQD": 0.19341,
         "us_stock:TIP": 0.0,
-        "us_stock:DBC": 0.715798,
+        "us_stock:DBC": 0.712198,
         "us_stock:XLE": 0.0,
         "us_stock:XLU": 0.0,
-        "us_stock:XLP": 0.585363,
-        "us_stock:VNQ": 0.071303,
-        "us_stock:UUP": 0.999952,
-        "us_stock:EWJ": 0.192028,
-        "us_stock:VGK": 0.234331,
+        "us_stock:XLP": 0.637628,
+        "us_stock:VNQ": 0.125556,
+        "us_stock:UUP": 0.999966,
+        "us_stock:EWJ": 0.0,
+        "us_stock:VGK": 0.0,
         "us_stock:EEM": 0.0,
-        "us_stock:AAPL": 0.147187,
-        "us_stock:MSFT": 0.13771,
+        "us_stock:AAPL": 0.151434,
+        "us_stock:MSFT": 0.056321,
         "us_stock:NVDA": 0.0,
         "us_stock:GOOGL": 0.0,
-        "us_stock:GOOG": 0.053923,
-        "us_stock:AMZN": 0.176431,
+        "us_stock:GOOG": 0.073899,
+        "us_stock:AMZN": 0.199143,
         "kr_stock:069500.KS": 0.0,
         "kr_stock:133690.KS": 0.0,
         "kr_stock:132030.KS": 0.0,
@@ -98671,21 +99795,16 @@
         "kr_stock:273130.KS": 0.999999,
         "kr_stock:005930.KS": 0.0,
         "kr_stock:000660.KS": 0.0,
-        "kr_stock:035420.KS": 0.02769,
-        "kr_stock:005380.KS": 0.020921,
+        "kr_stock:035420.KS": 0.05159,
+        "kr_stock:005380.KS": 0.039868,
         "kr_stock:051910.KS": 0.0,
-        "kr_stock:105560.KS": 0.003269
+        "kr_stock:105560.KS": 0.039751
       },
       "pending": {
-        "us_stock:AMZN": {
-          "weight": 0.005017,
-          "slice": 1.0,
-          "decided_bar": "2026-12-08 00:00:00"
-        },
         "us_stock:UUP": {
-          "weight": 0.240797,
+          "weight": 0.240758,
           "slice": 1.0,
-          "decided_bar": "2026-12-08 00:00:00"
+          "decided_bar": "2026-12-09 00:00:00"
         }
       },
       "last_trade": {
@@ -98694,7 +99813,7 @@
         "crypto:BTC/USDT": "2026-11-20",
         "crypto:SOL/USDT": "2026-12-04",
         "crypto:BNB/USDT": "2026-11-20",
-        "us_stock:AMZN": "2026-12-02",
+        "us_stock:AMZN": "2026-12-10",
         "kr_stock:051910.KS": "2026-08-20",
         "kr_stock:105560.KS": "2026-11-10",
         "us_stock:GOOGL": "2026-12-07",
@@ -98726,7 +99845,7 @@
         "kr_stock:133690.KS": "2026-10-06",
         "kr_stock:132030.KS": "2026-10-12"
       },
-      "cost_paid": 9328.61,
+      "cost_paid": 9336.54,
       "cost_paid_seed": {
         "amount": 762.71,
         "records": 4,
@@ -98747,7 +99866,7 @@
           "kr_stock:132030.KS": 451.94,
           "us_stock:QQQ": -82.8,
           "us_stock:EEM": -1532.26,
-          "us_stock:AMZN": -27.48,
+          "us_stock:AMZN": -30.34,
           "us_stock:EWJ": -30.95,
           "us_stock:SLV": -1368.38,
           "us_stock:GOOG": -15300.93,
@@ -98777,104 +99896,104 @@
     "us_stock:DBC": {
       "quantity": 0.735647826847142,
       "avg_price": 41898.49362511762,
-      "last_price": 39162.13948733825,
-      "last_price_bar": "2026-12-10"
+      "last_price": 38604.19958101655,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:AAPL": {
       "quantity": 0.020740311882656383,
       "avg_price": 454194.8741751495,
-      "last_price": 464031.169168286,
-      "last_price_bar": "2026-12-10"
+      "last_price": 449697.4350175783,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:XLE": {
       "quantity": 0.08617555180926394,
       "avg_price": 86532.42152669973,
-      "last_price": 82750.27341148071,
-      "last_price_bar": "2026-12-10"
+      "last_price": 81383.60869729612,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:EEM": {
       "quantity": 0.06259243418413346,
       "avg_price": 79271.00505571814,
-      "last_price": 77718.34057617188,
-      "last_price_bar": "2026-12-10"
+      "last_price": 75074.69860839844,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:EWJ": {
       "quantity": 0.040439769949989865,
       "avg_price": 119021.21507260585,
-      "last_price": 118711.4756980408,
-      "last_price_bar": "2026-12-10"
+      "last_price": 114732.57967718504,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:SPY": {
       "quantity": 0.0025683453656998286,
       "avg_price": 990737.0617125764,
-      "last_price": 954684.1920776367,
-      "last_price_bar": "2026-12-10"
+      "last_price": 926579.832824707,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:AMZN": {
       "quantity": 0.01399285120924178,
       "avg_price": 342229.9216242057,
-      "last_price": 339260.2994353026,
-      "last_price_bar": "2026-12-10"
+      "last_price": 329130.1120952759,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:XLU": {
       "quantity": 0.16679244400525098,
       "avg_price": 57882.43495186777,
-      "last_price": 57590.609234936535,
-      "last_price_bar": "2026-12-10"
+      "last_price": 56477.24835993955,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:VGK": {
       "quantity": 0.02209173409382318,
       "avg_price": 120676.83303173818,
-      "last_price": 114509.41305092163,
-      "last_price_bar": "2026-12-10"
+      "last_price": 110860.30253338628,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:MSFT": {
       "quantity": 0.0039739841002990745,
       "avg_price": 729678.198394239,
-      "last_price": 603160.205167383,
-      "last_price_bar": "2026-12-10"
+      "last_price": 581631.3572576903,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:VNQ": {
       "quantity": 0.07635192472186626,
       "avg_price": 127165.30925286484,
-      "last_price": 126825.79213225096,
-      "last_price_bar": "2026-12-10"
+      "last_price": 124373.75109652709,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:XLP": {
       "quantity": 0.07628033895649859,
       "avg_price": 122208.80977255851,
-      "last_price": 120384.39148848876,
-      "last_price_bar": "2026-12-10"
+      "last_price": 118420.46362829581,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:UUP": {
       "quantity": 5.724150431988004,
       "avg_price": 39078.866103527835,
-      "last_price": 39412.41959268646,
-      "last_price_bar": "2026-12-10"
+      "last_price": 39868.61686390685,
+      "last_price_bar": "2026-12-11"
     },
     "kr_stock:228790.KS": {
       "quantity": 0.9993504222255534,
       "avg_price": 3500.0,
-      "last_price": 3930.0,
-      "last_price_bar": "2026-12-10"
+      "last_price": 3870.0,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:QQQ": {
       "quantity": 0.005636047395566845,
       "avg_price": 858419.3219035909,
-      "last_price": 861079.6989996582,
-      "last_price_bar": "2026-12-10"
+      "last_price": 833197.4123999029,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:GOOG": {
       "quantity": 0.006342434776762192,
       "avg_price": 376810.84631903097,
-      "last_price": 366975.46129665524,
-      "last_price_bar": "2026-12-10"
+      "last_price": 353430.6026253663,
+      "last_price_bar": "2026-12-11"
     },
     "us_stock:GOOGL": {
       "quantity": 0.0062512594585819375,
       "avg_price": 382298.1686728634,
-      "last_price": 372178.65441506356,
-      "last_price_bar": "2026-12-10"
+      "last_price": 358224.8658299558,
+      "last_price_bar": "2026-12-11"
     }
   },
   "base_prices": {
@@ -98954,7 +100073,7 @@
     "us_stock:FXF": 142247.2887936188,
     "us_stock:FXA": 92734.98883219901
   },
-  "last_bar": "2026-12-10",
+  "last_bar": "2026-12-11",
   "deposits": [],
   "restarted": {
     "date": "2026-08-13",
@@ -98966,35 +100085,35 @@
   },
   "risk_scale": 1.0,
   "prev_weights": {
-    "crypto:BTC/USDT": 0.001493,
-    "crypto:ETH/USDT": 0.021499,
-    "crypto:SOL/USDT": 0.001494,
+    "crypto:BTC/USDT": 0.0,
+    "crypto:ETH/USDT": 0.0,
+    "crypto:SOL/USDT": 0.0,
     "crypto:BNB/USDT": 0.0,
     "crypto:XRP/USDT": 0.0,
-    "us_stock:SPY": 0.362572,
-    "us_stock:QQQ": 0.0,
+    "us_stock:SPY": 0.000309,
+    "us_stock:QQQ": 0.065222,
     "us_stock:GLD": 0.0,
     "us_stock:SLV": 0.0,
     "us_stock:TLT": 0.0,
-    "us_stock:IEF": 0.709203,
-    "us_stock:LQD": 0.19341,
-    "us_stock:TIP": 0.0,
-    "us_stock:DBC": 0.712198,
-    "us_stock:XLE": 0.0,
-    "us_stock:XLU": 0.0,
-    "us_stock:XLP": 0.637628,
-    "us_stock:VNQ": 0.125556,
-    "us_stock:UUP": 0.999966,
+    "us_stock:IEF": 0.762752,
+    "us_stock:LQD": 0.321237,
+    "us_stock:TIP": 0.20259,
+    "us_stock:DBC": 0.0,
+    "us_stock:XLE": 0.002914,
+    "us_stock:XLU": 0.130553,
+    "us_stock:XLP": 0.572166,
+    "us_stock:VNQ": 0.186002,
+    "us_stock:UUP": 0.999976,
     "us_stock:EWJ": 0.0,
-    "us_stock:VGK": 0.0,
+    "us_stock:VGK": 0.023952,
     "us_stock:EEM": 0.0,
-    "us_stock:AAPL": 0.151434,
-    "us_stock:MSFT": 0.056321,
+    "us_stock:AAPL": 0.245935,
+    "us_stock:MSFT": 0.063432,
     "us_stock:NVDA": 0.0,
     "us_stock:GOOGL": 0.0,
-    "us_stock:GOOG": 0.073899,
-    "us_stock:AMZN": 0.199143,
-    "kr_stock:069500.KS": 0.0,
+    "us_stock:GOOG": 0.001801,
+    "us_stock:AMZN": 0.191744,
+    "kr_stock:069500.KS": 0.037453,
     "kr_stock:133690.KS": 0.0,
     "kr_stock:132030.KS": 0.0,
     "kr_stock:148070.KS": 0.999999,
@@ -99002,16 +100121,66 @@
     "kr_stock:273130.KS": 0.999999,
     "kr_stock:005930.KS": 0.0,
     "kr_stock:000660.KS": 0.0,
-    "kr_stock:035420.KS": 0.05159,
-    "kr_stock:005380.KS": 0.039868,
+    "kr_stock:035420.KS": 0.0,
+    "kr_stock:005380.KS": 0.067851,
     "kr_stock:051910.KS": 0.0,
-    "kr_stock:105560.KS": 0.039751
+    "kr_stock:105560.KS": 0.053733
   },
   "pending": {
-    "us_stock:UUP": {
-      "weight": 0.240758,
+    "us_stock:XLU": {
+      "weight": 0.005137,
       "slice": 1.0,
-      "decided_bar": "2026-12-09 00:00:00"
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:GOOG": {
+      "weight": 0.0,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:GOOGL": {
+      "weight": 0.0,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:VNQ": {
+      "weight": 0.007705,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:AAPL": {
+      "weight": 0.007705,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:XLP": {
+      "weight": 0.007705,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:UUP": {
+      "weight": 0.24656,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:IEF": {
+      "weight": 0.020547,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:LQD": {
+      "weight": 0.020547,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:TIP": {
+      "weight": 0.020547,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
+    },
+    "us_stock:TLT": {
+      "weight": 0.020547,
+      "slice": 1.0,
+      "decided_bar": "2026-12-10 00:00:00"
     }
   },
   "last_trade": {
