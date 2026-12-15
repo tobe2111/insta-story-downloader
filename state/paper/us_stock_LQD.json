@@ -1,8 +1,8 @@
 {
-  "cash": 3498.4951084739632,
-  "quantity": 61.2206235297848,
-  "avg_price": 103.62999725341797,
-  "last_bar": "2026-12-14 00:00:00",
+  "cash": 1845.296432823895,
+  "quantity": 77.11258149099687,
+  "avg_price": 103.69903645901252,
+  "last_bar": "2026-12-15 00:00:00",
   "history": [
     {
       "date": "2026-08-21",
@@ -3973,11 +3973,62 @@
       "kelly_cap": null,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-15",
+      "price": 104.06999969482422,
+      "weight": 0.0,
+      "held_weight": 0.813,
+      "fractional_lot": false,
+      "equity": 9870.4,
+      "return_pct": -1.3,
+      "hit_rate": 0.4827586206896552,
+      "hit_n": 29,
+      "hit_lo": 0.3138581933079522,
+      "hit_hi": 0.6556926202943085,
+      "hit_conclusive": false,
+      "live_hit": 0.5,
+      "live_hit_n": 26,
+      "live_hit_flat": 1,
+      "hit_flat": 1,
+      "champion": {
+        "model": "logreg",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "calibrate": "sigmoid"
+      },
+      "reason": "관망 (현금) — 로지스틱회귀 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 48% + ml 28% + ml 24% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 103.964996,
+        "bar": "2026-12-15 00:00:00",
+        "weight": 0.8133,
+        "decided_bar": "2026-12-14 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "02d430327c31",
+      "data_sha256": "bfc211524e888e8d583830e2a195833ab6a41a917a9323960f6764e13bdca93a",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.49093030311657104,
+      "drift_psi": 0.2124,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": null,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
-    "weight": 0.8133,
-    "decided_bar": "2026-12-14 00:00:00"
+    "weight": 0.0,
+    "decided_bar": "2026-12-15 00:00:00"
   },
   "market": "us_stock",
   "symbol": "LQD",

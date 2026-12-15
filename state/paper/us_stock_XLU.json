@@ -2,7 +2,7 @@
   "cash": 10035.786029021398,
   "quantity": 0.0,
   "avg_price": 0.0,
-  "last_bar": "2026-12-14 00:00:00",
+  "last_bar": "2026-12-15 00:00:00",
   "history": [
     {
       "date": "2026-08-21",
@@ -4053,11 +4053,64 @@
       "kelly_cap": 0.25,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-15",
+      "price": 41.88999938964844,
+      "weight": 0.0,
+      "held_weight": 0.0,
+      "fractional_lot": false,
+      "equity": 10035.79,
+      "return_pct": 0.36,
+      "hit_rate": 0.5853658536585366,
+      "hit_n": 41,
+      "hit_lo": 0.433668353568366,
+      "hit_hi": 0.7224366917466984,
+      "hit_conclusive": false,
+      "live_hit": 0.525,
+      "live_hit_n": 40,
+      "live_hit_flat": 1,
+      "hit_flat": 0,
+      "champion": {
+        "model": "logreg",
+        "threshold": 0.6,
+        "train_window": 250,
+        "retrain_every": 20,
+        "label": "triple",
+        "meta": true,
+        "sizing": "binary"
+      },
+      "reason": "관망 (현금) — 로지스틱회귀 모델의 상승확률이 기준(60%)에 못 미쳐 관망 · 🏛 의회 운용: ml 35% + rebalance_flow 35% + ml 30% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 42.189999,
+        "bar": "2026-12-15 00:00:00",
+        "weight": 0.0,
+        "decided_bar": "2026-12-14 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "02d430327c31",
+      "data_sha256": "f682e1caaedf764d57a0db2c96703b6240b3933dffacdbb541f4314e5e1a2739",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": null,
+      "drift_psi": 0.2715,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
     "weight": 0.0,
-    "decided_bar": "2026-12-14 00:00:00"
+    "decided_bar": "2026-12-15 00:00:00"
   },
   "market": "us_stock",
   "symbol": "XLU",
