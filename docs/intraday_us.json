@@ -3,20 +3,20 @@
   "label": "미국주식 장중 실험 — 가상 자금 · 실제 돈이 아닙니다",
   "currency": "USD",
   "start_cash": 10000.0,
-  "equity": 9764.87,
-  "return_pct": -2.3513,
-  "gross_return_pct": -0.3861,
-  "cost_paid": 196.52,
+  "equity": 9759.99,
+  "return_pct": -2.4001,
+  "gross_return_pct": -0.4298,
+  "cost_paid": 197.03,
   "cost_basis_bp": {
     "kr_stock": 14.0,
     "us_stock": 6.0,
     "crypto": 15.0,
     "kr_stock_etf": 6.5
   },
-  "trades_total": 1147,
-  "rounds_total": 333,
+  "trades_total": 1149,
+  "rounds_total": 334,
   "since": "2026-08-19T13:52:01+00:00",
-  "last_time": "2026-12-15T05:31:50+09:00",
+  "last_time": "2026-12-16T00:34:58+09:00",
   "observed_gap_minutes": 4405.033333333334,
   "market_hours": "미국 정규장(뉴욕 09:30~16:00)에서만 판단·체결 — 장 밖 회차는 기록이 없습니다",
   "quote_source": "무료 공개 시세(야후) — 비공식 경로라 요청이 몰리면 막힐 수 있습니다. 못 받은 종목은 그 회차를 쉽니다",
@@ -24,7 +24,9 @@
     "AAPL": 1.23207321,
     "TLT": 5.19526278,
     "TIP": 4.05038842,
-    "UUP": 14.03295467
+    "UUP": 14.03295467,
+    "VNQ": 4.45579143,
+    "AMZN": 1.66344416
   },
   "rule_changes": [
     {
@@ -184,7 +186,7 @@
     "caveat": "13F 공시는 분기말 후 최대 45일 뒤에야 나오고 롱·미국주식만 담깁니다 — 우리가 보는 순간 그 매수는 최대 4.5개월 묵은 것이라, 저명 투자자가 '지금 사라'는 신호가 아니라 '지난 분기에 들고 있었다'는 참고입니다.",
     "strength": 0.15,
     "strength_pct": 15,
-    "strength_why": "앞선다는 증거가 약하다(t=-2.77 < 1.35 또는 차이≤0) — 중립 유지."
+    "strength_why": "앞선다는 증거가 약하다(t=-2.38 < 1.35 또는 차이≤0) — 중립 유지."
   },
   "holdings": [
     {
@@ -192,59 +194,83 @@
       "direction": "long",
       "quantity": 1.232073213,
       "avg_cost": 345.91000366,
-      "last_price": 331.58999634,
+      "last_price": 329.07998657,
       "currency": "USD",
-      "value": 408.5432,
+      "value": 405.4506,
       "cost": 426.1864,
-      "pnl": -17.6433,
-      "pnl_pct": -4.1398
+      "pnl": -20.7358,
+      "pnl_pct": -4.8654
+    },
+    {
+      "symbol": "AMZN",
+      "direction": "long",
+      "quantity": 1.6634441627,
+      "avg_cost": 255.11500549,
+      "last_price": 255.11500549,
+      "currency": "USD",
+      "value": 424.3696,
+      "cost": 424.3696,
+      "pnl": 0.0,
+      "pnl_pct": 0.0
     },
     {
       "symbol": "TIP",
       "direction": "long",
       "quantity": 4.050388417,
       "avg_cost": 104.9598999,
-      "last_price": 105.08000183,
+      "last_price": 105.01000214,
       "currency": "USD",
-      "value": 425.6148,
+      "value": 425.3313,
       "cost": 425.1284,
-      "pnl": 0.4865,
-      "pnl_pct": 0.1144
+      "pnl": 0.2029,
+      "pnl_pct": 0.0477
     },
     {
       "symbol": "TLT",
       "direction": "long",
       "quantity": 5.1952627802,
       "avg_cost": 81.83000183,
-      "last_price": 82.26499939,
+      "last_price": 82.05870056,
       "currency": "USD",
-      "value": 427.3883,
+      "value": 426.3165,
       "cost": 425.1284,
-      "pnl": 2.2599,
-      "pnl_pct": 0.5316
+      "pnl": 1.1882,
+      "pnl_pct": 0.2795
     },
     {
       "symbol": "UUP",
       "direction": "long",
       "quantity": 14.0329546707,
       "avg_cost": 30.29500008,
-      "last_price": 30.30470085,
+      "last_price": 30.30999947,
       "currency": "USD",
-      "value": 425.2645,
+      "value": 425.3388,
       "cost": 425.1284,
-      "pnl": 0.1361,
-      "pnl_pct": 0.032
+      "pnl": 0.2105,
+      "pnl_pct": 0.0495
+    },
+    {
+      "symbol": "VNQ",
+      "direction": "long",
+      "quantity": 4.4557914346,
+      "avg_cost": 95.23999786,
+      "last_price": 95.23999786,
+      "currency": "USD",
+      "value": 424.3696,
+      "cost": 424.3696,
+      "pnl": 0.0,
+      "pnl_pct": 0.0
     }
   ],
   "holdings_total": {
-    "pnl": -14.7608,
-    "counted": 4,
+    "pnl": -19.1342,
+    "counted": 6,
     "unknown": 0
   },
   "deployed": {
-    "gross": 1686.8108,
-    "pct": 17.2743,
-    "cash": 8078.0592,
+    "gross": 2531.1764,
+    "pct": 25.9342,
+    "cash": 7228.8136,
     "unknown": 0
   },
   "risk_scale": 1.0,
@@ -1581,16 +1607,20 @@
     [
       "2026-12-15T05:31:50+09:00",
       9764.87
+    ],
+    [
+      "2026-12-16T00:34:58+09:00",
+      9759.99
     ]
   ],
-  "hold_return_pct": -14.283,
+  "hold_return_pct": -14.8111,
   "season": {
     "n": 2,
     "since": "2026-11-10",
     "approved": "2026-11-10 사장님 — \"트랙들 다시 시작하자\"",
     "start_equity": 9849.74,
-    "return_pct": -0.86,
-    "operated_return_pct": -0.86,
+    "return_pct": -0.91,
+    "operated_return_pct": -0.91,
     "previous": [
       {
         "n": 1,
@@ -1606,49 +1636,51 @@
     "mode_label": "단타(1시간봉 신호대로 사고팔기)",
     "mode_since": null,
     "decision": {
-      "date": "2026-12-14",
+      "date": "2026-12-15",
       "incumbent": "trade",
       "choice": "trade",
-      "n_days": 81,
-      "t": -1.024,
+      "n_days": 82,
+      "t": -1.172,
       "t_needed": 1.35,
       "table": {
         "hold": {
-          "n": 79,
-          "pct": -9.303,
-          "incumbent_pct": -2.222,
-          "t": -1.238
+          "n": 80,
+          "pct": -10.068,
+          "incumbent_pct": -2.385,
+          "t": -1.347
         },
         "trade_15m": {
-          "n": 81,
-          "pct": -3.596,
-          "incumbent_pct": -2.177,
-          "t": -1.024
+          "n": 82,
+          "pct": -3.979,
+          "incumbent_pct": -2.341,
+          "t": -1.172
         },
         "trade": {
-          "n": 81,
+          "n": 82,
           "t": null,
           "incumbent_pct": null,
-          "pct": -2.177
+          "pct": -2.341
         }
       },
-      "hold_pct": -9.303,
-      "trade_pct": -2.177,
+      "hold_pct": -10.068,
+      "trade_pct": -2.341,
       "best_challenger": "trade_15m",
       "reason": "keep"
     },
     "switches": [],
     "start_cash": 10000.0,
-    "equity": 9764.87,
-    "return_pct": -2.3513,
-    "cost_paid": 196.52,
+    "equity": 9759.99,
+    "return_pct": -2.4001,
+    "cost_paid": 197.03,
     "mdd_pct": -3.53,
     "inherited_from_experiment": "2026-10-12",
     "positions": {
       "AAPL": 1.23207321,
       "TLT": 5.19526278,
       "TIP": 4.05038842,
-      "UUP": 14.03295467
+      "UUP": 14.03295467,
+      "VNQ": 4.45579143,
+      "AMZN": 1.66344416
     },
     "rule": {
       "window_days": 90,
@@ -1678,8 +1710,8 @@
   "limit_shadow": {
     "since": "2026-11-11T00:32:15+09:00",
     "start_equity": 9847.68,
-    "equity": 9811.12,
-    "return_pct_since": -0.3713,
+    "equity": 9806.72,
+    "return_pct_since": -0.4159,
     "cost_paid": 10.77,
     "filled_total": 365,
     "unfilled_total": 8,
@@ -1688,39 +1720,17 @@
   "ladder": [
     {
       "timeframe": "15m",
-      "equity": 9603.06,
-      "return_pct": -3.9694,
-      "hold_return_pct": -14.2775,
-      "trades_total": 1569,
-      "cost_paid": 297.02,
-      "rounds_total": 333,
+      "equity": 9599.28,
+      "return_pct": -4.0072,
+      "hold_return_pct": -14.8053,
+      "trades_total": 1573,
+      "cost_paid": 297.71,
+      "rounds_total": 334,
       "since": "2026-08-19T13:52:01+00:00"
     }
   ],
   "ladder_note": "주기별 트랙은 같은 전략·같은 체결 규칙에 봉 주기만 다릅니다. 트랙 수가 늘면 우연히 좋아 보이는 주기가 나올 확률도 늘어납니다 — 판정은 본 실험(1시간)의 90일 기준만 유효하고, 사다리는 참고 진단입니다. 지금은 15분까지만 돕니다 — 무료 공개 시세로 5분 트랙을 돌리면 요청이 막혀 오히려 기록이 비기 때문입니다.",
   "recent_trades": [
-    {
-      "time": "2026-12-10T02:41:37+09:00",
-      "symbol": "GOOG",
-      "side": "sell",
-      "notional": -266.4,
-      "price": 277.5299987792969,
-      "cost": 0.1598,
-      "signal": 0.0635,
-      "realized_pnl": -1.5325,
-      "avg_cost": 278.959991
-    },
-    {
-      "time": "2026-12-10T03:30:26+09:00",
-      "symbol": "SLV",
-      "side": "sell",
-      "notional": -426.27,
-      "price": 41.345001220703125,
-      "cost": 0.2558,
-      "signal": 0.0,
-      "realized_pnl": -0.3588,
-      "avg_cost": 41.355
-    },
     {
       "time": "2026-12-10T04:31:19+09:00",
       "symbol": "DBC",
@@ -2100,6 +2110,24 @@
       "signal": 0.0,
       "realized_pnl": -2.8954,
       "avg_cost": 57.32
+    },
+    {
+      "time": "2026-12-16T00:34:58+09:00",
+      "symbol": "VNQ",
+      "side": "buy",
+      "notional": 424.37,
+      "price": 95.23999786376953,
+      "cost": 0.2546,
+      "signal": 1.0
+    },
+    {
+      "time": "2026-12-16T00:34:58+09:00",
+      "symbol": "AMZN",
+      "side": "buy",
+      "notional": 424.37,
+      "price": 255.11500549316406,
+      "cost": 0.2546,
+      "signal": 1.0
     }
   ],
   "honest_limits": [
@@ -2113,9 +2141,9 @@
   "rule": "본 계좌 미국 챔피언과 같은 규칙·같은 비용 모델을 1시간봉에 적용 — 빈도의 효과만 분리해 잽니다",
   "krw": {
     "rate": 1323.3199,
-    "equity": 12922047.0,
+    "equity": 12915589.0,
     "start_cash": 13233199.0,
-    "pnl": -311152.0,
+    "pnl": -317610.0,
     "assumed_peg": false,
     "note": "읽기 편하라고 덧붙인 환산입니다 — 이 계좌의 단위는 USD이고, 시드와 지금 자산을 **같은 환율**로 바꿨으므로 퍼센트 수익률은 USD 기준과 같습니다. 환율 변동은 이 실험의 성적에 들어가지 않습니다."
   }
