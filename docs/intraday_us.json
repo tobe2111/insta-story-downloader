@@ -3,20 +3,20 @@
   "label": "미국주식 장중 실험 — 가상 자금 · 실제 돈이 아닙니다",
   "currency": "USD",
   "start_cash": 10000.0,
-  "equity": 9759.22,
-  "return_pct": -2.4078,
-  "gross_return_pct": -0.4308,
-  "cost_paid": 197.7,
+  "equity": 9759.66,
+  "return_pct": -2.4034,
+  "gross_return_pct": -0.4218,
+  "cost_paid": 198.16,
   "cost_basis_bp": {
     "kr_stock": 14.0,
     "us_stock": 6.0,
     "crypto": 15.0,
     "kr_stock_etf": 6.5
   },
-  "trades_total": 1153,
-  "rounds_total": 337,
+  "trades_total": 1155,
+  "rounds_total": 338,
   "since": "2026-08-19T13:52:01+00:00",
-  "last_time": "2026-12-16T03:37:32+09:00",
+  "last_time": "2026-12-16T04:38:20+09:00",
   "observed_gap_minutes": 4405.033333333334,
   "market_hours": "미국 정규장(뉴욕 09:30~16:00)에서만 판단·체결 — 장 밖 회차는 기록이 없습니다",
   "quote_source": "무료 공개 시세(야후) — 비공식 경로라 요청이 몰리면 막힐 수 있습니다. 못 받은 종목은 그 회차를 쉽니다",
@@ -24,7 +24,9 @@
     "AAPL": 1.23207321,
     "TLT": 5.19526278,
     "TIP": 4.05038842,
-    "UUP": 14.03295467
+    "UUP": 14.03295467,
+    "SLV": 10.90599233,
+    "MSFT": 0.80790491
   },
   "rule_changes": [
     {
@@ -192,59 +194,83 @@
       "direction": "long",
       "quantity": 1.232073213,
       "avg_cost": 345.91000366,
-      "last_price": 329.04501343,
+      "last_price": 330.01998901,
       "currency": "USD",
-      "value": 405.4075,
+      "value": 406.6088,
       "cost": 426.1864,
-      "pnl": -20.7789,
-      "pnl_pct": -4.8755
+      "pnl": -19.5777,
+      "pnl_pct": -4.5937
+    },
+    {
+      "symbol": "MSFT",
+      "direction": "long",
+      "quantity": 0.8079049107,
+      "avg_cost": 425.79000854,
+      "last_price": 425.79000854,
+      "currency": "USD",
+      "value": 343.9978,
+      "cost": 343.9978,
+      "pnl": 0.0,
+      "pnl_pct": 0.0
+    },
+    {
+      "symbol": "SLV",
+      "direction": "long",
+      "quantity": 10.9059923314,
+      "avg_cost": 38.91009903,
+      "last_price": 38.91009903,
+      "currency": "USD",
+      "value": 424.3532,
+      "cost": 424.3532,
+      "pnl": 0.0,
+      "pnl_pct": 0.0
     },
     {
       "symbol": "TIP",
       "direction": "long",
       "quantity": 4.050388417,
       "avg_cost": 104.9598999,
-      "last_price": 105.10500336,
+      "last_price": 105.04499817,
       "currency": "USD",
-      "value": 425.7161,
+      "value": 425.473,
       "cost": 425.1284,
-      "pnl": 0.5877,
-      "pnl_pct": 0.1382
+      "pnl": 0.3447,
+      "pnl_pct": 0.0811
     },
     {
       "symbol": "TLT",
       "direction": "long",
       "quantity": 5.1952627802,
       "avg_cost": 81.83000183,
-      "last_price": 82.30000305,
+      "last_price": 82.25,
       "currency": "USD",
-      "value": 427.5701,
+      "value": 427.3104,
       "cost": 425.1284,
-      "pnl": 2.4418,
-      "pnl_pct": 0.5744
+      "pnl": 2.182,
+      "pnl_pct": 0.5133
     },
     {
       "symbol": "UUP",
       "direction": "long",
       "quantity": 14.0329546707,
       "avg_cost": 30.29500008,
-      "last_price": 30.24500084,
+      "last_price": 30.25989914,
       "currency": "USD",
-      "value": 424.4267,
+      "value": 424.6358,
       "cost": 425.1284,
-      "pnl": -0.7016,
-      "pnl_pct": -0.165
+      "pnl": -0.4926,
+      "pnl_pct": -0.1159
     }
   ],
   "holdings_total": {
-    "pnl": -18.451,
-    "counted": 4,
+    "pnl": -17.5436,
+    "counted": 6,
     "unknown": 0
   },
   "deployed": {
-    "gross": 1683.1204,
-    "pct": 17.2465,
-    "cash": 8076.0996,
+    "gross": 2452.379,
+    "pct": 25.1277,
+    "cash": 7307.281,
     "unknown": 0
   },
   "risk_scale": 1.0,
@@ -1597,16 +1623,20 @@
     [
       "2026-12-16T03:37:32+09:00",
       9759.22
+    ],
+    [
+      "2026-12-16T04:38:20+09:00",
+      9759.66
     ]
   ],
-  "hold_return_pct": -15.3293,
+  "hold_return_pct": -15.1344,
   "season": {
     "n": 2,
     "since": "2026-11-10",
     "approved": "2026-11-10 사장님 — \"트랙들 다시 시작하자\"",
     "start_equity": 9849.74,
-    "return_pct": -0.92,
-    "operated_return_pct": -0.92,
+    "return_pct": -0.91,
+    "operated_return_pct": -0.91,
     "previous": [
       {
         "n": 1,
@@ -1655,16 +1685,18 @@
     },
     "switches": [],
     "start_cash": 10000.0,
-    "equity": 9759.22,
-    "return_pct": -2.4078,
-    "cost_paid": 197.7,
+    "equity": 9759.66,
+    "return_pct": -2.4034,
+    "cost_paid": 198.16,
     "mdd_pct": -3.53,
     "inherited_from_experiment": "2026-10-12",
     "positions": {
       "AAPL": 1.23207321,
       "TLT": 5.19526278,
       "TIP": 4.05038842,
-      "UUP": 14.03295467
+      "UUP": 14.03295467,
+      "SLV": 10.90599233,
+      "MSFT": 0.80790491
     },
     "rule": {
       "window_days": 90,
@@ -1694,47 +1726,27 @@
   "limit_shadow": {
     "since": "2026-11-11T00:32:15+09:00",
     "start_equity": 9847.68,
-    "equity": 9806.43,
-    "return_pct_since": -0.4189,
-    "cost_paid": 10.95,
-    "filled_total": 370,
+    "equity": 9807.33,
+    "return_pct_since": -0.4097,
+    "cost_paid": 10.97,
+    "filled_total": 371,
     "unfilled_total": 8,
     "note": "같은 신호·지정가 체결 복제 계좌 — 슬리피지를 아끼는 대신 미체결 위험을 집니다. 본 실험과의 자산 차이가 체결 방식의 효과입니다."
   },
   "ladder": [
     {
       "timeframe": "15m",
-      "equity": 9596.4,
-      "return_pct": -4.036,
-      "hold_return_pct": -15.3243,
-      "trades_total": 1582,
-      "cost_paid": 299.29,
-      "rounds_total": 337,
+      "equity": 9597.02,
+      "return_pct": -4.0298,
+      "hold_return_pct": -15.1296,
+      "trades_total": 1583,
+      "cost_paid": 299.54,
+      "rounds_total": 338,
       "since": "2026-08-19T13:52:01+00:00"
     }
   ],
   "ladder_note": "주기별 트랙은 같은 전략·같은 체결 규칙에 봉 주기만 다릅니다. 트랙 수가 늘면 우연히 좋아 보이는 주기가 나올 확률도 늘어납니다 — 판정은 본 실험(1시간)의 90일 기준만 유효하고, 사다리는 참고 진단입니다. 지금은 15분까지만 돕니다 — 무료 공개 시세로 5분 트랙을 돌리면 요청이 막혀 오히려 기록이 비기 때문입니다.",
   "recent_trades": [
-    {
-      "time": "2026-12-10T05:32:14+09:00",
-      "symbol": "VNQ",
-      "side": "buy",
-      "notional": 187.97,
-      "price": 95.45999908447266,
-      "cost": 0.1128,
-      "signal": 0.4411
-    },
-    {
-      "time": "2026-12-10T05:32:14+09:00",
-      "symbol": "GOOG",
-      "side": "sell",
-      "notional": -200.28,
-      "price": 275.04998779296875,
-      "cost": 0.1202,
-      "signal": 0.0,
-      "realized_pnl": -0.9148,
-      "avg_cost": 276.14131
-    },
     {
       "time": "2026-12-10T05:32:14+09:00",
       "symbol": "AMZN",
@@ -2116,6 +2128,24 @@
       "signal": 0.0,
       "realized_pnl": -0.4336,
       "avg_cost": 423.859985
+    },
+    {
+      "time": "2026-12-16T04:38:20+09:00",
+      "symbol": "SLV",
+      "side": "buy",
+      "notional": 424.35,
+      "price": 38.910099029541016,
+      "cost": 0.2546,
+      "signal": 1.0
+    },
+    {
+      "time": "2026-12-16T04:38:20+09:00",
+      "symbol": "MSFT",
+      "side": "buy",
+      "notional": 344.0,
+      "price": 425.7900085449219,
+      "cost": 0.2064,
+      "signal": 0.8106
     }
   ],
   "honest_limits": [
@@ -2129,9 +2159,9 @@
   "rule": "본 계좌 미국 챔피언과 같은 규칙·같은 비용 모델을 1시간봉에 적용 — 빈도의 효과만 분리해 잽니다",
   "krw": {
     "rate": 1323.3199,
-    "equity": 12914570.0,
+    "equity": 12915153.0,
     "start_cash": 13233199.0,
-    "pnl": -318629.0,
+    "pnl": -318047.0,
     "assumed_peg": false,
     "note": "읽기 편하라고 덧붙인 환산입니다 — 이 계좌의 단위는 USD이고, 시드와 지금 자산을 **같은 환율**로 바꿨으므로 퍼센트 수익률은 USD 기준과 같습니다. 환율 변동은 이 실험의 성적에 들어가지 않습니다."
   }
