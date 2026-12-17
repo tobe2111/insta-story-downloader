@@ -2,7 +2,7 @@
   "cash": 7843.11090649054,
   "quantity": 0.4414103709516045,
   "avg_price": 3980.0,
-  "last_bar": "2026-12-16 00:00:00",
+  "last_bar": "2026-12-17 00:00:00",
   "history": [
     {
       "date": "2026-08-21",
@@ -4078,11 +4078,67 @@
       "kelly_cap": null,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-17",
+      "price": 3890.0,
+      "weight": 0.0,
+      "held_weight": 0.1796,
+      "fractional_lot": true,
+      "equity": 9560.2,
+      "return_pct": -4.4,
+      "hit_rate": 0.4375,
+      "hit_n": 80,
+      "hit_lo": 0.3341368457196415,
+      "hit_hi": 0.5465906213134304,
+      "hit_conclusive": false,
+      "live_hit": 0.3448275862068966,
+      "live_hit_n": 29,
+      "live_hit_flat": 0,
+      "hit_flat": 2,
+      "champion": {
+        "model": "gb",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "calibrate": "isotonic",
+        "label": "cost",
+        "meta": true,
+        "sample_weight": "decay",
+        "label_cost": 0.0012,
+        "sizing": "binary"
+      },
+      "reason": "관망 (현금) — 그라디언트부스팅 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 44% + ml 32% + ml 24% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 3900.0,
+        "bar": "2026-12-17 00:00:00",
+        "weight": 0.1729,
+        "decided_bar": "2026-12-16 00:00:00"
+      },
+      "fill_cost": 0.00065,
+      "code_sha": "39aa2e2a0d6b",
+      "data_sha256": "a14037fcb7771078818e336ad90f977aefa4c49a4ca4d07f8961ba744a48a24c",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.44750593095012564,
+      "drift_psi": 0.2341,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": null,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
-    "weight": 0.1729,
-    "decided_bar": "2026-12-16 00:00:00"
+    "weight": 0.0,
+    "decided_bar": "2026-12-17 00:00:00"
   },
   "market": "kr_stock",
   "symbol": "228790.KS",

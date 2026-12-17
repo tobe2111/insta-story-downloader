@@ -2,7 +2,7 @@
   "cash": 9994.713832540305,
   "quantity": 0.0,
   "avg_price": 0.0,
-  "last_bar": "2026-12-16 00:00:00",
+  "last_bar": "2026-12-17 00:00:00",
   "history": [
     {
       "date": "2026-08-21",
@@ -3898,11 +3898,64 @@
       "kelly_cap": 0.25,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-17",
+      "price": 339.19000244140625,
+      "weight": 0.0,
+      "held_weight": 0.0,
+      "fractional_lot": false,
+      "equity": 9994.71,
+      "return_pct": -0.05,
+      "hit_rate": 0.5875,
+      "hit_n": 80,
+      "hit_lo": 0.4780384112688303,
+      "hit_hi": 0.6889431348848691,
+      "hit_conclusive": false,
+      "live_hit": 0.4791666666666667,
+      "live_hit_n": 48,
+      "live_hit_flat": 0,
+      "hit_flat": 0,
+      "champion": {
+        "model": "logreg",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "calibrate": "sigmoid",
+        "label": "triple",
+        "meta": true
+      },
+      "reason": "관망 (현금) — 로지스틱회귀 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 54% + ml 46% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 335.73999,
+        "bar": "2026-12-17 00:00:00",
+        "weight": 0.0,
+        "decided_bar": "2026-12-16 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "39aa2e2a0d6b",
+      "data_sha256": "71ffbd28c6963e4e81979454b3c2eedb881a8c8686aa5d1fcc103d25ed25a456",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": null,
+      "drift_psi": 0.3117,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
     "weight": 0.0,
-    "decided_bar": "2026-12-16 00:00:00"
+    "decided_bar": "2026-12-17 00:00:00"
   },
   "market": "us_stock",
   "symbol": "GLD",
