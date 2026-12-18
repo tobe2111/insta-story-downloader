@@ -1007,7 +1007,7 @@
       "calibrate": "sigmoid"
     },
     "promotions": 0,
-    "trials_total": 3764,
+    "trials_total": 3819,
     "parliament": [
       {
         "strategy": "ml",
@@ -1018,21 +1018,8 @@
           "retrain_every": 20,
           "calibrate": "sigmoid"
         },
-        "weight": 0.3928,
+        "weight": 0.4342,
         "alt_weight": 0.1667
-      },
-      {
-        "strategy": "ml",
-        "params": {
-          "model": "gb",
-          "threshold": 0.55,
-          "train_window": 250,
-          "retrain_every": 20,
-          "calibrate": "sigmoid",
-          "pool": "universe"
-        },
-        "weight": 0.3593,
-        "alt_weight": 0.6666
       },
       {
         "strategy": "ml",
@@ -1043,22 +1030,34 @@
           "retrain_every": 20,
           "calibrate": "sigmoid"
         },
-        "weight": 0.2479,
+        "weight": 0.311,
+        "alt_weight": 0.6666
+      },
+      {
+        "strategy": "ml",
+        "params": {
+          "model": "gb",
+          "threshold": 0.55,
+          "train_window": 250,
+          "retrain_every": 20,
+          "calibrate": "sigmoid"
+        },
+        "weight": 0.2547,
         "alt_weight": 0.1667
       }
     ],
-    "last_run_asof": "2026-12-17"
+    "last_run_asof": "2026-12-18"
   },
   "us_stock:TIP": {
     "strategy": "expiry_week",
     "params": {},
     "promotions": 0,
-    "trials_total": 3731,
+    "trials_total": 3782,
     "parliament": [
       {
         "strategy": "expiry_week",
         "params": {},
-        "weight": 0.4148,
+        "weight": 0.4007,
         "alt_weight": 0.6666
       },
       {
@@ -1069,7 +1068,7 @@
           "train_window": 250,
           "retrain_every": 20
         },
-        "weight": 0.3516,
+        "weight": 0.3416,
         "alt_weight": 0.1667
       },
       {
@@ -1082,11 +1081,11 @@
           "label": "triple",
           "meta": true
         },
-        "weight": 0.2335,
+        "weight": 0.2577,
         "alt_weight": 0.1667
       }
     ],
-    "last_run_asof": "2026-12-17"
+    "last_run_asof": "2026-12-18"
   },
   "us_stock:DBC": {
     "strategy": "psar",
