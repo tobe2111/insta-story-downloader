@@ -48,5 +48,75 @@
   "code": "closed",
   "decided": false,
   "closed_on": "2026-11-09"
+ },
+ "gen2_concentration": {
+  "name": "2세대 집중 배분(상위 K개, 점수 비례) vs 본 계좌(균등 조각)",
+  "judge_on": "2026-12-17",
+  "judged_on": "2026-12-18",
+  "on_fail": "현행(균등 조각) 유지 + 결과 공개",
+  "comparisons": 1,
+  "pairs": {
+   "gen2:main-concentrated": {
+    "n": 106,
+    "mean_daily_pct": 0.0072,
+    "t": 0.112,
+    "p": 0.9107,
+    "alpha": 0.05,
+    "decided": true,
+    "verdict": "차이 없음(우연과 구별 안 됨)"
+   }
+  },
+  "adoption_hold": {
+   "rule": "최대낙폭이 본 계좌의 1.5배를 넘으면 채택 보류 — 수익이 위험을 사서 온 것이면 승리가 아닙니다",
+   "mdd_pct": 11.272,
+   "base_mdd_pct": 7.872,
+   "ratio": 1.43,
+   "days": 107,
+   "held": false
+  },
+  "decided": true,
+  "verdict": "차이 없음(우연과 구별 안 됨) — 현행 유지",
+  "code": "no_difference",
+  "significant_pairs": []
+ },
+ "alloc_ladder": {
+  "name": "배분 사다리(HRP vs ERC vs 균등 vs 역변동성)",
+  "judge_on": "2026-12-17",
+  "judged_on": "2026-12-18",
+  "on_fail": "현행(HRP) 유지 + 결과 공개",
+  "comparisons": 3,
+  "pairs": {
+   "alloc:hrp-erc": {
+    "n": 109,
+    "mean_daily_pct": 0.0163,
+    "t": 1.405,
+    "p": 0.16,
+    "alpha": 0.0167,
+    "decided": true,
+    "verdict": "차이 없음(우연과 구별 안 됨)"
+   },
+   "alloc:hrp-equal": {
+    "n": 109,
+    "mean_daily_pct": 0.0191,
+    "t": 1.482,
+    "p": 0.1385,
+    "alpha": 0.0167,
+    "decided": true,
+    "verdict": "차이 없음(우연과 구별 안 됨)"
+   },
+   "alloc:hrp-inv_vol": {
+    "n": 109,
+    "mean_daily_pct": 0.0087,
+    "t": 1.158,
+    "p": 0.247,
+    "alpha": 0.0167,
+    "decided": true,
+    "verdict": "차이 없음(우연과 구별 안 됨)"
+   }
+  },
+  "decided": true,
+  "verdict": "차이 없음(우연과 구별 안 됨) — 현행 유지",
+  "code": "no_difference",
+  "significant_pairs": []
  }
 }
