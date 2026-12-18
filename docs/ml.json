@@ -6,15 +6,15 @@
     "by_strategy": {
       "ma_cross": 4,
       "bollinger": 2,
-      "psar": 2,
+      "breakout": 2,
       "fomc_drift": 3,
       "turn_of_month": 3,
       "ml": 14,
       "ibs": 1,
-      "breakout": 1,
       "cross_rank": 2,
       "ichimoku": 1,
       "buy_hold": 2,
+      "psar": 1,
       "connors_rsi2": 1,
       "rebalance_flow": 2,
       "expiry_week": 2,
@@ -25,9 +25,9 @@
       {
         "key": "crypto:BNB/USDT",
         "strategy": "ma_cross",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-18",
         "promotions": 0,
-        "trials": 5198
+        "trials": 5253
       },
       {
         "key": "crypto:BTC/USDT",
@@ -39,23 +39,23 @@
       {
         "key": "crypto:ETH/USDT",
         "strategy": "ma_cross",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-18",
         "promotions": 1,
-        "trials": 5192
+        "trials": 5247
       },
       {
         "key": "crypto:SOL/USDT",
         "strategy": "bollinger",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-18",
         "promotions": 0,
-        "trials": 4887
+        "trials": 4938
       },
       {
         "key": "crypto:XRP/USDT",
-        "strategy": "psar",
-        "trained_on": "2026-12-17",
+        "strategy": "breakout",
+        "trained_on": "2026-12-18",
         "promotions": 0,
-        "trials": 5015
+        "trials": 5066
       },
       {
         "key": "kr_stock:000660.KS",
@@ -179,9 +179,9 @@
       {
         "key": "us_stock:GLD",
         "strategy": "ml",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-16",
         "promotions": 0,
-        "trials": 3923
+        "trials": 3978
       },
       {
         "key": "us_stock:GOOG",
@@ -200,16 +200,16 @@
       {
         "key": "us_stock:IEF",
         "strategy": "ma_cross",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-16",
         "promotions": 0,
-        "trials": 3677
+        "trials": 3732
       },
       {
         "key": "us_stock:LQD",
         "strategy": "ml",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-18",
         "promotions": 0,
-        "trials": 3764
+        "trials": 3819
       },
       {
         "key": "us_stock:META",
@@ -235,37 +235,37 @@
       {
         "key": "us_stock:QQQ",
         "strategy": "turn_of_month",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-16",
         "promotions": 0,
-        "trials": 4269
+        "trials": 4324
       },
       {
         "key": "us_stock:SLV",
         "strategy": "cross_rank",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-16",
         "promotions": 0,
-        "trials": 4071
+        "trials": 4126
       },
       {
         "key": "us_stock:SPY",
         "strategy": "ml",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-16",
         "promotions": 0,
-        "trials": 4341
+        "trials": 4396
       },
       {
         "key": "us_stock:TIP",
         "strategy": "expiry_week",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-18",
         "promotions": 0,
-        "trials": 3731
+        "trials": 3782
       },
       {
         "key": "us_stock:TLT",
         "strategy": "expiry_week",
-        "trained_on": "2026-12-17",
+        "trained_on": "2026-12-16",
         "promotions": 0,
-        "trials": 3663
+        "trials": 3714
       },
       {
         "key": "us_stock:TSLA",
@@ -320,13 +320,13 @@
     "promotions": 2
   },
   "live": {
-    "hits": 1121,
-    "n": 2342,
-    "hit_rate": 0.4787,
-    "ci_lo": 0.4585,
-    "ci_hi": 0.4989,
+    "hits": 1135,
+    "n": 2363,
+    "hit_rate": 0.4803,
+    "ci_lo": 0.4602,
+    "ci_hi": 0.5005,
     "beats_chance": false,
-    "worse_than_chance": true,
+    "worse_than_chance": false,
     "per_symbol": [
       {
         "symbol": "crypto_BTC_USDT",
@@ -345,8 +345,8 @@
       },
       {
         "symbol": "kr_stock_105560.KS",
-        "hit_rate": 0.4231,
-        "n": 78
+        "hit_rate": 0.4304,
+        "n": 79
       },
       {
         "symbol": "crypto_BNB_USDT",
@@ -354,13 +354,13 @@
         "n": 77
       },
       {
-        "symbol": "crypto_XRP_USDT",
-        "hit_rate": 0.4079,
-        "n": 76
+        "symbol": "us_stock_MSFT",
+        "hit_rate": 0.4935,
+        "n": 77
       },
       {
-        "symbol": "us_stock_MSFT",
-        "hit_rate": 0.4868,
+        "symbol": "crypto_XRP_USDT",
+        "hit_rate": 0.4079,
         "n": 76
       },
       {
@@ -380,18 +380,18 @@
       },
       {
         "symbol": "us_stock_SPY",
-        "hit_rate": 0.4265,
-        "n": 68
+        "hit_rate": 0.4348,
+        "n": 69
       },
       {
         "symbol": "us_stock_XLE",
-        "hit_rate": 0.5588,
-        "n": 68
+        "hit_rate": 0.5652,
+        "n": 69
       },
       {
         "symbol": "us_stock_AAPL",
-        "hit_rate": 0.4627,
-        "n": 67
+        "hit_rate": 0.4706,
+        "n": 68
       },
       {
         "symbol": "us_stock_VNQ",
@@ -400,17 +400,22 @@
       },
       {
         "symbol": "us_stock_QQQ",
-        "hit_rate": 0.4769,
-        "n": 65
+        "hit_rate": 0.4848,
+        "n": 66
       },
       {
         "symbol": "us_stock_GOOG",
-        "hit_rate": 0.4219,
-        "n": 64
+        "hit_rate": 0.4308,
+        "n": 65
       },
       {
         "symbol": "us_stock_GOOGL",
         "hit_rate": 0.5156,
+        "n": 64
+      },
+      {
+        "symbol": "us_stock_UUP",
+        "hit_rate": 0.6406,
         "n": 64
       },
       {
@@ -424,18 +429,13 @@
         "n": 63
       },
       {
-        "symbol": "us_stock_UUP",
-        "hit_rate": 0.6508,
-        "n": 63
+        "symbol": "us_stock_XLP",
+        "hit_rate": 0.5082,
+        "n": 61
       },
       {
         "symbol": "us_stock_NVDA",
         "hit_rate": 0.4,
-        "n": 60
-      },
-      {
-        "symbol": "us_stock_XLP",
-        "hit_rate": 0.5,
         "n": 60
       },
       {
@@ -445,32 +445,37 @@
       },
       {
         "symbol": "kr_stock_000660.KS",
-        "hit_rate": 0.463,
-        "n": 54
+        "hit_rate": 0.4727,
+        "n": 55
       },
       {
         "symbol": "kr_stock_273130.KS",
-        "hit_rate": 0.717,
-        "n": 53
+        "hit_rate": 0.7037,
+        "n": 54
       },
       {
         "symbol": "us_stock_SLV",
+        "hit_rate": 0.4906,
+        "n": 53
+      },
+      {
+        "symbol": "us_stock_TLT",
         "hit_rate": 0.4808,
         "n": 52
       },
       {
-        "symbol": "us_stock_TLT",
-        "hit_rate": 0.4902,
-        "n": 51
-      },
-      {
         "symbol": "kr_stock_148070.KS",
-        "hit_rate": 0.6735,
-        "n": 49
+        "hit_rate": 0.66,
+        "n": 50
       },
       {
         "symbol": "kr_stock_005930.KS",
         "hit_rate": 0.5,
+        "n": 48
+      },
+      {
+        "symbol": "kr_stock_132030.KS",
+        "hit_rate": 0.4375,
         "n": 48
       },
       {
@@ -479,14 +484,14 @@
         "n": 48
       },
       {
-        "symbol": "kr_stock_132030.KS",
-        "hit_rate": 0.4255,
-        "n": 47
+        "symbol": "kr_stock_035420.KS",
+        "hit_rate": 0.5,
+        "n": 44
       },
       {
-        "symbol": "kr_stock_035420.KS",
-        "hit_rate": 0.4884,
-        "n": 43
+        "symbol": "us_stock_XLU",
+        "hit_rate": 0.5366,
+        "n": 41
       },
       {
         "symbol": "kr_stock_133690.KS",
@@ -494,24 +499,19 @@
         "n": 40
       },
       {
-        "symbol": "us_stock_XLU",
-        "hit_rate": 0.525,
-        "n": 40
-      },
-      {
         "symbol": "us_stock_TIP",
-        "hit_rate": 0.3714,
-        "n": 35
+        "hit_rate": 0.3611,
+        "n": 36
       },
       {
         "symbol": "us_stock_VGK",
-        "hit_rate": 0.3125,
-        "n": 32
+        "hit_rate": 0.3333,
+        "n": 33
       },
       {
         "symbol": "kr_stock_005380.KS",
-        "hit_rate": 0.3333,
-        "n": 30
+        "hit_rate": 0.3226,
+        "n": 31
       },
       {
         "symbol": "kr_stock_228790.KS",
@@ -525,17 +525,17 @@
       },
       {
         "symbol": "us_stock_IEF",
-        "hit_rate": 0.3913,
-        "n": 23
+        "hit_rate": 0.375,
+        "n": 24
       }
     ]
   },
   "insample": {
-    "hit_rate": 0.5239,
-    "n": 8431
+    "hit_rate": 0.5258,
+    "n": 8618
   },
   "calibration": {
-    "pairs": 1742,
+    "pairs": 1754,
     "table": [
       {
         "lo": 0.0,
@@ -560,11 +560,11 @@
       {
         "lo": 0.2,
         "hi": 0.3,
-        "n": 132,
-        "said": 0.2513,
-        "actual": 0.4848,
-        "ci_lo": 0.4012,
-        "ci_hi": 0.5693,
+        "n": 133,
+        "said": 0.2509,
+        "actual": 0.4812,
+        "ci_lo": 0.398,
+        "ci_hi": 0.5654,
         "confirmed": true
       },
       {
@@ -580,31 +580,31 @@
       {
         "lo": 0.4,
         "hi": 0.5,
-        "n": 286,
-        "said": 0.4539,
-        "actual": 0.486,
-        "ci_lo": 0.4287,
-        "ci_hi": 0.5437,
+        "n": 291,
+        "said": 0.454,
+        "actual": 0.4845,
+        "ci_lo": 0.4277,
+        "ci_hi": 0.5418,
         "confirmed": false
       },
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 344,
-        "said": 0.5438,
-        "actual": 0.5233,
-        "ci_lo": 0.4705,
-        "ci_hi": 0.5755,
+        "n": 345,
+        "said": 0.5437,
+        "actual": 0.5246,
+        "ci_lo": 0.472,
+        "ci_hi": 0.5768,
         "confirmed": false
       },
       {
         "lo": 0.6,
         "hi": 0.7,
-        "n": 188,
-        "said": 0.6498,
-        "actual": 0.4096,
-        "ci_lo": 0.3418,
-        "ci_hi": 0.481,
+        "n": 189,
+        "said": 0.6495,
+        "actual": 0.4127,
+        "ci_lo": 0.3449,
+        "ci_hi": 0.4839,
         "confirmed": true
       },
       {
@@ -620,33 +620,33 @@
       {
         "lo": 0.8,
         "hi": 0.9,
-        "n": 122,
-        "said": 0.848,
-        "actual": 0.5082,
-        "ci_lo": 0.4206,
-        "ci_hi": 0.5953,
+        "n": 123,
+        "said": 0.8481,
+        "actual": 0.5122,
+        "ci_lo": 0.4248,
+        "ci_hi": 0.5988,
         "confirmed": true
       },
       {
         "lo": 0.9,
         "hi": 1.0,
-        "n": 110,
+        "n": 113,
         "said": 0.9457,
-        "actual": 0.5091,
-        "ci_lo": 0.4169,
-        "ci_hi": 0.6006,
+        "actual": 0.5221,
+        "ci_lo": 0.4308,
+        "ci_hi": 0.612,
         "confirmed": true
       }
     ],
     "confident_up": {
-      "n": 568,
-      "actual": 0.4683
+      "n": 573,
+      "actual": 0.4729
     },
     "confident_down": {
-      "n": 544,
-      "actual": 0.4522
+      "n": 545,
+      "actual": 0.4514
     },
-    "correlation": 0.0134
+    "correlation": 0.0182
   },
   "drift": {
     "grades": {
@@ -658,17 +658,17 @@
     "worst": [
       {
         "symbol": "kr_stock_148070.KS",
-        "psi": 1.0146,
+        "psi": 1.0321,
         "grade": "심한 드리프트"
       },
       {
         "symbol": "kr_stock_105560.KS",
-        "psi": 0.8748,
+        "psi": 0.8657,
         "grade": "드리프트"
       },
       {
         "symbol": "us_stock_SLV",
-        "psi": 0.8268,
+        "psi": 0.8062,
         "grade": "드리프트"
       },
       {
@@ -678,12 +678,12 @@
       },
       {
         "symbol": "us_stock_NVDA",
-        "psi": 0.4045,
+        "psi": 0.4363,
         "grade": "주의 (표본 잡음 범위)"
       },
       {
         "symbol": "us_stock_TLT",
-        "psi": 0.3695,
+        "psi": 0.3989,
         "grade": "주의 (표본 잡음 범위)"
       },
       {
