@@ -1125,7 +1125,7 @@
       "mult": 3.0
     },
     "promotions": 0,
-    "trials_total": 3503,
+    "trials_total": 3558,
     "parliament": [
       {
         "strategy": "supertrend",
@@ -1133,7 +1133,7 @@
           "period": 10,
           "mult": 3.0
         },
-        "weight": 0.3928,
+        "weight": 0.4097,
         "alt_weight": 0.1667
       },
       {
@@ -1144,20 +1144,23 @@
           "train_window": 250,
           "retrain_every": 20
         },
-        "weight": 0.33,
-        "alt_weight": 0.6666
+        "weight": 0.372,
+        "alt_weight": 0.3917
       },
       {
-        "strategy": "breakout",
+        "strategy": "ml",
         "params": {
-          "window": 55,
-          "exit_window": 20
+          "model": "gb",
+          "threshold": 0.55,
+          "train_window": 250,
+          "retrain_every": 20,
+          "pool": "universe"
         },
-        "weight": 0.2771,
-        "alt_weight": 0.1667
+        "weight": 0.2183,
+        "alt_weight": 0.4417
       }
     ],
-    "last_run_asof": "2026-12-17"
+    "last_run_asof": "2026-12-18"
   },
   "us_stock:XLU": {
     "strategy": "ml",
@@ -1171,7 +1174,7 @@
       "sizing": "binary"
     },
     "promotions": 0,
-    "trials_total": 3487,
+    "trials_total": 3542,
     "parliament": [
       {
         "strategy": "ml",
@@ -1184,8 +1187,8 @@
           "meta": true,
           "sizing": "binary"
         },
-        "weight": 0.3401,
-        "alt_weight": 0.2417
+        "weight": 0.351,
+        "alt_weight": 0.2667
       },
       {
         "strategy": "ml",
@@ -1197,17 +1200,17 @@
           "label": "cost",
           "label_cost": 0.003
         },
-        "weight": 0.3398,
+        "weight": 0.3424,
         "alt_weight": 0.2167
       },
       {
         "strategy": "rebalance_flow",
         "params": {},
-        "weight": 0.3201,
-        "alt_weight": 0.5416
+        "weight": 0.3066,
+        "alt_weight": 0.5166
       }
     ],
-    "last_run_asof": "2026-12-17"
+    "last_run_asof": "2026-12-18"
   },
   "us_stock:XLP": {
     "strategy": "turtle",
