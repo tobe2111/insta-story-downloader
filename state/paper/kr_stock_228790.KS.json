@@ -1,8 +1,8 @@
 {
-  "cash": 9576.72608153775,
-  "quantity": 0.0,
-  "avg_price": 0.0,
-  "last_bar": "2026-12-18 00:00:00",
+  "cash": 7615.412580038819,
+  "quantity": 0.509763192676108,
+  "avg_price": 3845.0,
+  "last_bar": "2026-12-21 00:00:00",
   "history": [
     {
       "date": "2026-08-21",
@@ -4191,11 +4191,67 @@
       "bar_partial": null,
       "data_source": "yfinance",
       "prob_up_cal": 0.4375
+    },
+    {
+      "date": "2026-12-21",
+      "price": 3775.0,
+      "weight": 0.1379,
+      "held_weight": 0.2017,
+      "fractional_lot": true,
+      "equity": 9539.77,
+      "return_pct": -4.6,
+      "hit_rate": 0.4375,
+      "hit_n": 96,
+      "hit_lo": 0.34256663889153366,
+      "hit_hi": 0.5372429795440685,
+      "hit_conclusive": false,
+      "live_hit": 0.3448275862068966,
+      "live_hit_n": 29,
+      "live_hit_flat": 1,
+      "hit_flat": 2,
+      "champion": {
+        "model": "gb",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "calibrate": "isotonic",
+        "label": "cost",
+        "meta": true,
+        "sample_weight": "decay",
+        "label_cost": 0.0012,
+        "sizing": "binary"
+      },
+      "reason": "매수 +14% — 그라디언트부스팅 모델이 내일 상승확률을 약 47%로 추정(기준 55% 초과) · 사이징: 신호 원비중 27% → 변동성 타깃 조절 후 14% · 참고: 이 종목에서 모델이 47%±10%p라 말한 최근 26번의 실제 상승 비율 35% (95% 신뢰구간 19%~54% · 봉이 빠진 4번은 제외) · 🏛 의회 운용: ml 40% + ml 33% + ml 27% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 3845.0,
+        "bar": "2026-12-21 00:00:00",
+        "weight": 0.2048,
+        "decided_bar": "2026-12-18 00:00:00"
+      },
+      "fill_cost": 0.00065,
+      "code_sha": "3b27e2db8900",
+      "data_sha256": "e8cc197c77572180a12595b2d4d677d9d9bdcb7409157357924dc5ae8de6b9ed",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.47324311439105177,
+      "drift_psi": 0.2479,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
-    "weight": 0.2048,
-    "decided_bar": "2026-12-18 00:00:00"
+    "weight": 0.1379,
+    "decided_bar": "2026-12-21 00:00:00"
   },
   "market": "kr_stock",
   "symbol": "228790.KS",

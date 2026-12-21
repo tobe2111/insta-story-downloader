@@ -2,7 +2,7 @@
   "cash": 9847.09195054501,
   "quantity": 0.0,
   "avg_price": 0.0,
-  "last_bar": "2026-12-18 00:00:00",
+  "last_bar": "2026-12-21 00:00:00",
   "history": [
     {
       "date": "2026-08-21",
@@ -4177,11 +4177,62 @@
       "kelly_cap": null,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-21",
+      "price": 102.97000122070312,
+      "weight": 0.0,
+      "held_weight": 0.0,
+      "fractional_lot": false,
+      "equity": 9847.09,
+      "return_pct": -1.53,
+      "hit_rate": 0.4117647058823529,
+      "hit_n": 34,
+      "hit_lo": 0.26365737785688864,
+      "hit_hi": 0.5777869585348072,
+      "hit_conclusive": false,
+      "live_hit": 0.5185185185185185,
+      "live_hit_n": 27,
+      "live_hit_flat": 1,
+      "hit_flat": 2,
+      "champion": {
+        "model": "vote",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "calibrate": "sigmoid"
+      },
+      "reason": "관망 (현금) — 앙상블 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 39% + ml 32% + ml 29% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 102.989998,
+        "bar": "2026-12-21 00:00:00",
+        "weight": 0.0041,
+        "decided_bar": "2026-12-18 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "3b27e2db8900",
+      "data_sha256": "1c3b57224dfc830fc348bed8bbcac1b02cd268b8f5e5fc780b241bcc11a8d508",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.5030865971048181,
+      "drift_psi": 0.208,
+      "drift_grade": "주의 (표본 잡음 범위)",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": null,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
-    "weight": 0.0041,
-    "decided_bar": "2026-12-18 00:00:00"
+    "weight": 0.0,
+    "decided_bar": "2026-12-21 00:00:00"
   },
   "market": "us_stock",
   "symbol": "LQD",
