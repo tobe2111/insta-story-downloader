@@ -118,5 +118,76 @@
   "verdict": "차이 없음(우연과 구별 안 됨) — 현행 유지",
   "code": "no_difference",
   "significant_pairs": []
+ },
+ "sizing_ladder": {
+  "name": "사이징 사다리(현행 vs 켈리 vs 켈리절반 vs 전량)",
+  "judge_on": "2026-12-20",
+  "judged_on": "2026-12-21",
+  "on_fail": "현행 유지 + 결과 공개",
+  "comparisons": 3,
+  "pairs": {
+   "sizing:current-half": {
+    "n": 109,
+    "mean_daily_pct": -0.0163,
+    "t": -1.406,
+    "p": 0.1597,
+    "alpha": 0.0167,
+    "decided": true,
+    "verdict": "차이 없음(우연과 구별 안 됨)"
+   },
+   "sizing:current-kelly": {
+    "n": 109,
+    "mean_daily_pct": 0.0046,
+    "t": 1.579,
+    "p": 0.1143,
+    "alpha": 0.0167,
+    "decided": true,
+    "verdict": "차이 없음(우연과 구별 안 됨)"
+   },
+   "sizing:current-allin": {
+    "n": 109,
+    "mean_daily_pct": 0.047,
+    "t": 1.721,
+    "p": 0.0853,
+    "alpha": 0.0167,
+    "decided": true,
+    "verdict": "차이 없음(우연과 구별 안 됨)"
+   }
+  },
+  "adoption_hold": {
+   "rule": "이겨도 최대낙폭이 현행의 1.5배를 넘으면 채택 보류",
+   "mdd_pct": 10.954,
+   "base_mdd_pct": 5.623,
+   "ratio": 1.95,
+   "days": 110,
+   "held": true,
+   "worst_track": "allin"
+  },
+  "decided": true,
+  "verdict": "차이 없음(우연과 구별 안 됨) — 현행 유지",
+  "code": "no_difference",
+  "significant_pairs": []
+ },
+ "diversity_shadow": {
+  "name": "다양성 가중 그림자(성적 기반 비중 vs 상관까지 본 비중)",
+  "judge_on": "2026-12-20",
+  "judged_on": "2026-12-21",
+  "on_fail": "현행(성적 기반 비중) 유지 + 결과 공개",
+  "comparisons": 2,
+  "pairs": {
+   "diversity:actual-diversity": {
+    "n": 108,
+    "mean_daily_pct": -0.0079,
+    "t": -1.502,
+    "p": 0.1332,
+    "alpha": 0.025,
+    "decided": true,
+    "verdict": "차이 없음(우연과 구별 안 됨)"
+   }
+  },
+  "decided": true,
+  "verdict": "차이 없음(우연과 구별 안 됨) — 현행 유지",
+  "code": "no_difference",
+  "significant_pairs": []
  }
 }
