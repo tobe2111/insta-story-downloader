@@ -15,8 +15,8 @@
   },
   "trades_total": 81,
   "rounds_total": 2000,
-  "since": "2026-12-04T16:40:46+09:00",
-  "last_time": "2026-12-22T08:58:49+09:00",
+  "since": "2026-12-04T16:52:53+09:00",
+  "last_time": "2026-12-22T09:11:00+09:00",
   "booked_interval_minutes": 5,
   "observed_gap_minutes": 577.05,
   "positions": {},
@@ -42,10 +42,6 @@
   "risk_scale": 0.5,
   "last_skipped": {},
   "equity_curve": [
-    [
-      "2026-12-18T00:15:02+09:00",
-      8317.13
-    ],
     [
       "2026-12-18T00:27:29+09:00",
       8317.13
@@ -2041,9 +2037,13 @@
     [
       "2026-12-22T08:58:49+09:00",
       8273.54
+    ],
+    [
+      "2026-12-22T09:11:00+09:00",
+      8273.54
     ]
   ],
-  "hold_return_pct": -25.2912,
+  "hold_return_pct": -25.287,
   "judgement": {
     "registered_on": "2026-08-18",
     "min_days": 90,
@@ -2088,46 +2088,46 @@
   },
   "operated": {
     "since": "2026-08-18",
-    "mode": "trade_15m",
-    "mode_label": "단타(15분봉 신호대로 사고팔기)",
-    "mode_since": "2026-12-05",
+    "mode": "trade_5m",
+    "mode_label": "단타(5분봉 신호대로 사고팔기)",
+    "mode_since": "2026-12-22",
     "decision": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "incumbent": "trade_15m",
-      "choice": "trade_15m",
+      "choice": "trade_5m",
       "n_days": 90,
-      "t": 1.325,
+      "t": 1.416,
       "t_needed": 1.35,
       "table": {
         "trade": {
           "n": 90,
-          "pct": -23.477,
-          "incumbent_pct": -24.69,
-          "t": 0.291
+          "pct": -22.563,
+          "incumbent_pct": -24.006,
+          "t": 0.339
         },
         "hold": {
           "n": 90,
-          "pct": -46.54,
-          "incumbent_pct": -24.69,
-          "t": -1.174
+          "pct": -48.0,
+          "incumbent_pct": -24.006,
+          "t": -1.309
         },
         "trade_5m": {
           "n": 90,
-          "pct": -20.53,
-          "incumbent_pct": -24.69,
-          "t": 1.325
+          "pct": -19.532,
+          "incumbent_pct": -24.006,
+          "t": 1.416
         },
         "trade_15m": {
           "n": 90,
           "t": null,
           "incumbent_pct": null,
-          "pct": -24.69
+          "pct": -24.006
         }
       },
-      "hold_pct": -46.54,
-      "trade_pct": -23.477,
+      "hold_pct": -48.0,
+      "trade_pct": -22.563,
       "best_challenger": "trade_5m",
-      "reason": "keep"
+      "reason": "switch"
     },
     "switches": [
       {
@@ -2141,6 +2141,12 @@
         "from": "hold",
         "to": "trade_15m",
         "t": 1.413
+      },
+      {
+        "on": "2026-12-22",
+        "from": "trade_15m",
+        "to": "trade_5m",
+        "t": 1.416
       }
     ],
     "start_cash": 10000.0,
@@ -2169,23 +2175,23 @@
       "timeframe": "15m",
       "equity": 8216.6,
       "return_pct": -17.834,
-      "hold_return_pct": -26.1069,
+      "hold_return_pct": -26.0118,
       "gross_return_pct": 4.949,
-      "trades_total": 275,
+      "trades_total": 274,
       "cost_paid": 2278.3,
       "rounds_total": 4000,
-      "since": "2026-11-09T01:33:10+09:00"
+      "since": "2026-11-09T01:45:23+09:00"
     },
     {
       "timeframe": "5m",
       "equity": 7591.88,
       "return_pct": -24.0812,
-      "hold_return_pct": -25.963,
+      "hold_return_pct": -26.0355,
       "gross_return_pct": 1.9294,
       "trades_total": 0,
       "cost_paid": 2601.06,
       "rounds_total": 4000,
-      "since": "2026-11-17T12:09:39+09:00"
+      "since": "2026-11-17T12:21:53+09:00"
     }
   ],
   "ladder_note": "주기별 트랙은 같은 전략·같은 체결 규칙에 봉 주기만 다릅니다. 트랙 수가 늘면 우연히 좋아 보이는 주기가 나올 확률도 늘어납니다 — 판정은 본 실험(1시간)의 90일 기준만 유효하고, 사다리는 참고 진단입니다.",
@@ -2605,10 +2611,10 @@
   ],
   "rule": "본 계좌 챔피언과 같은 규칙·같은 비용 모델을 1시간봉에 적용 — 빈도의 효과만 분리해 잽니다",
   "krw": {
-    "rate": 1332.38,
-    "equity": 11023499.0,
-    "start_cash": 13323800.0,
-    "pnl": -2300301.0,
+    "rate": 1342.4,
+    "equity": 11106400.0,
+    "start_cash": 13424000.0,
+    "pnl": -2317600.0,
     "assumed_peg": true,
     "note": "읽기 편하라고 덧붙인 환산입니다 — 이 계좌의 단위는 USDT이고, 시드와 지금 자산을 **같은 환율**로 바꿨으므로 퍼센트 수익률은 USDT 기준과 같습니다. 환율 변동은 이 실험의 성적에 들어가지 않습니다."
   }

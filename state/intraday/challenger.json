@@ -5,35 +5,6 @@
   "positions": {},
   "rounds": [
     {
-      "time": "2026-12-04T16:40:46+09:00",
-      "equity": 8371.43,
-      "signals": {
-        "BTC/USDT": 0.0,
-        "ETH/USDT": 0.0,
-        "SOL/USDT": 0.0,
-        "BNB/USDT": 0.0,
-        "XRP/USDT": 0.0
-      },
-      "bar_times": {
-        "BTC/USDT": "2026-12-04 06:00:00",
-        "ETH/USDT": "2026-12-04 06:00:00",
-        "SOL/USDT": "2026-12-04 06:00:00",
-        "BNB/USDT": "2026-12-04 06:00:00",
-        "XRP/USDT": "2026-12-04 06:00:00"
-      },
-      "trades": [],
-      "kill_switch": {
-        "drawdown": -0.2302,
-        "scale": 0.5
-      },
-      "limit_shadow": {
-        "equity": 8414.72,
-        "filled": 0,
-        "cancelled": 0,
-        "pending": 0
-      }
-    },
-    {
       "time": "2026-12-04T16:52:53+09:00",
       "equity": 8371.43,
       "signals": {
@@ -59600,14 +59571,50 @@
         "BNB/USDT": 1.0,
         "XRP/USDT": 3.0
       }
+    },
+    {
+      "time": "2026-12-22T09:11:00+09:00",
+      "equity": 8273.54,
+      "signals": {
+        "BTC/USDT": 0.0,
+        "ETH/USDT": 0.0,
+        "SOL/USDT": 0.0,
+        "BNB/USDT": 0.0,
+        "XRP/USDT": 0.0
+      },
+      "bar_times": {
+        "BTC/USDT": "2026-12-21 23:00:00",
+        "ETH/USDT": "2026-12-21 23:00:00",
+        "SOL/USDT": "2026-12-21 23:00:00",
+        "BNB/USDT": "2026-12-21 23:00:00",
+        "XRP/USDT": "2026-12-21 23:00:00"
+      },
+      "trades": [],
+      "kill_switch": {
+        "drawdown": -0.2392,
+        "scale": 0.5
+      },
+      "limit_shadow": {
+        "equity": 8343.71,
+        "filled": 0,
+        "cancelled": 0,
+        "pending": 0
+      },
+      "conviction_scale": {
+        "BTC/USDT": 1.0,
+        "ETH/USDT": 1.0,
+        "SOL/USDT": 1.0,
+        "BNB/USDT": 1.0,
+        "XRP/USDT": 3.0
+      }
     }
   ],
   "cost_paid": 1047.5668818860818,
   "last_prices": {
-    "BTC/USDT": 45126.9,
-    "ETH/USDT": 1484.91,
-    "SOL/USDT": 58.0,
-    "BNB/USDT": 441.67,
+    "BTC/USDT": 45047.6,
+    "ETH/USDT": 1487.49,
+    "SOL/USDT": 58.04,
+    "BNB/USDT": 441.4,
     "XRP/USDT": 0.7545
   },
   "first_prices": {
@@ -59630,46 +59637,46 @@
     "cost_paid": 635.64184120149,
     "peak_equity": 10874.704134523268,
     "risk_scale": 0.0,
-    "mode": "trade_15m",
-    "mode_since": "2026-12-05",
-    "decided_on": "2026-12-21",
+    "mode": "trade_5m",
+    "mode_since": "2026-12-22",
+    "decided_on": "2026-12-22",
     "decision": {
-      "date": "2026-12-21",
+      "date": "2026-12-22",
       "incumbent": "trade_15m",
-      "choice": "trade_15m",
+      "choice": "trade_5m",
       "n_days": 90,
-      "t": 1.325,
+      "t": 1.416,
       "t_needed": 1.35,
       "table": {
         "trade": {
           "n": 90,
-          "pct": -23.477,
-          "incumbent_pct": -24.69,
-          "t": 0.291
+          "pct": -22.563,
+          "incumbent_pct": -24.006,
+          "t": 0.339
         },
         "hold": {
           "n": 90,
-          "pct": -46.54,
-          "incumbent_pct": -24.69,
-          "t": -1.174
+          "pct": -48.0,
+          "incumbent_pct": -24.006,
+          "t": -1.309
         },
         "trade_5m": {
           "n": 90,
-          "pct": -20.53,
-          "incumbent_pct": -24.69,
-          "t": 1.325
+          "pct": -19.532,
+          "incumbent_pct": -24.006,
+          "t": 1.416
         },
         "trade_15m": {
           "n": 90,
           "t": null,
           "incumbent_pct": null,
-          "pct": -24.69
+          "pct": -24.006
         }
       },
-      "hold_pct": -46.54,
-      "trade_pct": -23.477,
+      "hold_pct": -48.0,
+      "trade_pct": -22.563,
       "best_challenger": "trade_5m",
-      "reason": "keep"
+      "reason": "switch"
     },
     "switches": [
       {
@@ -59683,16 +59690,15 @@
         "from": "hold",
         "to": "trade_15m",
         "t": 1.413
+      },
+      {
+        "on": "2026-12-22",
+        "from": "trade_15m",
+        "to": "trade_5m",
+        "t": 1.416
       }
     ],
     "history": [
-      {
-        "time": "2026-12-18T20:51:10+09:00",
-        "equity": 8088.05,
-        "mode": "trade_15m",
-        "trades": 0,
-        "cost": 0
-      },
       {
         "time": "2026-12-18T21:03:17+09:00",
         "equity": 8088.05,
@@ -62485,14 +62491,21 @@
         "mode": "trade_15m",
         "trades": 0,
         "cost": 0
+      },
+      {
+        "time": "2026-12-22T09:11:00+09:00",
+        "equity": 8088.05,
+        "mode": "trade_5m",
+        "trades": 0,
+        "cost": 0
       }
     ],
     "last_prices": {
-      "BTC/USDT": 44988.4,
-      "ETH/USDT": 1485.16,
-      "SOL/USDT": 57.92,
-      "BNB/USDT": 441.23,
-      "XRP/USDT": 0.7537
+      "BTC/USDT": 44995.4,
+      "ETH/USDT": 1485.31,
+      "SOL/USDT": 58.11,
+      "BNB/USDT": 441.67,
+      "XRP/USDT": 0.7539
     },
     "inherited_from_experiment": "2026-10-11",
     "equity_daily": {
@@ -62751,7 +62764,8 @@
         "2026-12-17": 8312.16,
         "2026-12-18": 8272.91,
         "2026-12-19": 8344.53,
-        "2026-12-20": 8290.2
+        "2026-12-20": 8290.2,
+        "2026-12-21": 8273.54
       },
       "trade_15m": {
         "2026-08-18": 9985.73,
@@ -62879,7 +62893,8 @@
         "2026-12-18": 8216.6,
         "2026-12-19": 8216.6,
         "2026-12-20": 8216.6,
-        "2026-12-21": 8216.6
+        "2026-12-21": 8216.6,
+        "2026-12-22": 8216.6
       },
       "trade_5m": {
         "2026-08-19": 9989.64,
@@ -63006,7 +63021,8 @@
         "2026-12-18": 7591.88,
         "2026-12-19": 7591.88,
         "2026-12-20": 7591.88,
-        "2026-12-21": 7591.88
+        "2026-12-21": 7591.88,
+        "2026-12-22": 7591.88
       }
     },
     "daily_seeded": {
