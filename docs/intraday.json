@@ -3,23 +3,25 @@
   "label": "장중 도전자 실험 — 가상 자금 · 실제 돈이 아닙니다",
   "currency": "USDT",
   "start_cash": 10000.0,
-  "equity": 8266.79,
-  "return_pct": -17.3321,
+  "equity": 8266.55,
+  "return_pct": -17.3345,
   "gross_return_pct": -6.8094,
-  "cost_paid": 1052.27,
+  "cost_paid": 1052.51,
   "cost_basis_bp": {
     "kr_stock": 14.0,
     "us_stock": 6.0,
     "crypto": 15.0,
     "kr_stock_etf": 6.5
   },
-  "trades_total": 90,
+  "trades_total": 91,
   "rounds_total": 2000,
-  "since": "2026-12-05T06:28:21+09:00",
-  "last_time": "2026-12-22T22:58:45+09:00",
+  "since": "2026-12-05T06:40:19+09:00",
+  "last_time": "2026-12-22T23:11:21+09:00",
   "booked_interval_minutes": 5,
   "observed_gap_minutes": 577.05,
-  "positions": {},
+  "positions": {
+    "XRP/USDT": 217.88051323
+  },
   "rule_changes": [
     {
       "on": "2026-08-23",
@@ -27,25 +29,34 @@
       "why": "모델이 상승확률 0.80을 넘은 적이 한 번도 없어, 종목 몫의 10%쯤만 쓰이고 있었습니다. 이 날 이전 회차는 옛 눈금이며 그 기록은 고치지 않았습니다. 크게 굴린다고 더 버는 것은 아니며, 손실도 같은 배로 커집니다."
     }
   ],
-  "holdings": [],
+  "holdings": [
+    {
+      "symbol": "XRP/USDT",
+      "direction": "long",
+      "quantity": 217.8805132324,
+      "avg_cost": 0.7395,
+      "last_price": 0.7395,
+      "currency": "USDT",
+      "value": 161.1226,
+      "cost": 161.1226,
+      "pnl": 0.0,
+      "pnl_pct": 0.0
+    }
+  ],
   "holdings_total": {
     "pnl": 0.0,
-    "counted": 0,
+    "counted": 1,
     "unknown": 0
   },
   "deployed": {
-    "gross": 0.0,
-    "pct": 0.0,
-    "cash": 8266.79,
+    "gross": 161.1226,
+    "pct": 1.9491,
+    "cash": 8105.4274,
     "unknown": 0
   },
   "risk_scale": 0.5,
   "last_skipped": {},
   "equity_curve": [
-    [
-      "2026-12-18T14:19:04+09:00",
-      8196.76
-    ],
     [
       "2026-12-18T14:31:15+09:00",
       8196.76
@@ -2041,9 +2052,13 @@
     [
       "2026-12-22T22:58:45+09:00",
       8266.79
+    ],
+    [
+      "2026-12-22T23:11:21+09:00",
+      8266.55
     ]
   ],
-  "hold_return_pct": -25.8922,
+  "hold_return_pct": -25.9795,
   "judgement": {
     "registered_on": "2026-08-18",
     "min_days": 90,
@@ -2175,39 +2190,28 @@
       "timeframe": "15m",
       "equity": 8216.6,
       "return_pct": -17.834,
-      "hold_return_pct": -26.6609,
+      "hold_return_pct": -26.6953,
       "gross_return_pct": 4.949,
       "trades_total": 249,
       "cost_paid": 2278.3,
       "rounds_total": 4000,
-      "since": "2026-11-09T15:34:52+09:00"
+      "since": "2026-11-09T15:47:01+09:00"
     },
     {
       "timeframe": "5m",
       "equity": 7591.88,
       "return_pct": -24.0812,
-      "hold_return_pct": -26.7279,
+      "hold_return_pct": -26.4134,
       "gross_return_pct": 1.9294,
       "trades_total": 0,
       "cost_paid": 2601.06,
       "rounds_total": 4000,
-      "since": "2026-11-18T02:10:39+09:00"
+      "since": "2026-11-18T02:22:33+09:00"
     }
   ],
   "ladder_note": "주기별 트랙은 같은 전략·같은 체결 규칙에 봉 주기만 다릅니다. 트랙 수가 늘면 우연히 좋아 보이는 주기가 나올 확률도 늘어납니다 — 판정은 본 실험(1시간)의 90일 기준만 유효하고, 사다리는 참고 진단입니다.",
   "elapsed_days": 17.69,
   "recent_trades": [
-    {
-      "time": "2026-12-18T00:02:48+09:00",
-      "symbol": "XRP/USDT",
-      "side": "sell",
-      "notional": -867.97,
-      "price": 0.7726,
-      "cost": 1.302,
-      "signal": 0.0,
-      "realized_pnl": 44.4222,
-      "avg_cost": 0.7319
-    },
     {
       "time": "2026-12-18T01:04:02+09:00",
       "symbol": "XRP/USDT",
@@ -2602,6 +2606,15 @@
       "signal": 0.0,
       "realized_pnl": 0.1216,
       "avg_cost": 0.748852
+    },
+    {
+      "time": "2026-12-22T23:11:21+09:00",
+      "symbol": "XRP/USDT",
+      "side": "buy",
+      "notional": 161.12,
+      "price": 0.7395,
+      "cost": 0.2417,
+      "signal": 0.1949
     }
   ],
   "honest_limits": [
@@ -2614,9 +2627,9 @@
   "rule": "본 계좌 챔피언과 같은 규칙·같은 비용 모델을 1시간봉에 적용 — 빈도의 효과만 분리해 잽니다",
   "krw": {
     "rate": 1342.4,
-    "equity": 11097339.0,
+    "equity": 11097017.0,
     "start_cash": 13424000.0,
-    "pnl": -2326661.0,
+    "pnl": -2326983.0,
     "assumed_peg": true,
     "note": "읽기 편하라고 덧붙인 환산입니다 — 이 계좌의 단위는 USDT이고, 시드와 지금 자산을 **같은 환율**로 바꿨으므로 퍼센트 수익률은 USDT 기준과 같습니다. 환율 변동은 이 실험의 성적에 들어가지 않습니다."
   }
