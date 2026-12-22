@@ -4,8 +4,7 @@
   "champions": {
     "total": 42,
     "by_strategy": {
-      "ma_cross": 2,
-      "rebalance_flow": 2,
+      "rebalance_flow": 3,
       "bollinger": 3,
       "ml": 16,
       "fomc_drift": 3,
@@ -17,6 +16,7 @@
       "buy_hold": 2,
       "psar": 1,
       "connors_rsi2": 1,
+      "ma_cross": 1,
       "expiry_week": 2,
       "supertrend": 1,
       "turtle": 1
@@ -24,38 +24,38 @@
     "rows": [
       {
         "key": "crypto:BNB/USDT",
-        "strategy": "ma_cross",
-        "trained_on": "2026-12-21",
+        "strategy": "rebalance_flow",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 5418
+        "trials": 5473
       },
       {
         "key": "crypto:BTC/USDT",
         "strategy": "rebalance_flow",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 5463
+        "trials": 5514
       },
       {
         "key": "crypto:ETH/USDT",
         "strategy": "bollinger",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 1,
-        "trials": 5408
+        "trials": 5459
       },
       {
         "key": "crypto:SOL/USDT",
         "strategy": "bollinger",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 5091
+        "trials": 5142
       },
       {
         "key": "crypto:XRP/USDT",
         "strategy": "ml",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 5231
+        "trials": 5286
       },
       {
         "key": "kr_stock:000660.KS",
@@ -67,9 +67,9 @@
       {
         "key": "kr_stock:005380.KS",
         "strategy": "turn_of_month",
-        "trained_on": "2026-12-18",
+        "trained_on": "2026-12-21",
         "promotions": 0,
-        "trials": 3712
+        "trials": 3767
       },
       {
         "key": "kr_stock:005930.KS",
@@ -88,9 +88,9 @@
       {
         "key": "kr_stock:051910.KS",
         "strategy": "turn_of_month",
-        "trained_on": "2026-12-18",
+        "trained_on": "2026-12-21",
         "promotions": 0,
-        "trials": 3716
+        "trials": 3771
       },
       {
         "key": "kr_stock:069500.KS",
@@ -102,9 +102,9 @@
       {
         "key": "kr_stock:105560.KS",
         "strategy": "breakout",
-        "trained_on": "2026-12-18",
+        "trained_on": "2026-12-21",
         "promotions": 0,
-        "trials": 3404
+        "trials": 3459
       },
       {
         "key": "kr_stock:132030.KS",
@@ -179,9 +179,9 @@
       {
         "key": "us_stock:GLD",
         "strategy": "ml",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 4088
+        "trials": 4143
       },
       {
         "key": "us_stock:GOOG",
@@ -200,9 +200,9 @@
       {
         "key": "us_stock:IEF",
         "strategy": "ma_cross",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 3897
+        "trials": 3952
       },
       {
         "key": "us_stock:LQD",
@@ -235,23 +235,23 @@
       {
         "key": "us_stock:QQQ",
         "strategy": "turn_of_month",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 4434
+        "trials": 4489
       },
       {
         "key": "us_stock:SLV",
         "strategy": "cross_rank",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 4291
+        "trials": 4346
       },
       {
         "key": "us_stock:SPY",
         "strategy": "ml",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 4506
+        "trials": 4561
       },
       {
         "key": "us_stock:TIP",
@@ -263,9 +263,9 @@
       {
         "key": "us_stock:TLT",
         "strategy": "expiry_week",
-        "trained_on": "2026-12-21",
+        "trained_on": "2026-12-22",
         "promotions": 0,
-        "trials": 3867
+        "trials": 3918
       },
       {
         "key": "us_stock:TSLA",
@@ -320,11 +320,11 @@
     "promotions": 2
   },
   "live": {
-    "hits": 1151,
-    "n": 2388,
-    "hit_rate": 0.482,
-    "ci_lo": 0.462,
-    "ci_hi": 0.502,
+    "hits": 1161,
+    "n": 2408,
+    "hit_rate": 0.4821,
+    "ci_lo": 0.4622,
+    "ci_hi": 0.5021,
     "beats_chance": false,
     "worse_than_chance": false,
     "per_symbol": [
@@ -345,13 +345,13 @@
       },
       {
         "symbol": "kr_stock_105560.KS",
-        "hit_rate": 0.4375,
-        "n": 80
+        "hit_rate": 0.4444,
+        "n": 81
       },
       {
         "symbol": "us_stock_MSFT",
-        "hit_rate": 0.5,
-        "n": 78
+        "hit_rate": 0.5063,
+        "n": 79
       },
       {
         "symbol": "crypto_BNB_USDT",
@@ -370,18 +370,18 @@
       },
       {
         "symbol": "kr_stock_051910.KS",
-        "hit_rate": 0.5143,
-        "n": 70
+        "hit_rate": 0.507,
+        "n": 71
       },
       {
         "symbol": "us_stock_XLE",
-        "hit_rate": 0.5714,
-        "n": 70
+        "hit_rate": 0.5775,
+        "n": 71
       },
       {
         "symbol": "us_stock_AAPL",
-        "hit_rate": 0.4783,
-        "n": 69
+        "hit_rate": 0.4857,
+        "n": 70
       },
       {
         "symbol": "us_stock_AMZN",
@@ -409,13 +409,13 @@
         "n": 66
       },
       {
-        "symbol": "us_stock_GOOGL",
-        "hit_rate": 0.5231,
-        "n": 65
+        "symbol": "us_stock_UUP",
+        "hit_rate": 0.6364,
+        "n": 66
       },
       {
-        "symbol": "us_stock_UUP",
-        "hit_rate": 0.6462,
+        "symbol": "us_stock_GOOGL",
+        "hit_rate": 0.5231,
         "n": 65
       },
       {
@@ -430,8 +430,8 @@
       },
       {
         "symbol": "us_stock_XLP",
-        "hit_rate": 0.5161,
-        "n": 62
+        "hit_rate": 0.5079,
+        "n": 63
       },
       {
         "symbol": "us_stock_NVDA",
@@ -445,38 +445,38 @@
       },
       {
         "symbol": "kr_stock_000660.KS",
-        "hit_rate": 0.4821,
-        "n": 56
+        "hit_rate": 0.4912,
+        "n": 57
       },
       {
         "symbol": "kr_stock_273130.KS",
-        "hit_rate": 0.6909,
-        "n": 55
+        "hit_rate": 0.6964,
+        "n": 56
       },
       {
         "symbol": "us_stock_SLV",
-        "hit_rate": 0.4815,
-        "n": 54
+        "hit_rate": 0.4727,
+        "n": 55
       },
       {
         "symbol": "us_stock_TLT",
-        "hit_rate": 0.4717,
-        "n": 53
+        "hit_rate": 0.463,
+        "n": 54
       },
       {
         "symbol": "kr_stock_148070.KS",
-        "hit_rate": 0.6471,
-        "n": 51
+        "hit_rate": 0.6538,
+        "n": 52
       },
       {
         "symbol": "kr_stock_005930.KS",
-        "hit_rate": 0.4898,
-        "n": 49
+        "hit_rate": 0.5,
+        "n": 50
       },
       {
         "symbol": "kr_stock_132030.KS",
-        "hit_rate": 0.4286,
-        "n": 49
+        "hit_rate": 0.42,
+        "n": 50
       },
       {
         "symbol": "us_stock_GLD",
@@ -485,13 +485,13 @@
       },
       {
         "symbol": "kr_stock_035420.KS",
-        "hit_rate": 0.5111,
-        "n": 45
+        "hit_rate": 0.5217,
+        "n": 46
       },
       {
         "symbol": "kr_stock_133690.KS",
-        "hit_rate": 0.4146,
-        "n": 41
+        "hit_rate": 0.4286,
+        "n": 42
       },
       {
         "symbol": "us_stock_XLU",
@@ -500,8 +500,8 @@
       },
       {
         "symbol": "us_stock_TIP",
-        "hit_rate": 0.3514,
-        "n": 37
+        "hit_rate": 0.3421,
+        "n": 38
       },
       {
         "symbol": "us_stock_VGK",
@@ -515,96 +515,96 @@
       },
       {
         "symbol": "kr_stock_228790.KS",
-        "hit_rate": 0.3448,
-        "n": 29
+        "hit_rate": 0.3333,
+        "n": 30
       },
       {
         "symbol": "us_stock_LQD",
-        "hit_rate": 0.5185,
-        "n": 27
+        "hit_rate": 0.5,
+        "n": 28
       },
       {
         "symbol": "us_stock_IEF",
-        "hit_rate": 0.36,
-        "n": 25
+        "hit_rate": 0.3462,
+        "n": 26
       }
     ]
   },
   "insample": {
-    "hit_rate": 0.5267,
-    "n": 8011
+    "hit_rate": 0.527,
+    "n": 7959
   },
   "calibration": {
-    "pairs": 1766,
+    "pairs": 1778,
     "table": [
       {
         "lo": 0.0,
         "hi": 0.1,
-        "n": 123,
-        "said": 0.0426,
-        "actual": 0.4553,
-        "ci_lo": 0.37,
-        "ci_hi": 0.5433,
+        "n": 124,
+        "said": 0.0428,
+        "actual": 0.4597,
+        "ci_lo": 0.3745,
+        "ci_hi": 0.5473,
         "confirmed": true
       },
       {
         "lo": 0.1,
         "hi": 0.2,
-        "n": 123,
-        "said": 0.1493,
-        "actual": 0.5041,
-        "ci_lo": 0.4169,
-        "ci_hi": 0.591,
+        "n": 124,
+        "said": 0.1494,
+        "actual": 0.5,
+        "ci_lo": 0.4133,
+        "ci_hi": 0.5867,
         "confirmed": true
       },
       {
         "lo": 0.2,
         "hi": 0.3,
-        "n": 134,
-        "said": 0.2511,
-        "actual": 0.4851,
-        "ci_lo": 0.4021,
-        "ci_hi": 0.5689,
+        "n": 136,
+        "said": 0.2514,
+        "actual": 0.4926,
+        "ci_lo": 0.41,
+        "ci_hi": 0.5757,
         "confirmed": true
       },
       {
         "lo": 0.3,
         "hi": 0.4,
-        "n": 168,
-        "said": 0.3508,
-        "actual": 0.3869,
-        "ci_lo": 0.3166,
-        "ci_hi": 0.4623,
+        "n": 171,
+        "said": 0.3506,
+        "actual": 0.386,
+        "ci_lo": 0.3163,
+        "ci_hi": 0.4607,
         "confirmed": false
       },
       {
         "lo": 0.4,
         "hi": 0.5,
-        "n": 294,
+        "n": 296,
         "said": 0.4539,
-        "actual": 0.4864,
-        "ci_lo": 0.4298,
-        "ci_hi": 0.5433,
+        "actual": 0.4831,
+        "ci_lo": 0.4268,
+        "ci_hi": 0.5399,
         "confirmed": false
       },
       {
         "lo": 0.5,
         "hi": 0.6,
-        "n": 347,
-        "said": 0.5435,
-        "actual": 0.5245,
-        "ci_lo": 0.472,
-        "ci_hi": 0.5765,
+        "n": 348,
+        "said": 0.5434,
+        "actual": 0.523,
+        "ci_lo": 0.4705,
+        "ci_hi": 0.5749,
         "confirmed": false
       },
       {
         "lo": 0.6,
         "hi": 0.7,
-        "n": 192,
-        "said": 0.65,
-        "actual": 0.4167,
-        "ci_lo": 0.3492,
-        "ci_hi": 0.4874,
+        "n": 193,
+        "said": 0.6498,
+        "actual": 0.4197,
+        "ci_lo": 0.3523,
+        "ci_hi": 0.4902,
         "confirmed": true
       },
       {
@@ -630,50 +630,60 @@
       {
         "lo": 0.9,
         "hi": 1.0,
-        "n": 114,
-        "said": 0.9454,
-        "actual": 0.5175,
-        "ci_lo": 0.4267,
-        "ci_hi": 0.6072,
+        "n": 115,
+        "said": 0.9458,
+        "actual": 0.513,
+        "ci_lo": 0.4228,
+        "ci_hi": 0.6025,
         "confirmed": true
       }
     ],
     "confident_up": {
-      "n": 577,
-      "actual": 0.4731
+      "n": 579,
+      "actual": 0.4732
     },
     "confident_down": {
-      "n": 548,
-      "actual": 0.4526
+      "n": 555,
+      "actual": 0.4541
     },
-    "correlation": 0.0177
+    "correlation": 0.016
   },
   "drift": {
     "grades": {
       "안정": 15,
-      "주의 (표본 잡음 범위)": 22,
-      "드리프트": 4,
+      "주의 (표본 잡음 범위)": 19,
+      "드리프트": 7,
       "심한 드리프트": 1
     },
     "worst": [
       {
         "symbol": "kr_stock_148070.KS",
-        "psi": 1.0246,
+        "psi": 1.0281,
         "grade": "심한 드리프트"
       },
       {
-        "symbol": "kr_stock_105560.KS",
-        "psi": 0.9007,
+        "symbol": "kr_stock_000660.KS",
+        "psi": 0.9254,
         "grade": "드리프트"
       },
       {
-        "symbol": "kr_stock_000660.KS",
-        "psi": 0.8855,
+        "symbol": "kr_stock_105560.KS",
+        "psi": 0.863,
         "grade": "드리프트"
       },
       {
         "symbol": "us_stock_SLV",
-        "psi": 0.8143,
+        "psi": 0.8336,
+        "grade": "드리프트"
+      },
+      {
+        "symbol": "us_stock_MSFT",
+        "psi": 0.76,
+        "grade": "드리프트"
+      },
+      {
+        "symbol": "us_stock_NVDA",
+        "psi": 0.5049,
         "grade": "드리프트"
       },
       {
@@ -683,18 +693,8 @@
       },
       {
         "symbol": "us_stock_TLT",
-        "psi": 0.4365,
-        "grade": "주의 (표본 잡음 범위)"
-      },
-      {
-        "symbol": "us_stock_NVDA",
-        "psi": 0.4363,
-        "grade": "주의 (표본 잡음 범위)"
-      },
-      {
-        "symbol": "crypto_ETH_USDT",
-        "psi": 0.3814,
-        "grade": "주의 (표본 잡음 범위)"
+        "psi": 0.4746,
+        "grade": "드리프트"
       }
     ],
     "notable_line": 0.25,
@@ -706,137 +706,137 @@
       {
         "key": "crypto:BNB/USDT",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -24.7% (기준: +0% 초과) · 과최적화 확률(PBO) 38% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -27.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "crypto:BTC/USDT",
-        "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -12.4% (기준: +0% 초과) · 과최적화 확률(PBO) 65% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "scale": 0.0,
+        "why": "과최적화 확률(PBO) 74% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "crypto:ETH/USDT",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -4.9% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -6.9% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "crypto:SOL/USDT",
-        "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -6.4% (기준: +0% 초과) · 과최적화 확률(PBO) 34% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "scale": 0.0,
+        "why": "과최적화 확률(PBO) 77% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "crypto:XRP/USDT",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -9.9% (기준: +0% 초과) · 과최적화 확률(PBO) 22% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -11.5% (기준: +0% 초과) · 과최적화 확률(PBO) 57% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "kr_stock:000660.KS",
-        "scale": 0.0,
-        "why": "과최적화 확률(PBO) 87% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "scale": 0.5,
+        "why": "과최적화 확률(PBO) 33% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "kr_stock:005380.KS",
         "scale": 0.0,
-        "why": "과최적화 확률(PBO) 73% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "why": "과최적화 확률(PBO) 94% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "kr_stock:005930.KS",
         "scale": 0.0,
-        "why": "과최적화 확률(PBO) 86% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "why": "과최적화 확률(PBO) 79% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "kr_stock:035420.KS",
         "scale": 0.5,
-        "why": "과최적화 확률(PBO) 43% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -0.5% (기준: +0% 초과) · 과최적화 확률(PBO) 60% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "kr_stock:051910.KS",
         "scale": 0.0,
-        "why": "과최적화 확률(PBO) 72% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "why": "과최적화 확률(PBO) 85% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "kr_stock:069500.KS",
         "scale": 0.5,
-        "why": "과최적화 확률(PBO) 34% > 기준 20% · 보정 샤프(DSR) 0.02 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "과최적화 확률(PBO) 22% > 기준 20% · 보정 샤프(DSR) 0.02 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "kr_stock:105560.KS",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -3.5% (기준: +0% 초과) · 과최적화 확률(PBO) 59% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -2.1% (기준: +0% 초과) · 과최적화 확률(PBO) 59% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "kr_stock:132030.KS",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -3.2% (기준: +0% 초과) · 과최적화 확률(PBO) 44% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -4.6% (기준: +0% 초과) · 과최적화 확률(PBO) 51% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "kr_stock:133690.KS",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -1.2% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -10.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "kr_stock:148070.KS",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -17.8% (기준: +0% 초과) · 과최적화 확률(PBO) 55% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -16.5% (기준: +0% 초과) · 과최적화 확률(PBO) 59% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "kr_stock:228790.KS",
         "scale": 0.0,
-        "why": "과최적화 확률(PBO) 81% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "why": "과최적화 확률(PBO) 70% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "kr_stock:273130.KS",
-        "scale": 0.0,
-        "why": "과최적화 확률(PBO) 96% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "scale": 0.5,
+        "why": "CPCV 최악 경로 수익률 -15.2% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:AAPL",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -11.1% (기준: +0% 초과) · 과최적화 확률(PBO) 52% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -14.6% (기준: +0% 초과) · 과최적화 확률(PBO) 29% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:AMZN",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -9.1% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -12.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:DBC",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -4.4% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -6.3% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:EEM",
         "scale": 0.5,
-        "why": "과최적화 확률(PBO) 42% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -2.6% (기준: +0% 초과) · 과최적화 확률(PBO) 60% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:EWJ",
         "scale": 0.0,
-        "why": "과최적화 확률(PBO) 96% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "why": "과최적화 확률(PBO) 72% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "us_stock:GLD",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -6.0% (기준: +0% 초과) · 과최적화 확률(PBO) 42% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -7.6% (기준: +0% 초과) · 과최적화 확률(PBO) 54% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:GOOG",
-        "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -9.5% (기준: +0% 초과) · 과최적화 확률(PBO) 43% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "scale": 0.0,
+        "why": "과최적화 확률(PBO) 70% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "us_stock:GOOGL",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -8.4% (기준: +0% 초과) · 과최적화 확률(PBO) 64% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -6.5% (기준: +0% 초과) · 과최적화 확률(PBO) 67% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:IEF",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -11.9% (기준: +0% 초과) · 과최적화 확률(PBO) 61% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -9.3% (기준: +0% 초과) · 과최적화 확률(PBO) 67% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:LQD",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -4.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -5.9% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:META",
@@ -845,18 +845,18 @@
       },
       {
         "key": "us_stock:MSFT",
-        "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -1.4% (기준: +0% 초과) · 과최적화 확률(PBO) 69% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "scale": 0.0,
+        "why": "과최적화 확률(PBO) 78% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "us_stock:NVDA",
         "scale": 0.0,
-        "why": "과최적화 확률(PBO) 89% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "why": "과최적화 확률(PBO) 76% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "us_stock:QQQ",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -13.9% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -13.3% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:SLV",
@@ -866,17 +866,17 @@
       {
         "key": "us_stock:SPY",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -11.2% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -16.6% (기준: +0% 초과) · 과최적화 확률(PBO) 25% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:TIP",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -11.0% (기준: +0% 초과) · 과최적화 확률(PBO) 27% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -13.5% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:TLT",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -8.9% (기준: +0% 초과) · 과최적화 확률(PBO) 69% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -9.0% (기준: +0% 초과) · 과최적화 확률(PBO) 53% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:TSLA",
@@ -886,36 +886,36 @@
       {
         "key": "us_stock:UUP",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -12.8% (기준: +0% 초과) · 과최적화 확률(PBO) 35% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -3.8% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:VGK",
-        "scale": 0.0,
-        "why": "과최적화 확률(PBO) 75% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "scale": 0.5,
+        "why": "CPCV 최악 경로 수익률 -14.5% (기준: +0% 초과) · 과최적화 확률(PBO) 68% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:VNQ",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -6.3% (기준: +0% 초과) · 과최적화 확률(PBO) 27% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -6.4% (기준: +0% 초과) · 과최적화 확률(PBO) 45% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       },
       {
         "key": "us_stock:XLE",
-        "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -6.3% (기준: +0% 초과) · 과최적화 확률(PBO) 68% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "scale": 0.0,
+        "why": "과최적화 확률(PBO) 91% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "us_stock:XLP",
         "scale": 0.0,
-        "why": "과최적화 확률(PBO) 83% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+        "why": "과최적화 확률(PBO) 80% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
       },
       {
         "key": "us_stock:XLU",
         "scale": 0.5,
-        "why": "CPCV 최악 경로 수익률 -1.5% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+        "why": "CPCV 최악 경로 수익률 -5.6% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
       }
     ],
-    "halted": 11,
-    "halved": 31,
+    "halted": 13,
+    "halved": 29,
     "full": 0
   },
   "limits": [
