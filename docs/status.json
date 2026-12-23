@@ -4,14 +4,14 @@
       "strategy": "rebalance_flow",
       "params": {},
       "promotions": 0,
-      "last_run_asof": "2026-12-22",
-      "trials_total": 5514,
+      "last_run_asof": "2026-12-23",
+      "trials_total": 5565,
       "parliament": [
         {
           "strategy": "rebalance_flow",
           "params": {},
-          "weight": 0.4592,
-          "alt_weight": 0.2417
+          "weight": 0.5842,
+          "alt_weight": 0.65
         },
         {
           "strategy": "ml",
@@ -23,44 +23,30 @@
             "label": "triple",
             "meta": true
           },
-          "weight": 0.318,
-          "alt_weight": 0.1667
-        },
-        {
-          "strategy": "ml",
-          "params": {
-            "model": "gb",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "calibrate": "isotonic"
-          },
-          "weight": 0.2228,
-          "alt_weight": 0.5916
+          "weight": 0.4158,
+          "alt_weight": 0.35
         }
       ]
     },
     "crypto:ETH/USDT": {
-      "strategy": "bollinger",
-      "params": {
-        "mode": "squeeze"
-      },
+      "strategy": "expiry_week",
+      "params": {},
       "promoted_at": "2026-08-19",
       "promotions": 1,
-      "trials_total": 5459,
+      "trials_total": 5510,
       "parliament": [
+        {
+          "strategy": "expiry_week",
+          "params": {},
+          "weight": 0.3972,
+          "alt_weight": 0.6666
+        },
         {
           "strategy": "bollinger",
           "params": {
             "mode": "squeeze"
           },
-          "weight": 0.4044,
-          "alt_weight": 0.1667
-        },
-        {
-          "strategy": "expiry_week",
-          "params": {},
-          "weight": 0.3989,
+          "weight": 0.3832,
           "alt_weight": 0.1667
         },
         {
@@ -69,13 +55,15 @@
             "model": "logreg",
             "threshold": 0.55,
             "train_window": 250,
-            "retrain_every": 20
+            "retrain_every": 20,
+            "label": "cost",
+            "label_cost": 0.003
           },
-          "weight": 0.1967,
-          "alt_weight": 0.6666
+          "weight": 0.2195,
+          "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-22"
+      "last_run_asof": "2026-12-23"
     },
     "crypto:SOL/USDT": {
       "strategy": "bollinger",
@@ -244,8 +232,8 @@
         "exit": 0.8
       },
       "promotions": 0,
-      "last_run_asof": "2026-12-21",
-      "trials_total": 3678,
+      "last_run_asof": "2026-12-22",
+      "trials_total": 3733,
       "parliament": [
         {
           "strategy": "ibs",
@@ -253,7 +241,7 @@
             "entry": 0.2,
             "exit": 0.8
           },
-          "weight": 0.4236,
+          "weight": 0.4086,
           "alt_weight": 0.6666
         },
         {
@@ -262,7 +250,7 @@
             "window": 55,
             "exit_window": 20
           },
-          "weight": 0.3491,
+          "weight": 0.3496,
           "alt_weight": 0.1667
         },
         {
@@ -271,7 +259,7 @@
             "lookback": 20,
             "top_frac": 0.3
           },
-          "weight": 0.2274,
+          "weight": 0.2418,
           "alt_weight": 0.1667
         }
       ]
@@ -280,13 +268,13 @@
       "strategy": "fomc_drift",
       "params": {},
       "promotions": 0,
-      "last_run_asof": "2026-12-21",
-      "trials_total": 3511,
+      "last_run_asof": "2026-12-22",
+      "trials_total": 3562,
       "parliament": [
         {
           "strategy": "fomc_drift",
           "params": {},
-          "weight": 0.4647,
+          "weight": 0.4425,
           "alt_weight": 0.6166
         },
         {
@@ -295,13 +283,13 @@
             "entry_day": 25,
             "exit_day": 3
           },
-          "weight": 0.286,
+          "weight": 0.2915,
           "alt_weight": 0.1667
         },
         {
           "strategy": "expiry_week",
           "params": {},
-          "weight": 0.2493,
+          "weight": 0.266,
           "alt_weight": 0.2167
         }
       ]
@@ -625,18 +613,18 @@
       "params": {},
       "promoted_at": "2026-08-10",
       "promotions": 1,
-      "trials_total": 3619,
+      "trials_total": 3670,
       "parliament": [
         {
           "strategy": "fomc_drift",
           "params": {},
-          "weight": 0.5093,
+          "weight": 0.5,
           "alt_weight": 0.6416
         },
         {
           "strategy": "expiry_week",
           "params": {},
-          "weight": 0.2966,
+          "weight": 0.2891,
           "alt_weight": 0.1917
         },
         {
@@ -645,11 +633,11 @@
             "entry_day": 25,
             "exit_day": 3
           },
-          "weight": 0.1942,
+          "weight": 0.2108,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     },
     "kr_stock:035420.KS": {
       "strategy": "ml",
@@ -661,7 +649,7 @@
         "sample_weight": "decay"
       },
       "promotions": 0,
-      "trials_total": 3768,
+      "trials_total": 3823,
       "parliament": [
         {
           "strategy": "ml",
@@ -672,8 +660,8 @@
             "retrain_every": 20,
             "sample_weight": "decay"
           },
-          "weight": 0.4531,
-          "alt_weight": 0.2167
+          "weight": 0.4132,
+          "alt_weight": 0.1667
         },
         {
           "strategy": "ml",
@@ -684,8 +672,8 @@
             "retrain_every": 20,
             "sample_weight": "decay"
           },
-          "weight": 0.319,
-          "alt_weight": 0.6166
+          "weight": 0.3332,
+          "alt_weight": 0.6666
         },
         {
           "strategy": "ml",
@@ -698,11 +686,11 @@
             "label": "triple",
             "meta": true
           },
-          "weight": 0.2279,
+          "weight": 0.2535,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     },
     "kr_stock:005380.KS": {
       "strategy": "turn_of_month",
@@ -711,7 +699,7 @@
         "exit_day": 3
       },
       "promotions": 0,
-      "trials_total": 3767,
+      "trials_total": 3822,
       "parliament": [
         {
           "strategy": "turn_of_month",
@@ -719,38 +707,8 @@
             "entry_day": 25,
             "exit_day": 3
           },
-          "weight": 0.5481,
-          "alt_weight": 0.75
-        },
-        {
-          "strategy": "cross_rank",
-          "params": {
-            "lookback": 60,
-            "top_frac": 0.3
-          },
-          "weight": 0.4519,
+          "weight": 0.6426,
           "alt_weight": 0.25
-        }
-      ],
-      "last_run_asof": "2026-12-21"
-    },
-    "kr_stock:051910.KS": {
-      "strategy": "turn_of_month",
-      "params": {
-        "entry_day": 25,
-        "exit_day": 3
-      },
-      "promotions": 0,
-      "trials_total": 3771,
-      "parliament": [
-        {
-          "strategy": "turn_of_month",
-          "params": {
-            "entry_day": 25,
-            "exit_day": 3
-          },
-          "weight": 0.3899,
-          "alt_weight": 0.3917
         },
         {
           "strategy": "ml",
@@ -762,8 +720,42 @@
             "label": "cost",
             "label_cost": 0.003
           },
-          "weight": 0.3528,
-          "alt_weight": 0.4167
+          "weight": 0.3574,
+          "alt_weight": 0.75
+        }
+      ],
+      "last_run_asof": "2026-12-22"
+    },
+    "kr_stock:051910.KS": {
+      "strategy": "turn_of_month",
+      "params": {
+        "entry_day": 25,
+        "exit_day": 3
+      },
+      "promotions": 0,
+      "trials_total": 3826,
+      "parliament": [
+        {
+          "strategy": "turn_of_month",
+          "params": {
+            "entry_day": 25,
+            "exit_day": 3
+          },
+          "weight": 0.3874,
+          "alt_weight": 0.4667
+        },
+        {
+          "strategy": "ml",
+          "params": {
+            "model": "logreg",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "label": "cost",
+            "label_cost": 0.003
+          },
+          "weight": 0.3449,
+          "alt_weight": 0.3417
         },
         {
           "strategy": "ibs",
@@ -771,11 +763,11 @@
             "entry": 0.2,
             "exit": 0.8
           },
-          "weight": 0.2573,
+          "weight": 0.2677,
           "alt_weight": 0.1917
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     },
     "kr_stock:105560.KS": {
       "strategy": "breakout",
@@ -784,7 +776,7 @@
         "exit_window": 20
       },
       "promotions": 0,
-      "trials_total": 3459,
+      "trials_total": 3514,
       "parliament": [
         {
           "strategy": "breakout",
@@ -792,8 +784,8 @@
             "window": 55,
             "exit_window": 20
           },
-          "weight": 0.4077,
-          "alt_weight": 0.2167
+          "weight": 0.3921,
+          "alt_weight": 0.1667
         },
         {
           "strategy": "ml",
@@ -804,8 +796,8 @@
             "retrain_every": 20,
             "label": "triple"
           },
-          "weight": 0.3846,
-          "alt_weight": 0.2167
+          "weight": 0.3655,
+          "alt_weight": 0.1667
         },
         {
           "strategy": "ml",
@@ -815,11 +807,11 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.2077,
-          "alt_weight": 0.5666
+          "weight": 0.2424,
+          "alt_weight": 0.6666
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     },
     "us_stock:GLD": {
       "strategy": "ml",
@@ -995,7 +987,7 @@
         "calibrate": "sigmoid"
       },
       "promotions": 0,
-      "trials_total": 3984,
+      "trials_total": 4039,
       "parliament": [
         {
           "strategy": "ml",
@@ -1006,19 +998,7 @@
             "retrain_every": 20,
             "calibrate": "sigmoid"
           },
-          "weight": 0.3715,
-          "alt_weight": 0.1667
-        },
-        {
-          "strategy": "ml",
-          "params": {
-            "model": "logreg",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "calibrate": "sigmoid"
-          },
-          "weight": 0.3229,
+          "weight": 0.4027,
           "alt_weight": 0.6666
         },
         {
@@ -1030,11 +1010,24 @@
             "retrain_every": 20,
             "calibrate": "sigmoid"
           },
-          "weight": 0.3057,
+          "weight": 0.3507,
+          "alt_weight": 0.1667
+        },
+        {
+          "strategy": "ml",
+          "params": {
+            "model": "gb",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "calibrate": "sigmoid",
+            "label": "triple"
+          },
+          "weight": 0.2466,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     },
     "us_stock:TIP": {
       "strategy": "expiry_week",
@@ -1559,22 +1552,22 @@
       "strategy": "ichimoku",
       "params": {},
       "promotions": 0,
-      "trials_total": 3200,
+      "trials_total": 3251,
       "parliament": [
         {
           "strategy": "ichimoku",
           "params": {},
-          "weight": 0.573,
+          "weight": 0.565,
           "alt_weight": 0.75
         },
         {
           "strategy": "psar",
           "params": {},
-          "weight": 0.427,
+          "weight": 0.435,
           "alt_weight": 0.25
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     },
     "kr_stock:132030.KS": {
       "strategy": "cross_rank",
@@ -1583,7 +1576,7 @@
         "top_frac": 0.3
       },
       "promotions": 0,
-      "trials_total": 3375,
+      "trials_total": 3430,
       "parliament": [
         {
           "strategy": "cross_rank",
@@ -1591,14 +1584,8 @@
             "lookback": 20,
             "top_frac": 0.3
           },
-          "weight": 0.4288,
+          "weight": 0.453,
           "alt_weight": 0.4167
-        },
-        {
-          "strategy": "expiry_week",
-          "params": {},
-          "weight": 0.3073,
-          "alt_weight": 0.1667
         },
         {
           "strategy": "ml",
@@ -1610,22 +1597,34 @@
             "sizing": "binary",
             "calibrate": "sigmoid"
           },
-          "weight": 0.2639,
-          "alt_weight": 0.4167
+          "weight": 0.3187,
+          "alt_weight": 0.3917
+        },
+        {
+          "strategy": "ml",
+          "params": {
+            "model": "logreg",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20,
+            "sizing": "binary"
+          },
+          "weight": 0.2283,
+          "alt_weight": 0.1917
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     },
     "kr_stock:148070.KS": {
       "strategy": "buy_hold",
       "params": {},
       "promotions": 0,
-      "trials_total": 3284,
+      "trials_total": 3335,
       "parliament": [
         {
           "strategy": "buy_hold",
           "params": {},
-          "weight": 0.3723,
+          "weight": 0.3713,
           "alt_weight": 0.2167
         },
         {
@@ -1634,7 +1633,7 @@
             "window": 55,
             "exit_window": 20
           },
-          "weight": 0.3288,
+          "weight": 0.3293,
           "alt_weight": 0.6166
         },
         {
@@ -1643,11 +1642,11 @@
             "entry_window": 20,
             "exit_window": 10
           },
-          "weight": 0.2989,
+          "weight": 0.2994,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     },
     "kr_stock:228790.KS": {
       "strategy": "ml",
@@ -1664,7 +1663,7 @@
         "sizing": "binary"
       },
       "promotions": 0,
-      "trials_total": 3380,
+      "trials_total": 3435,
       "parliament": [
         {
           "strategy": "ml",
@@ -1680,8 +1679,8 @@
             "label_cost": 0.0012,
             "sizing": "binary"
           },
-          "weight": 0.411,
-          "alt_weight": 0.6166
+          "weight": 0.4191,
+          "alt_weight": 0.6666
         },
         {
           "strategy": "ml",
@@ -1692,13 +1691,13 @@
             "retrain_every": 20,
             "label": "triple"
           },
-          "weight": 0.3681,
-          "alt_weight": 0.2167
+          "weight": 0.3589,
+          "alt_weight": 0.1667
         },
         {
           "strategy": "ml",
           "params": {
-            "model": "logreg",
+            "model": "rf",
             "threshold": 0.55,
             "train_window": 250,
             "retrain_every": 20,
@@ -1709,23 +1708,23 @@
             "label_cost": 0.0012,
             "sizing": "binary"
           },
-          "weight": 0.2209,
+          "weight": 0.222,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     },
     "kr_stock:273130.KS": {
       "strategy": "buy_hold",
       "params": {},
       "promotions": 0,
-      "trials_total": 3282,
+      "trials_total": 3333,
       "parliament": [
         {
           "strategy": "buy_hold",
           "params": {},
-          "weight": 0.3603,
-          "alt_weight": 0.2417
+          "weight": 0.3629,
+          "alt_weight": 0.2667
         },
         {
           "strategy": "ma_cross",
@@ -1733,8 +1732,8 @@
             "fast": 20,
             "slow": 60
           },
-          "weight": 0.3392,
-          "alt_weight": 0.5916
+          "weight": 0.3396,
+          "alt_weight": 0.5666
         },
         {
           "strategy": "cross_rank",
@@ -1742,11 +1741,11 @@
             "lookback": 20,
             "top_frac": 0.3
           },
-          "weight": 0.3006,
+          "weight": 0.2974,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-21"
+      "last_run_asof": "2026-12-22"
     }
   },
   "paper": {
@@ -1756,53 +1755,6 @@
       "return_pct": 2.17,
       "mdd_pct": -3.47,
       "history": [
-        {
-          "date": "2026-09-24",
-          "price": 768.8,
-          "weight": 0.25,
-          "held_weight": 0.2638,
-          "fractional_lot": false,
-          "equity": 10482.47,
-          "return_pct": 4.82,
-          "hit_rate": 0.5227272727272727,
-          "hit_n": 132,
-          "hit_lo": 0.43808570721938894,
-          "hit_hi": 0.6060833838396091,
-          "hit_conclusive": false,
-          "live_hit": 0.5,
-          "live_hit_n": 38,
-          "live_hit_flat": 0,
-          "hit_flat": 0,
-          "champion": {
-            "fast": 20,
-            "slow": 60
-          },
-          "reason": "매수 +25% — 이동평균 교차: 20일선이 60일선 위 (상승 추세 지속 판단) · 🏛 의회 운용: ma_cross 56% + cross_rank 34% + ml 10% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
-          "fill": null,
-          "fill_cost": 0.0015,
-          "code_sha": "40b989ffc33a",
-          "data_sha256": "dd51fbe1354a4cffd71d51b4d5ab109aad4e03631adfd00e9a2f2a49c3687beb",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
-          "accounting": "next_open_v2",
-          "prob_up": null,
-          "drift_psi": 0.2486,
-          "drift_grade": "주의 (표본 잡음 범위)",
-          "drift_ref": {
-            "p50": 0.1904,
-            "p95": 0.4432,
-            "p99": 0.9437,
-            "n_ref": 250,
-            "n_new": 60
-          },
-          "earnings_guard": null,
-          "kelly_cap": 0.25,
-          "bar_partial": {
-            "elapsed": 0.0225,
-            "timeframe": "1d",
-            "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
-          },
-          "data_source": "okx"
-        },
         {
           "date": "2026-09-25",
           "price": 778.0,
@@ -5985,45 +5937,34 @@
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        }
-      ]
-    },
-    "crypto:BTC/USDT": {
-      "start_cash": 10000.0,
-      "equity": 9617.11,
-      "return_pct": -3.83,
-      "mdd_pct": -5.71,
-      "history": [
+        },
         {
-          "date": "2026-09-24",
-          "price": 84404.5,
-          "weight": 0.25,
-          "held_weight": 0.269,
+          "date": "2026-12-23",
+          "price": 450.02,
+          "weight": 0.0,
+          "held_weight": 0.0,
           "fractional_lot": false,
-          "equity": 10127.75,
-          "return_pct": 1.28,
-          "hit_rate": 0.5170068027210885,
-          "hit_n": 147,
-          "hit_lo": 0.43682554009473423,
-          "hit_hi": 0.5963218144811917,
+          "equity": 10217.49,
+          "return_pct": 2.17,
+          "hit_rate": 0.5365853658536586,
+          "hit_n": 164,
+          "hit_lo": 0.46030180296486745,
+          "hit_hi": 0.6111941789609484,
           "hit_conclusive": false,
-          "live_hit": 0.5135135135135135,
-          "live_hit_n": 37,
+          "live_hit": 0.5064935064935064,
+          "live_hit_n": 77,
           "live_hit_flat": 0,
           "hit_flat": 0,
-          "champion": {
-            "lookback": 60,
-            "top_frac": 0.3
-          },
-          "reason": "매수 +25% — cross_rank 전략 신호에 따름 · 🏛 의회 운용: cross_rank 48% + ma_cross 34% + cross_rank 18% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "champion": {},
+          "reason": "관망 (현금) — rebalance_flow 전략 신호에 따름 · 🏛 의회 운용: rebalance_flow 41% + ma_cross 36% + cross_rank 23% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
           "fill": null,
           "fill_cost": 0.0015,
-          "code_sha": "40b989ffc33a",
-          "data_sha256": "21cd262a0ab2abac9ca90f50f76190faa1349f31b3d7cc74a7e73593fec7b763",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+          "code_sha": "6d41d88484e9",
+          "data_sha256": "cba79e3a50e4cdb73df9dc5e666c25162a28a4b0acea677c419bc9305f0a4449",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
           "prob_up": null,
-          "drift_psi": 0.186,
+          "drift_psi": 0.1887,
           "drift_grade": "안정",
           "drift_ref": {
             "p50": 0.1904,
@@ -6035,12 +5976,20 @@
           "earnings_guard": null,
           "kelly_cap": 0.25,
           "bar_partial": {
-            "elapsed": 0.0223,
+            "elapsed": 0.1013,
             "timeframe": "1d",
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        },
+        }
+      ]
+    },
+    "crypto:BTC/USDT": {
+      "start_cash": 10000.0,
+      "equity": 9617.11,
+      "return_pct": -3.83,
+      "mdd_pct": -5.71,
+      "history": [
         {
           "date": "2026-09-25",
           "price": 84598.0,
@@ -10211,45 +10160,34 @@
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        }
-      ]
-    },
-    "crypto:ETH/USDT": {
-      "start_cash": 10000.0,
-      "equity": 9983.29,
-      "return_pct": -0.17,
-      "mdd_pct": -3.03,
-      "history": [
+        },
         {
-          "date": "2026-09-24",
-          "price": 2691.08,
-          "weight": 0.25,
-          "held_weight": 0.2182,
+          "date": "2026-12-23",
+          "price": 46910.0,
+          "weight": 0.0,
+          "held_weight": 0.0,
           "fractional_lot": false,
-          "equity": 10201.47,
-          "return_pct": 2.01,
-          "hit_rate": 0.5343915343915344,
-          "hit_n": 189,
-          "hit_lo": 0.4632993148947615,
-          "hit_hi": 0.6041135254882264,
+          "equity": 9617.11,
+          "return_pct": -3.83,
+          "hit_rate": 0.5444444444444444,
+          "hit_n": 90,
+          "hit_lo": 0.4418444949284148,
+          "hit_hi": 0.6434055434341024,
           "hit_conclusive": false,
-          "live_hit": 0.6190476190476191,
-          "live_hit_n": 42,
+          "live_hit": 0.4672897196261682,
+          "live_hit_n": 107,
           "live_hit_flat": 0,
           "hit_flat": 0,
-          "champion": {
-            "fast": 20,
-            "slow": 60
-          },
-          "reason": "매수 +25% — 이동평균 교차: 20일선이 60일선 위 (상승 추세 지속 판단) · 🏛 의회 운용: ma_cross 60% + cross_rank 25% + connors_rsi2 15% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "champion": {},
+          "reason": "관망 (현금) — rebalance_flow 전략 신호에 따름 · 🏛 의회 운용: rebalance_flow 58% + ml 42% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
           "fill": null,
           "fill_cost": 0.0015,
-          "code_sha": "40b989ffc33a",
-          "data_sha256": "cf59dc9c237c187afbe4c60b9045b24803839eca6210f57da786ae61e1c1ecc2",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+          "code_sha": "6d41d88484e9",
+          "data_sha256": "b0df2a8f05b393a174c360c9aa13bc09a29df2386c33fdbc149366701110efa7",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
           "prob_up": null,
-          "drift_psi": 0.1904,
+          "drift_psi": 0.3615,
           "drift_grade": "주의 (표본 잡음 범위)",
           "drift_ref": {
             "p50": 0.1904,
@@ -10261,12 +10199,20 @@
           "earnings_guard": null,
           "kelly_cap": 0.25,
           "bar_partial": {
-            "elapsed": 0.0224,
+            "elapsed": 0.1011,
             "timeframe": "1d",
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        },
+        }
+      ]
+    },
+    "crypto:ETH/USDT": {
+      "start_cash": 10000.0,
+      "equity": 9983.29,
+      "return_pct": -0.17,
+      "mdd_pct": -3.03,
+      "history": [
         {
           "date": "2026-09-25",
           "price": 2689.32,
@@ -14447,43 +14393,35 @@
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        }
-      ]
-    },
-    "crypto:SOL/USDT": {
-      "start_cash": 10000.0,
-      "equity": 9495.12,
-      "return_pct": -5.05,
-      "mdd_pct": -11.51,
-      "history": [
+        },
         {
-          "date": "2026-09-24",
-          "price": 115.46,
-          "weight": 0.2221,
-          "held_weight": 0.2031,
+          "date": "2026-12-23",
+          "price": 1510.7,
+          "weight": 0.038,
+          "held_weight": 0.0,
           "fractional_lot": false,
-          "equity": 10496.8,
-          "return_pct": 4.97,
-          "hit_rate": 0.4824120603015075,
-          "hit_n": 398,
-          "hit_lo": 0.43372257613726534,
-          "hit_hi": 0.5314378253741759,
+          "equity": 9983.29,
+          "return_pct": -0.17,
+          "hit_rate": 0.4873096446700508,
+          "hit_n": 197,
+          "hit_lo": 0.4184231065840836,
+          "hit_hi": 0.5566816525893147,
           "hit_conclusive": false,
-          "live_hit": 0.5384615384615384,
-          "live_hit_n": 39,
+          "live_hit": 0.5113636363636364,
+          "live_hit_n": 88,
           "live_hit_flat": 0,
           "hit_flat": 0,
           "champion": {},
-          "reason": "매수 +22% — 매매 없이 보유: 이 종목은 오디션에서 **아무것도 하지 않는 쪽**이 AI 전략을 이겼습니다(2단계 심사 통과). 매수·매도 없이 계속 들고 갑니다 — 하락도 그대로 겪습니다 · 🏛 의회 운용: buy_hold 59% + rebalance_flow 24% + bollinger 17% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "reason": "관망 (현금) — expiry_week 전략 신호에 따름 · 🏛 의회 운용: expiry_week 40% + bollinger 38% + ml 22% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
           "fill": null,
           "fill_cost": 0.0015,
-          "code_sha": "40b989ffc33a",
-          "data_sha256": "3aaccd075671e2fa73f6d6810e5f6a5f173b064743a65bbc07508c1361b99279",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+          "code_sha": "6d41d88484e9",
+          "data_sha256": "2de6cff352d698c5b73277be78b8892b4474567cb803e08422ac8b0a74beaf3f",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
           "prob_up": null,
-          "drift_psi": 0.1311,
-          "drift_grade": "안정",
+          "drift_psi": 0.3365,
+          "drift_grade": "주의 (표본 잡음 범위)",
           "drift_ref": {
             "p50": 0.1904,
             "p95": 0.4432,
@@ -14494,12 +14432,20 @@
           "earnings_guard": null,
           "kelly_cap": 0.25,
           "bar_partial": {
-            "elapsed": 0.0224,
+            "elapsed": 0.1012,
             "timeframe": "1d",
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        },
+        }
+      ]
+    },
+    "crypto:SOL/USDT": {
+      "start_cash": 10000.0,
+      "equity": 9495.12,
+      "return_pct": -5.05,
+      "mdd_pct": -11.51,
+      "history": [
         {
           "date": "2026-09-25",
           "price": 117.29,
@@ -18495,49 +18441,36 @@
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        }
-      ]
-    },
-    "crypto:XRP/USDT": {
-      "start_cash": 10000.0,
-      "equity": 9375.48,
-      "return_pct": -6.25,
-      "mdd_pct": -7.97,
-      "history": [
+        },
         {
-          "date": "2026-09-24",
-          "price": 1.5076,
+          "date": "2026-12-23",
+          "price": 58.36,
           "weight": 0.0,
           "held_weight": 0.0,
           "fractional_lot": false,
-          "equity": 10089.15,
-          "return_pct": 0.89,
-          "hit_rate": 0.5,
-          "hit_n": 32,
-          "hit_lo": 0.33630614316859386,
-          "hit_hi": 0.6636938568314061,
+          "equity": 9495.12,
+          "return_pct": -5.05,
+          "hit_rate": 0.49166666666666664,
+          "hit_n": 120,
+          "hit_lo": 0.4038741586989492,
+          "hit_hi": 0.5799761791519831,
           "hit_conclusive": false,
-          "live_hit": 0.5,
-          "live_hit_n": 36,
+          "live_hit": 0.49019607843137253,
+          "live_hit_n": 102,
           "live_hit_flat": 0,
           "hit_flat": 0,
           "champion": {
-            "model": "logreg",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "label": "triple",
-            "meta": true
+            "mode": "squeeze"
           },
-          "reason": "관망 (현금) — 로지스틱회귀 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 41% + breakout 34% + ml 26% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "reason": "관망 (현금) — bollinger 전략 신호에 따름 · 🏛 의회 운용: bollinger 45% + fomc_drift 32% + ml 23% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
           "fill": null,
           "fill_cost": 0.0015,
-          "code_sha": "40b989ffc33a",
-          "data_sha256": "0dbf6d86bf5d93962def8a581c80d0e62705fad71d73c8117c8370b80d156e46",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+          "code_sha": "6d41d88484e9",
+          "data_sha256": "25ad377e4e5a02ffcdf0a7ab0278de75d687c0a75d3d5ca391f205489cbadb2d",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
-          "prob_up": 0.007799725800098315,
-          "drift_psi": 0.209,
+          "prob_up": null,
+          "drift_psi": 0.2092,
           "drift_grade": "주의 (표본 잡음 범위)",
           "drift_ref": {
             "p50": 0.1904,
@@ -18549,13 +18482,20 @@
           "earnings_guard": null,
           "kelly_cap": 0.25,
           "bar_partial": {
-            "elapsed": 0.0226,
+            "elapsed": 0.1012,
             "timeframe": "1d",
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
-          "data_source": "okx",
-          "prob_up_cal": 0.5614
-        },
+          "data_source": "okx"
+        }
+      ]
+    },
+    "crypto:XRP/USDT": {
+      "start_cash": 10000.0,
+      "equity": 9374.29,
+      "return_pct": -6.26,
+      "mdd_pct": -7.99,
+      "history": [
         {
           "date": "2026-09-25",
           "price": 1.5531,
@@ -22900,6 +22840,56 @@
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
+        },
+        {
+          "date": "2026-12-23",
+          "price": 0.7626,
+          "weight": 0.0851,
+          "held_weight": 0.085,
+          "fractional_lot": false,
+          "equity": 9374.29,
+          "return_pct": -6.26,
+          "hit_rate": 0.4327485380116959,
+          "hit_n": 171,
+          "hit_lo": 0.36077019416883227,
+          "hit_hi": 0.5076821649951195,
+          "hit_conclusive": false,
+          "live_hit": 0.40789473684210525,
+          "live_hit_n": 76,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {
+            "model": "logreg",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20
+          },
+          "reason": "매수 +9% — 로지스틱회귀 모델이 내일 상승확률을 약 87%로 추정(기준 55% 초과) · 사이징: 신호 원비중 28% → 변동성 타깃 조절 후 9% · 참고: 전 종목 합산으로 모델이 87%±10%p라 말한 234번의 실제 상승 비율 51% (95% 신뢰구간 44%~57% · 보합 1일 포함 · 봉이 빠진 135번은 제외 · 이 종목 단독 표본은 5번으로 축적 중) · 🏛 의회 운용: ml 39% + ml 37% + ma_cross 24% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": null,
+          "fill_cost": 0.0015,
+          "code_sha": "6d41d88484e9",
+          "data_sha256": "dd57ace32c75654c4d954302f77b47995f440f6cc85cfb13b62753bc3c63c7ab",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": 0.8691491238418595,
+          "drift_psi": 0.1392,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": {
+            "elapsed": 0.1014,
+            "timeframe": "1d",
+            "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
+          },
+          "data_source": "okx",
+          "prob_up_cal": 0.5128
         }
       ]
     },
@@ -74157,9 +74147,9 @@
     },
     "portfolio:ALL": {
       "start_cash": 1000000.0,
-      "equity": 953801.71,
-      "return_pct": -4.62,
-      "mdd_pct": -7.9,
+      "equity": 952117.13,
+      "return_pct": -4.79,
+      "mdd_pct": -7.92,
       "history": [
         {
           "date": "2026-09-17",
@@ -163885,10 +163875,10 @@
         },
         {
           "date": "2026-12-22",
-          "price": 88.59,
+          "price": 88.43,
           "weight": 0.3939,
-          "validation_stamp": "2026-12-22/42",
-          "equity": 953801.71,
+          "validation_stamp": "2026-12-23/42",
+          "equity": 952117.13,
           "cost": 0.0,
           "cost_paid": 9658.64,
           "fx": {
@@ -163913,75 +163903,75 @@
             "total": 69.6,
             "note": "추정 — 다음 해 5월 납부분. 자산에서 빼지 않고 따로 적는다"
           },
-          "bench_cost_rate": 0.000735,
-          "return_pct": -4.62,
+          "bench_cost_rate": 0.000732,
+          "return_pct": -4.79,
           "principal": 1000000.0,
-          "pnl": -46198.29,
+          "pnl": -47882.87,
           "hit_rate": null,
           "fills": [],
           "impossible_amounts": null,
           "pending_next_open": {
-            "us_stock:AAPL": 0.0051,
             "us_stock:DBC": 0.0308,
+            "us_stock:UUP": 0.2463,
+            "us_stock:AAPL": 0.0051,
             "us_stock:EWJ": 0.0051,
             "us_stock:XLU": 0.0051,
-            "us_stock:EEM": 0.0051,
-            "us_stock:UUP": 0.2463
+            "us_stock:EEM": 0.0051
           },
-          "code_sha": "28ea1bec6e96",
+          "code_sha": "6d41d88484e9",
           "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
-          "fx_usdkrw": 1336.58,
+          "fx_usdkrw": 1331.51,
           "bar_age_days": {
             "crypto": 0,
-            "us_stock": 0,
-            "kr_stock": 0
+            "us_stock": 2,
+            "kr_stock": 1
           },
           "risk_scale": 1.0,
           "paused": false,
           "exposure_scale": 1.0,
-          "drawdown_pct": -7.76,
+          "drawdown_pct": -7.92,
           "alloc": {
             "crypto:BTC/USDT": 0.0005,
             "crypto:ETH/USDT": 0.0008,
-            "crypto:SOL/USDT": 0.0004,
-            "crypto:BNB/USDT": 0.0004,
+            "crypto:SOL/USDT": 0.0007,
+            "crypto:BNB/USDT": 0.0008,
             "crypto:XRP/USDT": 0.0004,
-            "us_stock:SPY": 0.0007,
+            "us_stock:SPY": 0.0008,
             "us_stock:QQQ": 0.0003,
-            "us_stock:GLD": 0.0013,
-            "us_stock:SLV": 0.0004,
-            "us_stock:TLT": 0.0175,
-            "us_stock:IEF": 0.061,
-            "us_stock:LQD": 0.0613,
-            "us_stock:TIP": 0.0678,
-            "us_stock:DBC": 0.0186,
-            "us_stock:XLE": 0.0108,
-            "us_stock:XLU": 0.0066,
-            "us_stock:XLP": 0.0057,
-            "us_stock:VNQ": 0.0042,
+            "us_stock:GLD": 0.0022,
+            "us_stock:SLV": 0.0007,
+            "us_stock:TLT": 0.0185,
+            "us_stock:IEF": 0.0671,
+            "us_stock:LQD": 0.0523,
+            "us_stock:TIP": 0.0697,
+            "us_stock:DBC": 0.0202,
+            "us_stock:XLE": 0.011,
+            "us_stock:XLU": 0.0072,
+            "us_stock:XLP": 0.0053,
+            "us_stock:VNQ": 0.0047,
             "us_stock:UUP": 0.075,
             "us_stock:EWJ": 0.0014,
-            "us_stock:VGK": 0.0032,
-            "us_stock:EEM": 0.0006,
-            "us_stock:AAPL": 0.0027,
-            "us_stock:MSFT": 0.0017,
+            "us_stock:VGK": 0.0035,
+            "us_stock:EEM": 0.0007,
+            "us_stock:AAPL": 0.0031,
+            "us_stock:MSFT": 0.0013,
             "us_stock:NVDA": 0.0001,
-            "us_stock:GOOGL": 0.0002,
+            "us_stock:GOOGL": 0.0003,
             "us_stock:GOOG": 0.0003,
-            "us_stock:AMZN": 0.0008,
+            "us_stock:AMZN": 0.0009,
             "kr_stock:069500.KS": 0.0008,
-            "kr_stock:133690.KS": 0.005,
-            "kr_stock:132030.KS": 0.0047,
+            "kr_stock:133690.KS": 0.0049,
+            "kr_stock:132030.KS": 0.0045,
             "kr_stock:148070.KS": 0.075,
             "kr_stock:228790.KS": 0.0022,
             "kr_stock:273130.KS": 0.075,
-            "kr_stock:005930.KS": 0.0008,
-            "kr_stock:000660.KS": 0.0005,
-            "kr_stock:035420.KS": 0.0011,
-            "kr_stock:005380.KS": 0.0006,
+            "kr_stock:005930.KS": 0.0007,
+            "kr_stock:000660.KS": 0.0004,
+            "kr_stock:035420.KS": 0.001,
+            "kr_stock:005380.KS": 0.0005,
             "kr_stock:051910.KS": 0.0006,
-            "kr_stock:105560.KS": 0.0026
+            "kr_stock:105560.KS": 0.0025
           },
           "applied": {
             "us_stock:SPY": 0.0051,
@@ -164003,7 +163993,7 @@
             "us_stock:GOOGL": 0.0026,
             "us_stock:GOOG": 0.0026,
             "us_stock:AMZN": 0.0103,
-            "kr_stock:228790.KS": 0.0039
+            "kr_stock:228790.KS": 0.004
           },
           "alloc_method": "hrp",
           "engine": {
@@ -164015,25 +164005,22 @@
             "gross": 0.3939,
             "asset_cap": 0.25,
             "extra": {
-              "n": 31,
-              "skipped": {
-                "us_stock:FXE": "데이터 무결성 위반 {'gaps': 181, 'ohlc_violations': 1}",
-                "us_stock:FXY": "데이터 무결성 위반 {'gaps': 181, 'ohlc_violations': 1}"
-              }
+              "n": 33,
+              "skipped": null
             }
           },
           "cash_waterfall": {
-            "budget_raw": 0.5364,
-            "budget": 0.5136,
-            "signal": 0.2949,
+            "budget_raw": 0.5478,
+            "budget": 0.5177,
+            "signal": 0.2982,
             "risk": 1.0,
-            "gated": 0.1648,
+            "gated": 0.1723,
             "applied": 0.3939,
             "cash": 0.6061,
             "gate_counts": {
               "full": 0,
-              "partial": 28,
-              "zero": 12
+              "partial": 34,
+              "zero": 6
             },
             "deferred_lots": 8,
             "symbols": 40,
@@ -164041,12 +164028,12 @@
           },
           "vol_target": {
             "target": 0.12,
-            "ex_ante": 0.00942,
-            "scale": 3.3909,
+            "ex_ante": 0.00938,
+            "scale": 3.3531,
             "damp": 1.0,
-            "applied": 3.3909,
+            "applied": 3.3531,
             "proven": false,
-            "reason": "적중률 51.3% (n=1778) — 95% 하한 49.0%가 50% 이하라 동전과 구별 불가"
+            "reason": "적중률 51.3% (n=1779) — 95% 하한 49.0%가 50% 이하라 동전과 구별 불가"
           },
           "stale_marks": null,
           "skipped_dust": [
@@ -164082,8 +164069,10 @@
             "us_stock:EWY",
             "us_stock:EWZ",
             "us_stock:FXA",
+            "us_stock:FXE",
             "us_stock:FXF",
             "us_stock:FXI",
+            "us_stock:FXY",
             "us_stock:GLD",
             "us_stock:HYG",
             "us_stock:IBB",
@@ -164137,7 +164126,7 @@
             "filled": 0,
             "universe": 40,
             "symbols_ratio": 0.0,
-            "traded": 0.0001
+            "traded": 0.0
           },
           "feature_health": {
             "optional_max": 10,
@@ -164152,7 +164141,7 @@
             "thin": {
               "floor": 0.5,
               "features": {
-                "x_oi_chg5": 0.075
+                "x_oi_chg5": 0.0775
               },
               "symbols": 5
             },
@@ -164164,7 +164153,7 @@
             },
             "why_missing": {
               "krx_flows": {
-                "reason": "RuntimeError: KRX가 2026-04-10~2026-12-22 구간에 빈 표를 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
+                "reason": "RuntimeError: KRX가 2026-04-11~2026-12-23 구간에 빈 표를 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
                 "symbols": [
                   "kr_stock:000660.KS",
                   "kr_stock:005380.KS",
@@ -164181,7 +164170,7 @@
                 ]
               },
               "krx_value": {
-                "reason": "RuntimeError: KRX가 2023-06-21~2026-12-22 재무 표를 비워서 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
+                "reason": "RuntimeError: KRX가 2023-06-22~2026-12-23 재무 표를 비워서 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
                 "symbols": [
                   "kr_stock:000660.KS",
                   "kr_stock:005380.KS",
@@ -164201,290 +164190,290 @@
           },
           "earnings_guard": null,
           "earnings_calendar": {
-            "symbols": 14,
-            "checked": 14,
-            "known": 5
+            "symbols": 16,
+            "checked": 16,
+            "known": 7
           },
           "validation_gate": {
             "crypto:BNB/USDT": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.07142857142857142,
-              "dsr": 2.2061101112580417e-05,
-              "why": "CPCV 최악 경로 수익률 -27.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5119047619047619,
+              "dsr": 4.004881316665987e-05,
+              "why": "CPCV 최악 경로 수익률 -25.9% (기준: +0% 초과) · 과최적화 확률(PBO) 51% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "crypto:BTC/USDT": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.7420634920634921,
-              "dsr": 5.718598927728635e-10,
-              "why": "과최적화 확률(PBO) 74% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.5595238095238095,
+              "dsr": 6.659031104305768e-10,
+              "why": "CPCV 최악 경로 수익률 -16.6% (기준: +0% 초과) · 과최적화 확률(PBO) 56% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "crypto:ETH/USDT": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.03571428571428571,
-              "dsr": 0.0009886399882339525,
-              "why": "CPCV 최악 경로 수익률 -6.9% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.0,
+              "dsr": 0.001390742511610421,
+              "why": "보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "crypto:SOL/USDT": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.7738095238095238,
-              "dsr": 1.031822913721836e-06,
-              "why": "과최적화 확률(PBO) 77% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.6626984126984127,
+              "dsr": 1.683799362328653e-06,
+              "why": "CPCV 최악 경로 수익률 -16.7% (기준: +0% 초과) · 과최적화 확률(PBO) 66% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "crypto:XRP/USDT": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5714285714285714,
-              "dsr": 5.6694975924531654e-05,
-              "why": "CPCV 최악 경로 수익률 -11.5% (기준: +0% 초과) · 과최적화 확률(PBO) 57% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.15079365079365079,
+              "dsr": 4.206463689360174e-05,
+              "why": "CPCV 최악 경로 수익률 -11.4% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:000660.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.3333333333333333,
-              "dsr": 0.008236103727689015,
-              "why": "과최적화 확률(PBO) 33% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.4722222222222222,
+              "dsr": 0.009890296914227381,
+              "why": "과최적화 확률(PBO) 47% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:005380.KS": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.9444444444444444,
-              "dsr": 8.2393579039719e-05,
-              "why": "과최적화 확률(PBO) 94% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.5476190476190477,
+              "dsr": 4.0712982194657243e-05,
+              "why": "CPCV 최악 경로 수익률 -5.1% (기준: +0% 초과) · 과최적화 확률(PBO) 55% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:005930.KS": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7896825396825397,
-              "dsr": 0.01476719776146801,
-              "why": "과최적화 확률(PBO) 79% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.7142857142857143,
+              "dsr": 0.014137820211505558,
+              "why": "과최적화 확률(PBO) 71% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "kr_stock:035420.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5952380952380952,
-              "dsr": 7.097404419009745e-06,
-              "why": "CPCV 최악 경로 수익률 -0.5% (기준: +0% 초과) · 과최적화 확률(PBO) 60% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.23412698412698413,
+              "dsr": 4.0564671290599374e-05,
+              "why": "CPCV 최악 경로 수익률 -5.4% (기준: +0% 초과) · 과최적화 확률(PBO) 23% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:051910.KS": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.8531746031746031,
-              "dsr": 0.000886491544366208,
-              "why": "과최적화 확률(PBO) 85% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.6349206349206349,
+              "dsr": 0.002207866024281524,
+              "why": "과최적화 확률(PBO) 63% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:069500.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.21825396825396826,
-              "dsr": 0.01702559847477042,
-              "why": "과최적화 확률(PBO) 22% > 기준 20% · 보정 샤프(DSR) 0.02 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.4246031746031746,
+              "dsr": 0.0123049572073749,
+              "why": "과최적화 확률(PBO) 42% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:105560.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5873015873015873,
-              "dsr": 0.006804570245706298,
-              "why": "CPCV 최악 경로 수익률 -2.1% (기준: +0% 초과) · 과최적화 확률(PBO) 59% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.10714285714285714,
+              "dsr": 0.010767351365971234,
+              "why": "CPCV 최악 경로 수익률 -3.0% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:132030.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5119047619047619,
-              "dsr": 0.0029372950798015607,
-              "why": "CPCV 최악 경로 수익률 -4.6% (기준: +0% 초과) · 과최적화 확률(PBO) 51% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5912698412698413,
+              "dsr": 0.0017511341152475213,
+              "why": "CPCV 최악 경로 수익률 -2.1% (기준: +0% 초과) · 과최적화 확률(PBO) 59% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:133690.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.031746031746031744,
-              "dsr": 0.010199911613295143,
-              "why": "CPCV 최악 경로 수익률 -10.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.07936507936507936,
+              "dsr": 0.02525838144062431,
+              "why": "CPCV 최악 경로 수익률 -1.0% (기준: +0% 초과) · 보정 샤프(DSR) 0.03 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:148070.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5912698412698413,
-              "dsr": 2.786029740242668e-10,
-              "why": "CPCV 최악 경로 수익률 -16.5% (기준: +0% 초과) · 과최적화 확률(PBO) 59% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5634920634920635,
+              "dsr": 4.834588285262953e-10,
+              "why": "CPCV 최악 경로 수익률 -16.5% (기준: +0% 초과) · 과최적화 확률(PBO) 56% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:228790.KS": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7023809523809523,
-              "dsr": 0.000179395595234777,
-              "why": "과최적화 확률(PBO) 70% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.7063492063492064,
+              "dsr": 0.0002586973223616118,
+              "why": "과최적화 확률(PBO) 71% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "kr_stock:273130.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.19047619047619047,
+              "pbo": 0.07142857142857142,
               "dsr": 0.0,
-              "why": "CPCV 최악 경로 수익률 -15.2% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "why": "CPCV 최악 경로 수익률 -17.0% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:AAPL": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.2857142857142857,
-              "dsr": 8.35446393399053e-07,
-              "why": "CPCV 최악 경로 수익률 -14.6% (기준: +0% 초과) · 과최적화 확률(PBO) 29% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.3253968253968254,
+              "dsr": 8.354319178116576e-07,
+              "why": "CPCV 최악 경로 수익률 -14.5% (기준: +0% 초과) · 과최적화 확률(PBO) 33% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:AMZN": {
               "grade": "경고",
               "scale": 0.5,
               "pbo": 0.0,
-              "dsr": 0.002605602072500657,
-              "why": "CPCV 최악 경로 수익률 -12.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "dsr": 0.002605602072496993,
+              "why": "CPCV 최악 경로 수익률 -12.6% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:DBC": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.051587301587301584,
-              "dsr": 0.002946142070987423,
-              "why": "CPCV 최악 경로 수익률 -6.3% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.03968253968253968,
+              "dsr": 0.002946145696358815,
+              "why": "CPCV 최악 경로 수익률 -5.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:EEM": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.6031746031746031,
-              "dsr": 0.0006480512762511714,
-              "why": "CPCV 최악 경로 수익률 -2.6% (기준: +0% 초과) · 과최적화 확률(PBO) 60% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5595238095238095,
+              "dsr": 0.0006483690224414196,
+              "why": "CPCV 최악 경로 수익률 -2.7% (기준: +0% 초과) · 과최적화 확률(PBO) 56% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:EWJ": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7182539682539683,
-              "dsr": 0.0011304080147108708,
-              "why": "과최적화 확률(PBO) 72% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.7301587301587301,
+              "dsr": 0.0011318906391712957,
+              "why": "과최적화 확률(PBO) 73% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "us_stock:GLD": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5396825396825397,
-              "dsr": 0.00028087568486329095,
-              "why": "CPCV 최악 경로 수익률 -7.6% (기준: +0% 초과) · 과최적화 확률(PBO) 54% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5436507936507936,
+              "dsr": 0.00027764742626146255,
+              "why": "CPCV 최악 경로 수익률 -8.4% (기준: +0% 초과) · 과최적화 확률(PBO) 54% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:GOOG": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.7023809523809523,
-              "dsr": 0.0002900781377712103,
-              "why": "과최적화 확률(PBO) 70% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.6904761904761905,
+              "dsr": 0.00028967942116375767,
+              "why": "CPCV 최악 경로 수익률 -9.2% (기준: +0% 초과) · 과최적화 확률(PBO) 69% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:GOOGL": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.6746031746031746,
-              "dsr": 0.000459247257685369,
-              "why": "CPCV 최악 경로 수익률 -6.5% (기준: +0% 초과) · 과최적화 확률(PBO) 67% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.6388888888888888,
+              "dsr": 0.00045956482737152804,
+              "why": "CPCV 최악 경로 수익률 -6.5% (기준: +0% 초과) · 과최적화 확률(PBO) 64% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:IEF": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.6666666666666666,
-              "dsr": 3.474238119416384e-10,
-              "why": "CPCV 최악 경로 수익률 -9.3% (기준: +0% 초과) · 과최적화 확률(PBO) 67% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.6984126984126984,
+              "dsr": 3.3906594198995776e-10,
+              "why": "CPCV 최악 경로 수익률 -9.3% (기준: +0% 초과) · 과최적화 확률(PBO) 70% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:LQD": {
               "grade": "경고",
               "scale": 0.5,
               "pbo": 0.04365079365079365,
-              "dsr": 2.0577412204458856e-05,
-              "why": "CPCV 최악 경로 수익률 -5.9% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "dsr": 2.030116547402372e-05,
+              "why": "CPCV 최악 경로 수익률 -4.2% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:MSFT": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7777777777777778,
-              "dsr": 0.001491171481893816,
-              "why": "과최적화 확률(PBO) 78% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.75,
+              "dsr": 0.001488917507923293,
+              "why": "과최적화 확률(PBO) 75% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "us_stock:NVDA": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7619047619047619,
-              "dsr": 0.022549097479333202,
-              "why": "과최적화 확률(PBO) 76% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.7222222222222222,
+              "dsr": 0.022549626392644462,
+              "why": "과최적화 확률(PBO) 72% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "us_stock:QQQ": {
               "grade": "경고",
               "scale": 0.5,
               "pbo": 0.08333333333333333,
-              "dsr": 0.0010753830233663497,
-              "why": "CPCV 최악 경로 수익률 -13.3% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "dsr": 0.0010637887380189892,
+              "why": "CPCV 최악 경로 수익률 -5.1% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:SLV": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.03968253968253968,
-              "dsr": 8.198430503475462e-05,
-              "why": "보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.047619047619047616,
+              "dsr": 8.08822756312999e-05,
+              "why": "CPCV 최악 경로 수익률 -2.0% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:SPY": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.25396825396825395,
-              "dsr": 0.00011309129789049965,
-              "why": "CPCV 최악 경로 수익률 -16.6% (기준: +0% 초과) · 과최적화 확률(PBO) 25% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.23809523809523808,
+              "dsr": 0.0001117986690207795,
+              "why": "CPCV 최악 경로 수익률 -16.8% (기준: +0% 초과) · 과최적화 확률(PBO) 24% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:TIP": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.10714285714285714,
-              "dsr": 3.0257146788059686e-10,
-              "why": "CPCV 최악 경로 수익률 -13.5% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.11904761904761904,
+              "dsr": 3.0572711029464017e-10,
+              "why": "CPCV 최악 경로 수익률 -10.6% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:TLT": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5277777777777778,
-              "dsr": 4.555306190034969e-07,
-              "why": "CPCV 최악 경로 수익률 -9.0% (기준: +0% 초과) · 과최적화 확률(PBO) 53% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.48412698412698413,
+              "dsr": 4.4785117292445165e-07,
+              "why": "CPCV 최악 경로 수익률 -11.1% (기준: +0% 초과) · 과최적화 확률(PBO) 48% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:UUP": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.07539682539682539,
-              "dsr": 6.585114300183825e-06,
-              "why": "CPCV 최악 경로 수익률 -3.8% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.03571428571428571,
+              "dsr": 6.582478534244984e-06,
+              "why": "CPCV 최악 경로 수익률 -7.5% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:VGK": {
               "grade": "경고",
               "scale": 0.5,
               "pbo": 0.6825396825396826,
-              "dsr": 4.643513416391354e-06,
+              "dsr": 4.6375331733128355e-06,
               "why": "CPCV 최악 경로 수익률 -14.5% (기준: +0% 초과) · 과최적화 확률(PBO) 68% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:VNQ": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.44841269841269843,
-              "dsr": 4.582625847071586e-06,
-              "why": "CPCV 최악 경로 수익률 -6.4% (기준: +0% 초과) · 과최적화 확률(PBO) 45% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.35714285714285715,
+              "dsr": 4.58346547593802e-06,
+              "why": "CPCV 최악 경로 수익률 -7.5% (기준: +0% 초과) · 과최적화 확률(PBO) 36% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:XLE": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.9087301587301587,
-              "dsr": 7.67875066171042e-05,
-              "why": "과최적화 확률(PBO) 91% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.8968253968253969,
+              "dsr": 7.678570131758322e-05,
+              "why": "과최적화 확률(PBO) 90% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "us_stock:XLP": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.7976190476190477,
-              "dsr": 5.247640044170332e-07,
-              "why": "과최적화 확률(PBO) 80% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.6984126984126984,
+              "dsr": 5.270092732212461e-07,
+              "why": "CPCV 최악 경로 수익률 -12.0% (기준: +0% 초과) · 과최적화 확률(PBO) 70% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:XLU": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.09126984126984126,
-              "dsr": 3.194516897031541e-05,
-              "why": "CPCV 최악 경로 수익률 -5.6% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.06746031746031746,
+              "dsr": 3.1899656283751465e-05,
+              "why": "CPCV 최악 경로 수익률 -4.5% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             }
           },
           "kelly_caps": {
@@ -164528,105 +164517,105 @@
             "kr_stock:105560.KS": 0.25
           },
           "xsec_tilt": {
-            "crypto:BTC/USDT": 0.781,
-            "crypto:ETH/USDT": 0.812,
+            "crypto:BTC/USDT": 1.0,
+            "crypto:ETH/USDT": 0.809,
             "crypto:SOL/USDT": 1.0,
             "crypto:BNB/USDT": 1.0,
-            "crypto:XRP/USDT": 0.75,
+            "crypto:XRP/USDT": 0.897,
             "us_stock:SPY": 1.0,
             "us_stock:QQQ": 1.0,
             "us_stock:GLD": 1.0,
             "us_stock:SLV": 1.0,
             "us_stock:TLT": 1.0,
-            "us_stock:IEF": 1.156,
-            "us_stock:LQD": 1.0,
+            "us_stock:IEF": 1.162,
+            "us_stock:LQD": 0.75,
             "us_stock:TIP": 1.0,
-            "us_stock:DBC": 0.938,
-            "us_stock:XLE": 0.969,
+            "us_stock:DBC": 1.0,
+            "us_stock:XLE": 1.0,
             "us_stock:XLU": 1.0,
-            "us_stock:XLP": 1.125,
+            "us_stock:XLP": 1.132,
             "us_stock:VNQ": 1.0,
-            "us_stock:UUP": 1.219,
+            "us_stock:UUP": 1.221,
             "us_stock:EWJ": 1.0,
             "us_stock:VGK": 1.0,
             "us_stock:EEM": 1.0,
-            "us_stock:AAPL": 1.094,
+            "us_stock:AAPL": 1.103,
             "us_stock:MSFT": 1.0,
-            "us_stock:NVDA": 1.0,
-            "us_stock:GOOGL": 0.875,
-            "us_stock:GOOG": 0.844,
+            "us_stock:NVDA": 0.838,
+            "us_stock:GOOGL": 0.926,
+            "us_stock:GOOG": 0.868,
             "us_stock:AMZN": 1.0,
-            "kr_stock:069500.KS": 0.906,
-            "kr_stock:133690.KS": 1.062,
+            "kr_stock:069500.KS": 0.956,
+            "kr_stock:133690.KS": 1.074,
             "kr_stock:132030.KS": 1.0,
-            "kr_stock:148070.KS": 1.219,
-            "kr_stock:228790.KS": 1.0,
-            "kr_stock:273130.KS": 1.219,
+            "kr_stock:148070.KS": 1.221,
+            "kr_stock:228790.KS": 1.015,
+            "kr_stock:273130.KS": 1.221,
             "kr_stock:005930.KS": 1.0,
             "kr_stock:000660.KS": 1.0,
             "kr_stock:035420.KS": 1.0,
-            "kr_stock:005380.KS": 1.0,
-            "kr_stock:051910.KS": 1.0,
-            "kr_stock:105560.KS": 1.031
+            "kr_stock:005380.KS": 0.779,
+            "kr_stock:051910.KS": 0.985,
+            "kr_stock:105560.KS": 1.044
           },
           "data_quality": {
-            "gaps": 6533,
+            "gaps": 6509,
             "spikes": 6,
             "zero_volume": 0
           },
           "champion": {
-            "symbols": 71,
+            "symbols": 73,
             "skipped": [],
             "planned": 40,
             "skipped_why": null
           },
           "lot_infeasible": {
             "kr_stock:148070.KS": {
-              "budget": 31793.07,
+              "budget": 31736.92,
               "price": 111215.0,
-              "pool_left": 73633.49
+              "pool_left": 73501.54
             },
             "kr_stock:273130.KS": {
-              "budget": 23845.04,
+              "budget": 23802.93,
               "price": 111635.0,
-              "pool_left": 73633.49
+              "pool_left": 73501.54
             },
             "kr_stock:051910.KS": {
-              "budget": 3056.93,
+              "budget": 3050.58,
               "price": 266500.0,
-              "pool_left": 69868.49
+              "pool_left": 69736.54
             },
             "kr_stock:000660.KS": {
-              "budget": 2198.51,
+              "budget": 2194.63,
               "price": 1182000.0,
-              "pool_left": 69868.49
+              "pool_left": 69736.54
             },
             "kr_stock:105560.KS": {
-              "budget": 1986.77,
+              "budget": 1983.26,
               "price": 140100.0,
-              "pool_left": 69868.49
+              "pool_left": 69736.54
             },
             "kr_stock:005380.KS": {
-              "budget": 1820.81,
+              "budget": 1817.59,
               "price": 316000.0,
-              "pool_left": 69868.49
+              "pool_left": 69736.54
             },
             "kr_stock:069500.KS": {
-              "budget": 1620.51,
+              "budget": 1617.65,
               "price": 80160.0,
-              "pool_left": 69868.49
+              "pool_left": 69736.54
             },
             "kr_stock:005930.KS": {
-              "budget": 1350.58,
+              "budget": 1347.25,
               "price": 178900.0,
-              "pool_left": 69868.49
+              "pool_left": 69736.54
             }
           },
           "lot_priority": {
             "us_stock:SPY": {
-              "budget": 3974.49,
-              "spent": 4893.89,
-              "price": 973965.83,
+              "budget": 3967.47,
+              "spent": 4885.13,
+              "price": 973972.92,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164639,9 +164628,9 @@
               ]
             },
             "us_stock:QQQ": {
-              "budget": 3974.49,
-              "spent": 4893.89,
-              "price": 894425.94,
+              "budget": 3967.47,
+              "spent": 4885.13,
+              "price": 902750.46,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164654,9 +164643,9 @@
               ]
             },
             "us_stock:TLT": {
-              "budget": 7948.03,
-              "spent": 9786.6,
-              "price": 106766.0,
+              "budget": 7933.99,
+              "spent": 9769.09,
+              "price": 106494.18,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164669,9 +164658,9 @@
               ]
             },
             "us_stock:IEF": {
-              "budget": 15897.01,
-              "spent": 19574.37,
-              "price": 121308.0,
+              "budget": 15868.94,
+              "spent": 19539.35,
+              "price": 120794.59,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164684,9 +164673,9 @@
               ]
             },
             "us_stock:LQD": {
-              "budget": 7948.03,
-              "spent": 9786.6,
-              "price": 137560.81,
+              "budget": 7933.99,
+              "spent": 9769.09,
+              "price": 137105.59,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164699,9 +164688,9 @@
               ]
             },
             "us_stock:DBC": {
-              "budget": 23845.04,
-              "spent": 29360.97,
-              "price": 38293.02,
+              "budget": 23802.93,
+              "spent": 29308.44,
+              "price": 37894.77,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164714,9 +164703,9 @@
               ]
             },
             "us_stock:XLE": {
-              "budget": 3974.49,
-              "spent": 4893.89,
-              "price": 82132.84,
+              "budget": 3967.47,
+              "spent": 4885.13,
+              "price": 80622.93,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164729,9 +164718,9 @@
               ]
             },
             "us_stock:XLU": {
-              "budget": 3974.49,
-              "spent": 4893.89,
-              "price": 57593.23,
+              "budget": 3967.47,
+              "spent": 4885.13,
+              "price": 57041.89,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164744,9 +164733,9 @@
               ]
             },
             "us_stock:XLP": {
-              "budget": 5961.26,
-              "spent": 7340.24,
-              "price": 117565.57,
+              "budget": 5950.73,
+              "spent": 7327.11,
+              "price": 116187.57,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164759,9 +164748,9 @@
               ]
             },
             "us_stock:VNQ": {
-              "budget": 5961.26,
-              "spent": 7340.24,
-              "price": 128391.87,
+              "budget": 5950.73,
+              "spent": 7327.11,
+              "price": 127079.32,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164774,9 +164763,9 @@
               ]
             },
             "us_stock:UUP": {
-              "budget": 190760.34,
-              "spent": 234887.77,
-              "price": 39669.69,
+              "budget": 190423.43,
+              "spent": 234467.51,
+              "price": 39532.53,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164789,9 +164778,9 @@
               ]
             },
             "us_stock:EWJ": {
-              "budget": 3974.49,
-              "spent": 4893.89,
-              "price": 119570.44,
+              "budget": 3967.47,
+              "spent": 4885.13,
+              "price": 119090.26,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164804,9 +164793,9 @@
               ]
             },
             "us_stock:VGK": {
-              "budget": 1986.77,
-              "spent": 2446.36,
-              "price": 112299.44,
+              "budget": 1983.26,
+              "spent": 2441.98,
+              "price": 111234.35,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164819,9 +164808,9 @@
               ]
             },
             "us_stock:EEM": {
-              "budget": 3974.49,
-              "spent": 4893.89,
-              "price": 75770.72,
+              "budget": 3967.47,
+              "spent": 4885.13,
+              "price": 76615.09,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164834,9 +164823,9 @@
               ]
             },
             "us_stock:AAPL": {
-              "budget": 3974.49,
-              "spent": 4893.89,
-              "price": 456495.53,
+              "budget": 3967.47,
+              "spent": 4885.13,
+              "price": 455389.75,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164849,9 +164838,9 @@
               ]
             },
             "us_stock:MSFT": {
-              "budget": 1986.77,
-              "spent": 2446.36,
-              "price": 613369.91,
+              "budget": 1983.26,
+              "spent": 2441.98,
+              "price": 610843.55,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164864,9 +164853,9 @@
               ]
             },
             "us_stock:GOOGL": {
-              "budget": 1986.77,
-              "spent": 2446.36,
-              "price": 387501.28,
+              "budget": 1983.26,
+              "spent": 2441.98,
+              "price": 386350.95,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164879,9 +164868,9 @@
               ]
             },
             "us_stock:GOOG": {
-              "budget": 1986.77,
-              "spent": 2446.36,
-              "price": 382288.58,
+              "budget": 1983.26,
+              "spent": 2441.98,
+              "price": 380638.76,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164894,9 +164883,9 @@
               ]
             },
             "us_stock:AMZN": {
-              "budget": 7948.03,
-              "spent": 9786.6,
-              "price": 364659.09,
+              "budget": 7933.99,
+              "spent": 9769.09,
+              "price": 359001.72,
               "gave_way": [
                 "kr_stock:000660.KS",
                 "kr_stock:005380.KS",
@@ -164983,16 +164972,18 @@
             "us_stock:UNG": "yfinance",
             "us_stock:DBA": "yfinance",
             "us_stock:DBB": "yfinance",
+            "us_stock:FXE": "yfinance",
+            "us_stock:FXY": "yfinance",
             "us_stock:FXF": "yfinance",
             "us_stock:FXA": "yfinance"
           },
           "data_source_fallback": null,
           "bar_partial": {
-            "crypto:BTC/USDT": 0.945,
-            "crypto:ETH/USDT": 0.9451,
-            "crypto:SOL/USDT": 0.9451,
-            "crypto:BNB/USDT": 0.9452,
-            "crypto:XRP/USDT": 0.9455
+            "crypto:BTC/USDT": 0.1017,
+            "crypto:ETH/USDT": 0.1018,
+            "crypto:SOL/USDT": 0.1018,
+            "crypto:BNB/USDT": 0.1019,
+            "crypto:XRP/USDT": 0.102
           },
           "bars_short": null,
           "rebalance_band": {
@@ -165024,15 +165015,15 @@
               "clipped": "하한"
             }
           },
-          "twr_pct": -4.62,
-          "day_pct": 0.15,
-          "random_pctile": 99.8
+          "twr_pct": -4.79,
+          "day_pct": -0.03,
+          "random_pctile": 99.7
         }
       ],
       "goal": 100000000,
       "principal": 1000000.0,
-      "pnl": -46198.29,
-      "twr_pct": -4.62,
+      "pnl": -47882.87,
+      "twr_pct": -4.79,
       "deposits": [],
       "restarted": {
         "date": "2026-08-13",
@@ -165827,150 +165818,150 @@
         }
       ],
       "currency": "KRW",
-      "fx_usdkrw": 1336.58,
+      "fx_usdkrw": 1331.51,
       "holdings": [
         {
           "key": "us_stock:UUP",
           "quantity": 5.724150431988004,
           "avg_price": 39078.866103527835,
-          "last_price": 39669.69350359496,
+          "last_price": 39532.53290104447,
           "cost": 223693.31,
-          "value": 227075.29,
-          "pnl": 3381.98,
-          "pnl_pct": 1.51,
+          "value": 226290.17,
+          "pnl": 2596.86,
+          "pnl_pct": 1.16,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.238074
+          "weight": 0.237671
         },
         {
           "key": "us_stock:DBC",
           "quantity": 0.735647826847142,
           "avg_price": 41898.49362511762,
-          "last_price": 38293.01523110201,
+          "last_price": 37894.773658895865,
           "cost": 30822.54,
-          "value": 28170.17,
-          "pnl": -2652.36,
-          "pnl_pct": -8.61,
+          "value": 27877.21,
+          "pnl": -2945.33,
+          "pnl_pct": -9.56,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.029535
+          "weight": 0.029279
         },
         {
           "key": "us_stock:IEF",
           "quantity": 0.16127315658975125,
           "avg_price": 121613.10508319084,
-          "last_price": 121307.99966676626,
+          "last_price": 120794.58971131593,
           "cost": 19612.93,
-          "value": 19563.72,
-          "pnl": -49.21,
-          "pnl_pct": -0.25,
+          "value": 19480.92,
+          "pnl": -132.0,
+          "pnl_pct": -0.67,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.020511
+          "weight": 0.020461
         },
         {
           "key": "us_stock:AMZN",
           "quantity": 0.027777374782514113,
           "avg_price": 346796.59825639013,
-          "last_price": 364659.09146315977,
+          "last_price": 359001.7223314941,
           "cost": 9633.1,
-          "value": 10129.27,
-          "pnl": 496.17,
-          "pnl_pct": 5.15,
+          "value": 9972.13,
+          "pnl": 339.03,
+          "pnl_pct": 3.52,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.01062
+          "weight": 0.010474
         },
         {
           "key": "us_stock:LQD",
           "quantity": 0.07034628041497729,
           "avg_price": 137744.36836308613,
-          "last_price": 137560.80662979744,
+          "last_price": 137105.58733094484,
           "cost": 9689.8,
-          "value": 9676.89,
-          "pnl": -12.91,
-          "pnl_pct": -0.13,
+          "value": 9644.87,
+          "pnl": -44.94,
+          "pnl_pct": -0.46,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.010146
+          "weight": 0.01013
         },
         {
           "key": "us_stock:TLT",
           "quantity": 0.09029112747285309,
           "avg_price": 108671.0376238646,
-          "last_price": 106766.00321862195,
+          "last_price": 106494.17505084537,
           "cost": 9812.03,
-          "value": 9640.02,
-          "pnl": -172.01,
-          "pnl_pct": -1.75,
+          "value": 9615.48,
+          "pnl": -196.55,
+          "pnl_pct": -2.0,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.010107
+          "weight": 0.010099
         },
         {
           "key": "us_stock:AAPL",
           "quantity": 0.016371226139416755,
           "avg_price": 454194.8741751495,
-          "last_price": 456495.5296118893,
+          "last_price": 455389.75144296885,
           "cost": 7435.73,
-          "value": 7473.39,
-          "pnl": 37.66,
-          "pnl_pct": 0.51,
+          "value": 7455.29,
+          "pnl": 19.56,
+          "pnl_pct": 0.26,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.007835
+          "weight": 0.00783
         },
         {
           "key": "us_stock:VNQ",
           "quantity": 0.058200145559631676,
           "avg_price": 127165.30925286484,
-          "last_price": 128391.86731547862,
+          "last_price": 127079.31858278811,
           "cost": 7401.04,
-          "value": 7472.43,
-          "pnl": 71.39,
-          "pnl_pct": 0.96,
+          "value": 7396.03,
+          "pnl": -5.0,
+          "pnl_pct": -0.07,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.007834
+          "weight": 0.007768
         },
         {
           "key": "us_stock:XLP",
           "quantity": 0.061856710063683075,
           "avg_price": 122208.80977255851,
-          "last_price": 117565.57171089482,
+          "last_price": 116187.56629656069,
           "cost": 7559.43,
-          "value": 7272.22,
-          "pnl": -287.22,
-          "pnl_pct": -3.8,
+          "value": 7186.98,
+          "pnl": -372.45,
+          "pnl_pct": -4.93,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.007624
+          "weight": 0.007548
         },
         {
           "key": "us_stock:XLE",
           "quantity": 0.06279165766319707,
           "avg_price": 86532.42152669973,
-          "last_price": 82132.83931929013,
+          "last_price": 80622.93007544708,
           "cost": 5433.51,
-          "value": 5157.26,
-          "pnl": -276.26,
-          "pnl_pct": -5.08,
+          "value": 5062.45,
+          "pnl": -371.07,
+          "pnl_pct": -6.83,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.005407
+          "weight": 0.005317
         },
         {
           "key": "us_stock:SPY",
           "quantity": 0.005054157863998493,
           "avg_price": 978451.75188655,
-          "last_price": 973965.8302927241,
+          "last_price": 973972.9159373045,
           "cost": 4945.25,
-          "value": 4922.58,
-          "pnl": -22.67,
+          "value": 4922.61,
+          "pnl": -22.64,
           "pnl_pct": -0.46,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.005161
+          "weight": 0.00517
         },
         {
           "key": "kr_stock:228790.KS",
@@ -165983,131 +165974,131 @@
           "pnl_pct": 7.57,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.003945
-        },
-        {
-          "key": "us_stock:EWJ",
-          "quantity": 0.02125903772455341,
-          "avg_price": 119021.21507260585,
-          "last_price": 119570.44164497685,
-          "cost": 2530.28,
-          "value": 2541.95,
-          "pnl": 11.68,
-          "pnl_pct": 0.46,
-          "as_of": "2026-12-22",
-          "marked": true,
-          "weight": 0.002665
-        },
-        {
-          "key": "us_stock:XLU",
-          "quantity": 0.04407931628054251,
-          "avg_price": 57882.43495186777,
-          "last_price": 57593.2305103424,
-          "cost": 2551.42,
-          "value": 2538.67,
-          "pnl": -12.75,
-          "pnl_pct": -0.5,
-          "as_of": "2026-12-22",
-          "marked": true,
-          "weight": 0.002662
+          "weight": 0.003952
         },
         {
           "key": "us_stock:QQQ",
           "quantity": 0.002829666541731175,
           "avg_price": 858419.3219035909,
-          "last_price": 894425.944055371,
+          "last_price": 902750.4585179687,
           "cost": 2429.04,
-          "value": 2530.93,
-          "pnl": 101.89,
-          "pnl_pct": 4.19,
+          "value": 2554.48,
+          "pnl": 125.44,
+          "pnl_pct": 5.16,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.002654
+          "weight": 0.002683
+        },
+        {
+          "key": "us_stock:EWJ",
+          "quantity": 0.02125903772455341,
+          "avg_price": 119021.21507260585,
+          "last_price": 119090.25852419436,
+          "cost": 2530.28,
+          "value": 2531.74,
+          "pnl": 1.47,
+          "pnl_pct": 0.06,
+          "as_of": "2026-12-22",
+          "marked": true,
+          "weight": 0.002659
+        },
+        {
+          "key": "us_stock:XLU",
+          "quantity": 0.04407931628054251,
+          "avg_price": 57882.43495186777,
+          "last_price": 57041.88902153168,
+          "cost": 2551.42,
+          "value": 2514.37,
+          "pnl": -37.05,
+          "pnl_pct": -1.45,
+          "as_of": "2026-12-22",
+          "marked": true,
+          "weight": 0.002641
         },
         {
           "key": "us_stock:GOOG",
           "quantity": 0.006593318043737002,
           "avg_price": 370108.4747314453,
-          "last_price": 382288.58434665576,
+          "last_price": 380638.7599901855,
           "cost": 2440.24,
-          "value": 2520.55,
-          "pnl": 80.31,
-          "pnl_pct": 3.29,
+          "value": 2509.67,
+          "pnl": 69.43,
+          "pnl_pct": 2.85,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.002643
+          "weight": 0.002636
         },
         {
           "key": "us_stock:GOOGL",
           "quantity": 0.006486018022672151,
           "avg_price": 376244.04986572266,
-          "last_price": 387501.2788066156,
+          "last_price": 386350.94930972904,
           "cost": 2440.33,
-          "value": 2513.34,
-          "pnl": 73.01,
-          "pnl_pct": 2.99,
+          "value": 2505.88,
+          "pnl": 65.55,
+          "pnl_pct": 2.69,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.002635
-        },
-        {
-          "key": "us_stock:VGK",
-          "quantity": 0.02209173409382318,
-          "avg_price": 120676.83303173818,
-          "last_price": 112299.44342090469,
-          "cost": 2665.96,
-          "value": 2480.89,
-          "pnl": -185.07,
-          "pnl_pct": -6.94,
-          "as_of": "2026-12-22",
-          "marked": true,
-          "weight": 0.002601
+          "weight": 0.002632
         },
         {
           "key": "us_stock:EEM",
           "quantity": 0.03244460996107822,
           "avg_price": 79271.00505571814,
-          "last_price": 75770.71587322699,
+          "last_price": 76615.08718094788,
           "cost": 2571.92,
-          "value": 2458.35,
-          "pnl": -113.57,
-          "pnl_pct": -4.42,
+          "value": 2485.75,
+          "pnl": -86.17,
+          "pnl_pct": -3.35,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.002577
+          "weight": 0.002611
+        },
+        {
+          "key": "us_stock:VGK",
+          "quantity": 0.02209173409382318,
+          "avg_price": 120676.83303173818,
+          "last_price": 111234.34743485413,
+          "cost": 2665.96,
+          "value": 2457.36,
+          "pnl": -208.6,
+          "pnl_pct": -7.82,
+          "as_of": "2026-12-22",
+          "marked": true,
+          "weight": 0.002581
         },
         {
           "key": "us_stock:MSFT",
           "quantity": 0.0039739841002990745,
           "avg_price": 729678.198394239,
-          "last_price": 613369.9125277586,
+          "last_price": 610843.5450831056,
           "cost": 2899.73,
-          "value": 2437.52,
-          "pnl": -462.21,
-          "pnl_pct": -15.94,
+          "value": 2427.48,
+          "pnl": -472.25,
+          "pnl_pct": -16.29,
           "as_of": "2026-12-22",
           "marked": true,
-          "weight": 0.002556
+          "weight": 0.00255
         }
       ],
       "cash": 593463.71,
       "regime_breakdown": {
         "up": {
-          "days": 15,
-          "ret_pct": 1.95
+          "days": 14,
+          "ret_pct": 1.8
         },
         "down": {
-          "days": 83,
-          "ret_pct": -8.26
+          "days": 84,
+          "ret_pct": -8.28
         },
         "window": 20
       }
     },
     "portfolio_shadow:SHADOW": {
       "start_cash": 1000000.0,
-      "equity": 988498.69,
-      "return_pct": -1.15,
-      "mdd_pct": -3.51,
+      "equity": 988569.32,
+      "return_pct": -1.14,
+      "mdd_pct": -3.5,
       "history": [
         {
           "date": "2026-09-16",
@@ -240870,21 +240861,21 @@
         },
         {
           "date": "2026-12-22",
-          "price": 84.87,
-          "weight": 0.0426,
-          "validation_stamp": "2026-12-22/42",
-          "equity": 988498.69,
-          "cost": 68.88,
-          "cost_paid": 15722.5,
+          "price": 84.32,
+          "weight": 0.0588,
+          "validation_stamp": "2026-12-23/42",
+          "equity": 988569.32,
+          "cost": 0.0,
+          "cost_paid": 15653.62,
           "fx": {
-            "amount": 20619.47,
-            "cost": 51.55,
+            "amount": 0.0,
+            "cost": 0.0,
             "spread": 0.0025
           },
           "tax_estimate": {
             "year": "2026",
             "realized": {
-              "foreign": -10735.01,
+              "foreign": -10777.09,
               "kr_etf_taxed": -34.15,
               "exempt": 165.98,
               "crypto": -213.0
@@ -240899,162 +240890,115 @@
             "note": "추정 — 다음 해 5월 납부분. 자산에서 빼지 않고 따로 적는다"
           },
           "bench_cost_rate": 0.00084,
-          "return_pct": -1.15,
+          "return_pct": -1.14,
           "principal": 1000000.0,
-          "pnl": -11501.31,
+          "pnl": -11430.68,
           "hit_rate": null,
-          "fills": [
-            {
-              "key": "us_stock:MSFT",
-              "price": 615488.380337,
-              "bar": "2026-12-22 00:00:00",
-              "weight": 0.0,
-              "side": "sell",
-              "quantity": 0.0011733982,
-              "amount": 722.21,
-              "type": "시가"
-            },
-            {
-              "key": "us_stock:SPY",
-              "price": 974233.1626,
-              "bar": "2026-12-22 00:00:00",
-              "weight": 0.0,
-              "side": "sell",
-              "quantity": 0.0007166224,
-              "amount": 698.16,
-              "type": "시가"
-            },
-            {
-              "key": "us_stock:XLE",
-              "price": 82159.57153,
-              "bar": "2026-12-22 00:00:00",
-              "weight": 0.0031,
-              "side": "buy",
-              "quantity": 0.0370735428,
-              "amount": 3045.95,
-              "type": "시가"
-            },
-            {
-              "key": "us_stock:UUP",
-              "price": 39683.059609,
-              "bar": "2026-12-22 00:00:00",
-              "weight": 0.0192,
-              "side": "buy",
-              "quantity": 0.4786396714,
-              "amount": 18993.89,
-              "type": "시가"
-            },
-            {
-              "key": "crypto:ETH/USDT",
-              "price": 2080894.601982,
-              "bar": "2026-12-22 00:00:00",
-              "side": "buy",
-              "quantity": 0.0010432056,
-              "amount": 2170.8,
-              "type": "즉시"
-            }
-          ],
+          "fills": [],
           "impossible_amounts": null,
           "pending_next_open": {
-            "us_stock:UUP": 0.0,
-            "us_stock:XLE": 0.0,
-            "us_stock:SPY": 0.0,
-            "us_stock:GOOGL": 0.0008,
-            "us_stock:DBC": 0.0396
+            "us_stock:MSFT": 0.0,
+            "us_stock:SPY": 0.0002,
+            "us_stock:UUP": 0.0548,
+            "us_stock:DBC": 0.0013,
+            "us_stock:AAPL": 0.0014
           },
-          "code_sha": "28ea1bec6e96",
+          "code_sha": "6d41d88484e9",
           "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
-          "fx_usdkrw": 1336.58,
+          "fx_usdkrw": 1331.51,
           "bar_age_days": {
             "crypto": 0,
-            "us_stock": 0,
-            "kr_stock": 0
+            "us_stock": 2,
+            "kr_stock": 1
           },
           "risk_scale": 1.0,
           "paused": false,
           "exposure_scale": 1.0,
-          "drawdown_pct": -3.51,
+          "drawdown_pct": -3.5,
           "alloc": {
-            "crypto:BTC/USDT": 0.0006,
-            "crypto:ETH/USDT": 0.0009,
-            "crypto:SOL/USDT": 0.0004,
-            "crypto:BNB/USDT": 0.0005,
-            "crypto:XRP/USDT": 0.0004,
-            "us_stock:SPY": 0.0008,
+            "crypto:BTC/USDT": 0.0004,
+            "crypto:ETH/USDT": 0.0008,
+            "crypto:SOL/USDT": 0.0007,
+            "crypto:BNB/USDT": 0.0008,
+            "crypto:XRP/USDT": 0.0005,
+            "us_stock:SPY": 0.0006,
             "us_stock:QQQ": 0.0003,
-            "us_stock:GLD": 0.0014,
-            "us_stock:SLV": 0.0005,
-            "us_stock:TLT": 0.0189,
-            "us_stock:IEF": 0.0569,
-            "us_stock:LQD": 0.0661,
-            "us_stock:TIP": 0.0731,
-            "us_stock:DBC": 0.0183,
-            "us_stock:XLE": 0.0134,
+            "us_stock:GLD": 0.0022,
+            "us_stock:SLV": 0.0007,
+            "us_stock:TLT": 0.0188,
+            "us_stock:IEF": 0.0585,
+            "us_stock:LQD": 0.0705,
+            "us_stock:TIP": 0.0705,
+            "us_stock:DBC": 0.0159,
+            "us_stock:XLE": 0.0133,
             "us_stock:XLU": 0.0072,
-            "us_stock:XLP": 0.0055,
-            "us_stock:VNQ": 0.0046,
-            "us_stock:UUP": 0.0731,
+            "us_stock:XLP": 0.0047,
+            "us_stock:VNQ": 0.0047,
+            "us_stock:UUP": 0.075,
             "us_stock:EWJ": 0.0015,
-            "us_stock:VGK": 0.0035,
+            "us_stock:VGK": 0.0036,
             "us_stock:EEM": 0.0007,
             "us_stock:AAPL": 0.0026,
-            "us_stock:MSFT": 0.0018,
+            "us_stock:MSFT": 0.0014,
             "us_stock:NVDA": 0.0001,
             "us_stock:GOOGL": 0.0003,
             "us_stock:GOOG": 0.0003,
             "us_stock:AMZN": 0.0009,
-            "kr_stock:069500.KS": 0.0011,
-            "kr_stock:133690.KS": 0.0051,
-            "kr_stock:132030.KS": 0.0051,
-            "kr_stock:148070.KS": 0.0705,
-            "kr_stock:228790.KS": 0.0024,
+            "kr_stock:069500.KS": 0.0009,
+            "kr_stock:133690.KS": 0.0041,
+            "kr_stock:132030.KS": 0.0046,
+            "kr_stock:148070.KS": 0.0736,
+            "kr_stock:228790.KS": 0.0022,
             "kr_stock:273130.KS": 0.075,
-            "kr_stock:005930.KS": 0.001,
-            "kr_stock:000660.KS": 0.0005,
-            "kr_stock:035420.KS": 0.0009,
-            "kr_stock:005380.KS": 0.0005,
-            "kr_stock:051910.KS": 0.0008,
-            "kr_stock:105560.KS": 0.0027
+            "kr_stock:005930.KS": 0.0009,
+            "kr_stock:000660.KS": 0.0004,
+            "kr_stock:035420.KS": 0.001,
+            "kr_stock:005380.KS": 0.0004,
+            "kr_stock:051910.KS": 0.0007,
+            "kr_stock:105560.KS": 0.0024
           },
           "applied": {
-            "crypto:ETH/USDT": 0.0022,
-            "crypto:XRP/USDT": 0.0001,
-            "us_stock:DBC": 0.0396,
-            "us_stock:GOOGL": 0.0008
+            "crypto:BTC/USDT": 0.0002,
+            "crypto:ETH/USDT": 0.0003,
+            "crypto:XRP/USDT": 0.0004,
+            "us_stock:SPY": 0.0002,
+            "us_stock:DBC": 0.0013,
+            "us_stock:UUP": 0.0548,
+            "us_stock:AAPL": 0.0014,
+            "us_stock:GOOGL": 0.0002
           },
           "alloc_method": "hrp",
           "engine": null,
           "cash_waterfall": {
-            "budget_raw": 0.5364,
-            "budget": 0.52,
-            "signal": 0.083,
+            "budget_raw": 0.5478,
+            "budget": 0.5236,
+            "signal": 0.1261,
             "risk": 1.0,
-            "gated": 0.0426,
-            "applied": 0.0426,
-            "cash": 0.9574,
+            "gated": 0.0588,
+            "applied": 0.0588,
+            "cash": 0.9412,
             "gate_counts": {
               "full": 0,
-              "partial": 28,
-              "zero": 12
+              "partial": 34,
+              "zero": 6
             },
-            "deferred_lots": 6,
+            "deferred_lots": 8,
             "symbols": 40,
             "cap": 0.075
           },
           "vol_target": {
             "target": 0.12,
-            "ex_ante": 0.00274,
-            "scale": 12.0411,
+            "ex_ante": 0.00394,
+            "scale": 7.9319,
             "damp": 1.0,
-            "applied": 12.0411,
+            "applied": 7.9319,
             "proven": false,
-            "reason": "적중률 51.3% (n=1778) — 95% 하한 49.0%가 50% 이하라 동전과 구별 불가"
+            "reason": "적중률 51.3% (n=1779) — 95% 하한 49.0%가 50% 이하라 동전과 구별 불가"
           },
           "stale_marks": null,
           "skipped_dust": [
             "crypto:BNB/USDT",
-            "crypto:BTC/USDT",
             "crypto:SOL/USDT",
             "kr_stock:000660.KS",
             "kr_stock:005380.KS",
@@ -241068,7 +241012,6 @@
             "kr_stock:148070.KS",
             "kr_stock:228790.KS",
             "kr_stock:273130.KS",
-            "us_stock:AAPL",
             "us_stock:AMZN",
             "us_stock:EEM",
             "us_stock:EWJ",
@@ -241076,7 +241019,6 @@
             "us_stock:GOOG",
             "us_stock:IEF",
             "us_stock:LQD",
-            "us_stock:MSFT",
             "us_stock:NVDA",
             "us_stock:QQQ",
             "us_stock:SLV",
@@ -241084,8 +241026,12 @@
             "us_stock:TLT",
             "us_stock:VGK",
             "us_stock:VNQ",
+            "us_stock:XLE",
             "us_stock:XLP",
             "us_stock:XLU",
+            "crypto:BTC/USDT",
+            "us_stock:GOOGL",
+            "crypto:ETH/USDT",
             "crypto:XRP/USDT"
           ],
           "skipped_cooldown": null,
@@ -241103,10 +241049,10 @@
             }
           },
           "turnover": {
-            "filled": 5,
+            "filled": 0,
             "universe": 40,
-            "symbols_ratio": 0.125,
-            "traded": 0.065
+            "symbols_ratio": 0.0,
+            "traded": 0.0425
           },
           "feature_health": {
             "optional_max": 10,
@@ -241121,7 +241067,7 @@
             "thin": {
               "floor": 0.5,
               "features": {
-                "x_oi_chg5": 0.075
+                "x_oi_chg5": 0.0775
               },
               "symbols": 5
             },
@@ -241133,7 +241079,7 @@
             },
             "why_missing": {
               "krx_flows": {
-                "reason": "RuntimeError: KRX가 2026-04-10~2026-12-22 구간에 빈 표를 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
+                "reason": "RuntimeError: KRX가 2026-04-11~2026-12-23 구간에 빈 표를 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
                 "symbols": [
                   "kr_stock:000660.KS",
                   "kr_stock:005380.KS",
@@ -241150,7 +241096,7 @@
                 ]
               },
               "krx_value": {
-                "reason": "RuntimeError: KRX가 2023-06-21~2026-12-22 재무 표를 비워서 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
+                "reason": "RuntimeError: KRX가 2023-06-22~2026-12-23 재무 표를 비워서 줬다 — 다만 KRX_ID·KRX_PW가 설정돼 있지 않다. 요즘 pykrx는 로그인을 요구하므로, 빈 표의 원인이 KRX가 아니라 **우리 설정**일 수 있다(로그에 'KRX 로그인 실패'가 함께 찍혔는지 확인할 것)",
                 "symbols": [
                   "kr_stock:000660.KS",
                   "kr_stock:005380.KS",
@@ -241170,290 +241116,290 @@
           },
           "earnings_guard": null,
           "earnings_calendar": {
-            "symbols": 12,
-            "checked": 12,
-            "known": 6
+            "symbols": 15,
+            "checked": 15,
+            "known": 7
           },
           "validation_gate": {
             "crypto:BNB/USDT": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.07142857142857142,
-              "dsr": 2.2061101112580417e-05,
-              "why": "CPCV 최악 경로 수익률 -27.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5119047619047619,
+              "dsr": 4.004881316665987e-05,
+              "why": "CPCV 최악 경로 수익률 -25.9% (기준: +0% 초과) · 과최적화 확률(PBO) 51% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "crypto:BTC/USDT": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.7420634920634921,
-              "dsr": 5.718598927728635e-10,
-              "why": "과최적화 확률(PBO) 74% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.5595238095238095,
+              "dsr": 6.659031104305768e-10,
+              "why": "CPCV 최악 경로 수익률 -16.6% (기준: +0% 초과) · 과최적화 확률(PBO) 56% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "crypto:ETH/USDT": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.03571428571428571,
-              "dsr": 0.0009886399882339525,
-              "why": "CPCV 최악 경로 수익률 -6.9% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.0,
+              "dsr": 0.001390742511610421,
+              "why": "보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "crypto:SOL/USDT": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.7738095238095238,
-              "dsr": 1.031822913721836e-06,
-              "why": "과최적화 확률(PBO) 77% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.6626984126984127,
+              "dsr": 1.683799362328653e-06,
+              "why": "CPCV 최악 경로 수익률 -16.7% (기준: +0% 초과) · 과최적화 확률(PBO) 66% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "crypto:XRP/USDT": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5714285714285714,
-              "dsr": 5.6694975924531654e-05,
-              "why": "CPCV 최악 경로 수익률 -11.5% (기준: +0% 초과) · 과최적화 확률(PBO) 57% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.15079365079365079,
+              "dsr": 4.206463689360174e-05,
+              "why": "CPCV 최악 경로 수익률 -11.4% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:000660.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.3333333333333333,
-              "dsr": 0.008236103727689015,
-              "why": "과최적화 확률(PBO) 33% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.4722222222222222,
+              "dsr": 0.009890296914227381,
+              "why": "과최적화 확률(PBO) 47% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:005380.KS": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.9444444444444444,
-              "dsr": 8.2393579039719e-05,
-              "why": "과최적화 확률(PBO) 94% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.5476190476190477,
+              "dsr": 4.0712982194657243e-05,
+              "why": "CPCV 최악 경로 수익률 -5.1% (기준: +0% 초과) · 과최적화 확률(PBO) 55% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:005930.KS": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7896825396825397,
-              "dsr": 0.01476719776146801,
-              "why": "과최적화 확률(PBO) 79% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.7142857142857143,
+              "dsr": 0.014137820211505558,
+              "why": "과최적화 확률(PBO) 71% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "kr_stock:035420.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5952380952380952,
-              "dsr": 7.097404419009745e-06,
-              "why": "CPCV 최악 경로 수익률 -0.5% (기준: +0% 초과) · 과최적화 확률(PBO) 60% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.23412698412698413,
+              "dsr": 4.0564671290599374e-05,
+              "why": "CPCV 최악 경로 수익률 -5.4% (기준: +0% 초과) · 과최적화 확률(PBO) 23% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:051910.KS": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.8531746031746031,
-              "dsr": 0.000886491544366208,
-              "why": "과최적화 확률(PBO) 85% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.6349206349206349,
+              "dsr": 0.002207866024281524,
+              "why": "과최적화 확률(PBO) 63% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:069500.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.21825396825396826,
-              "dsr": 0.01702559847477042,
-              "why": "과최적화 확률(PBO) 22% > 기준 20% · 보정 샤프(DSR) 0.02 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.4246031746031746,
+              "dsr": 0.0123049572073749,
+              "why": "과최적화 확률(PBO) 42% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:105560.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5873015873015873,
-              "dsr": 0.006804570245706298,
-              "why": "CPCV 최악 경로 수익률 -2.1% (기준: +0% 초과) · 과최적화 확률(PBO) 59% > 기준 20% · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.10714285714285714,
+              "dsr": 0.010767351365971234,
+              "why": "CPCV 최악 경로 수익률 -3.0% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:132030.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5119047619047619,
-              "dsr": 0.0029372950798015607,
-              "why": "CPCV 최악 경로 수익률 -4.6% (기준: +0% 초과) · 과최적화 확률(PBO) 51% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5912698412698413,
+              "dsr": 0.0017511341152475213,
+              "why": "CPCV 최악 경로 수익률 -2.1% (기준: +0% 초과) · 과최적화 확률(PBO) 59% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:133690.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.031746031746031744,
-              "dsr": 0.010199911613295143,
-              "why": "CPCV 최악 경로 수익률 -10.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.01 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.07936507936507936,
+              "dsr": 0.02525838144062431,
+              "why": "CPCV 최악 경로 수익률 -1.0% (기준: +0% 초과) · 보정 샤프(DSR) 0.03 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:148070.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5912698412698413,
-              "dsr": 2.786029740242668e-10,
-              "why": "CPCV 최악 경로 수익률 -16.5% (기준: +0% 초과) · 과최적화 확률(PBO) 59% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5634920634920635,
+              "dsr": 4.834588285262953e-10,
+              "why": "CPCV 최악 경로 수익률 -16.5% (기준: +0% 초과) · 과최적화 확률(PBO) 56% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "kr_stock:228790.KS": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7023809523809523,
-              "dsr": 0.000179395595234777,
-              "why": "과최적화 확률(PBO) 70% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.7063492063492064,
+              "dsr": 0.0002586973223616118,
+              "why": "과최적화 확률(PBO) 71% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "kr_stock:273130.KS": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.19047619047619047,
+              "pbo": 0.07142857142857142,
               "dsr": 0.0,
-              "why": "CPCV 최악 경로 수익률 -15.2% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "why": "CPCV 최악 경로 수익률 -17.0% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:AAPL": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.2857142857142857,
-              "dsr": 8.35446393399053e-07,
-              "why": "CPCV 최악 경로 수익률 -14.6% (기준: +0% 초과) · 과최적화 확률(PBO) 29% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.3253968253968254,
+              "dsr": 8.354319178116576e-07,
+              "why": "CPCV 최악 경로 수익률 -14.5% (기준: +0% 초과) · 과최적화 확률(PBO) 33% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:AMZN": {
               "grade": "경고",
               "scale": 0.5,
               "pbo": 0.0,
-              "dsr": 0.002605602072500657,
-              "why": "CPCV 최악 경로 수익률 -12.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "dsr": 0.002605602072496993,
+              "why": "CPCV 최악 경로 수익률 -12.6% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:DBC": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.051587301587301584,
-              "dsr": 0.002946142070987423,
-              "why": "CPCV 최악 경로 수익률 -6.3% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.03968253968253968,
+              "dsr": 0.002946145696358815,
+              "why": "CPCV 최악 경로 수익률 -5.7% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:EEM": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.6031746031746031,
-              "dsr": 0.0006480512762511714,
-              "why": "CPCV 최악 경로 수익률 -2.6% (기준: +0% 초과) · 과최적화 확률(PBO) 60% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5595238095238095,
+              "dsr": 0.0006483690224414196,
+              "why": "CPCV 최악 경로 수익률 -2.7% (기준: +0% 초과) · 과최적화 확률(PBO) 56% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:EWJ": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7182539682539683,
-              "dsr": 0.0011304080147108708,
-              "why": "과최적화 확률(PBO) 72% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.7301587301587301,
+              "dsr": 0.0011318906391712957,
+              "why": "과최적화 확률(PBO) 73% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "us_stock:GLD": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5396825396825397,
-              "dsr": 0.00028087568486329095,
-              "why": "CPCV 최악 경로 수익률 -7.6% (기준: +0% 초과) · 과최적화 확률(PBO) 54% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.5436507936507936,
+              "dsr": 0.00027764742626146255,
+              "why": "CPCV 최악 경로 수익률 -8.4% (기준: +0% 초과) · 과최적화 확률(PBO) 54% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:GOOG": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.7023809523809523,
-              "dsr": 0.0002900781377712103,
-              "why": "과최적화 확률(PBO) 70% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.6904761904761905,
+              "dsr": 0.00028967942116375767,
+              "why": "CPCV 최악 경로 수익률 -9.2% (기준: +0% 초과) · 과최적화 확률(PBO) 69% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:GOOGL": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.6746031746031746,
-              "dsr": 0.000459247257685369,
-              "why": "CPCV 최악 경로 수익률 -6.5% (기준: +0% 초과) · 과최적화 확률(PBO) 67% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.6388888888888888,
+              "dsr": 0.00045956482737152804,
+              "why": "CPCV 최악 경로 수익률 -6.5% (기준: +0% 초과) · 과최적화 확률(PBO) 64% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:IEF": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.6666666666666666,
-              "dsr": 3.474238119416384e-10,
-              "why": "CPCV 최악 경로 수익률 -9.3% (기준: +0% 초과) · 과최적화 확률(PBO) 67% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.6984126984126984,
+              "dsr": 3.3906594198995776e-10,
+              "why": "CPCV 최악 경로 수익률 -9.3% (기준: +0% 초과) · 과최적화 확률(PBO) 70% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:LQD": {
               "grade": "경고",
               "scale": 0.5,
               "pbo": 0.04365079365079365,
-              "dsr": 2.0577412204458856e-05,
-              "why": "CPCV 최악 경로 수익률 -5.9% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "dsr": 2.030116547402372e-05,
+              "why": "CPCV 최악 경로 수익률 -4.2% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:MSFT": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7777777777777778,
-              "dsr": 0.001491171481893816,
-              "why": "과최적화 확률(PBO) 78% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.75,
+              "dsr": 0.001488917507923293,
+              "why": "과최적화 확률(PBO) 75% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "us_stock:NVDA": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.7619047619047619,
-              "dsr": 0.022549097479333202,
-              "why": "과최적화 확률(PBO) 76% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.7222222222222222,
+              "dsr": 0.022549626392644462,
+              "why": "과최적화 확률(PBO) 72% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "us_stock:QQQ": {
               "grade": "경고",
               "scale": 0.5,
               "pbo": 0.08333333333333333,
-              "dsr": 0.0010753830233663497,
-              "why": "CPCV 최악 경로 수익률 -13.3% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "dsr": 0.0010637887380189892,
+              "why": "CPCV 최악 경로 수익률 -5.1% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:SLV": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.03968253968253968,
-              "dsr": 8.198430503475462e-05,
-              "why": "보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.047619047619047616,
+              "dsr": 8.08822756312999e-05,
+              "why": "CPCV 최악 경로 수익률 -2.0% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:SPY": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.25396825396825395,
-              "dsr": 0.00011309129789049965,
-              "why": "CPCV 최악 경로 수익률 -16.6% (기준: +0% 초과) · 과최적화 확률(PBO) 25% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.23809523809523808,
+              "dsr": 0.0001117986690207795,
+              "why": "CPCV 최악 경로 수익률 -16.8% (기준: +0% 초과) · 과최적화 확률(PBO) 24% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:TIP": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.10714285714285714,
-              "dsr": 3.0257146788059686e-10,
-              "why": "CPCV 최악 경로 수익률 -13.5% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.11904761904761904,
+              "dsr": 3.0572711029464017e-10,
+              "why": "CPCV 최악 경로 수익률 -10.6% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:TLT": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.5277777777777778,
-              "dsr": 4.555306190034969e-07,
-              "why": "CPCV 최악 경로 수익률 -9.0% (기준: +0% 초과) · 과최적화 확률(PBO) 53% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.48412698412698413,
+              "dsr": 4.4785117292445165e-07,
+              "why": "CPCV 최악 경로 수익률 -11.1% (기준: +0% 초과) · 과최적화 확률(PBO) 48% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:UUP": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.07539682539682539,
-              "dsr": 6.585114300183825e-06,
-              "why": "CPCV 최악 경로 수익률 -3.8% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.03571428571428571,
+              "dsr": 6.582478534244984e-06,
+              "why": "CPCV 최악 경로 수익률 -7.5% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:VGK": {
               "grade": "경고",
               "scale": 0.5,
               "pbo": 0.6825396825396826,
-              "dsr": 4.643513416391354e-06,
+              "dsr": 4.6375331733128355e-06,
               "why": "CPCV 최악 경로 수익률 -14.5% (기준: +0% 초과) · 과최적화 확률(PBO) 68% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:VNQ": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.44841269841269843,
-              "dsr": 4.582625847071586e-06,
-              "why": "CPCV 최악 경로 수익률 -6.4% (기준: +0% 초과) · 과최적화 확률(PBO) 45% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.35714285714285715,
+              "dsr": 4.58346547593802e-06,
+              "why": "CPCV 최악 경로 수익률 -7.5% (기준: +0% 초과) · 과최적화 확률(PBO) 36% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:XLE": {
               "grade": "실패",
               "scale": 0.0,
-              "pbo": 0.9087301587301587,
-              "dsr": 7.67875066171042e-05,
-              "why": "과최적화 확률(PBO) 91% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "pbo": 0.8968253968253969,
+              "dsr": 7.678570131758322e-05,
+              "why": "과최적화 확률(PBO) 90% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
             },
             "us_stock:XLP": {
-              "grade": "실패",
-              "scale": 0.0,
-              "pbo": 0.7976190476190477,
-              "dsr": 5.247640044170332e-07,
-              "why": "과최적화 확률(PBO) 80% — 문서가 '버릴 것'이라 정한 선(70%)을 넘었습니다. 오늘 이 종목은 관망합니다."
+              "grade": "경고",
+              "scale": 0.5,
+              "pbo": 0.6984126984126984,
+              "dsr": 5.270092732212461e-07,
+              "why": "CPCV 최악 경로 수익률 -12.0% (기준: +0% 초과) · 과최적화 확률(PBO) 70% > 기준 20% · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             },
             "us_stock:XLU": {
               "grade": "경고",
               "scale": 0.5,
-              "pbo": 0.09126984126984126,
-              "dsr": 3.194516897031541e-05,
-              "why": "CPCV 최악 경로 수익률 -5.6% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
+              "pbo": 0.06746031746031746,
+              "dsr": 3.1899656283751465e-05,
+              "why": "CPCV 최악 경로 수익률 -4.5% (기준: +0% 초과) · 보정 샤프(DSR) 0.00 < 기준 0.95 — 비중을 절반으로 줄입니다."
             }
           },
           "kelly_caps": {
@@ -241497,12 +241443,12 @@
             "kr_stock:105560.KS": 0.25
           },
           "xsec_tilt": {
-            "crypto:BTC/USDT": 0.929,
-            "crypto:ETH/USDT": 0.893,
+            "crypto:BTC/USDT": 0.868,
+            "crypto:ETH/USDT": 0.838,
             "crypto:SOL/USDT": 1.0,
             "crypto:BNB/USDT": 1.0,
-            "crypto:XRP/USDT": 0.75,
-            "us_stock:SPY": 1.0,
+            "crypto:XRP/USDT": 0.985,
+            "us_stock:SPY": 0.809,
             "us_stock:QQQ": 1.0,
             "us_stock:GLD": 1.0,
             "us_stock:SLV": 1.0,
@@ -241510,36 +241456,36 @@
             "us_stock:IEF": 1.0,
             "us_stock:LQD": 1.0,
             "us_stock:TIP": 1.0,
-            "us_stock:DBC": 0.857,
-            "us_stock:XLE": 1.107,
+            "us_stock:DBC": 0.779,
+            "us_stock:XLE": 1.191,
             "us_stock:XLU": 1.0,
             "us_stock:XLP": 1.0,
             "us_stock:VNQ": 1.0,
-            "us_stock:UUP": 1.0,
+            "us_stock:UUP": 1.221,
             "us_stock:EWJ": 1.0,
             "us_stock:VGK": 1.0,
             "us_stock:EEM": 1.0,
-            "us_stock:AAPL": 1.0,
+            "us_stock:AAPL": 0.926,
             "us_stock:MSFT": 1.0,
             "us_stock:NVDA": 1.0,
-            "us_stock:GOOGL": 1.071,
+            "us_stock:GOOGL": 1.074,
             "us_stock:GOOG": 1.0,
             "us_stock:AMZN": 1.0,
-            "kr_stock:069500.KS": 1.143,
-            "kr_stock:133690.KS": 1.0,
+            "kr_stock:069500.KS": 1.103,
+            "kr_stock:133690.KS": 0.897,
             "kr_stock:132030.KS": 1.0,
-            "kr_stock:148070.KS": 0.964,
+            "kr_stock:148070.KS": 1.044,
             "kr_stock:228790.KS": 1.0,
             "kr_stock:273130.KS": 1.25,
-            "kr_stock:005930.KS": 1.179,
-            "kr_stock:000660.KS": 1.036,
-            "kr_stock:035420.KS": 0.821,
-            "kr_stock:005380.KS": 0.786,
-            "kr_stock:051910.KS": 1.214,
+            "kr_stock:005930.KS": 1.132,
+            "kr_stock:000660.KS": 1.015,
+            "kr_stock:035420.KS": 0.956,
+            "kr_stock:005380.KS": 0.75,
+            "kr_stock:051910.KS": 1.162,
             "kr_stock:105560.KS": 1.0
           },
           "data_quality": {
-            "gaps": 6533,
+            "gaps": 6509,
             "spikes": 6,
             "zero_volume": 0
           },
@@ -241551,44 +241497,71 @@
           },
           "lot_infeasible": {
             "kr_stock:273130.KS": {
-              "budget": 18535.38,
+              "budget": 18535.67,
               "price": 111635.0,
-              "pool_left": 37715.17
+              "pool_left": 38215.83
+            },
+            "kr_stock:051910.KS": {
+              "budget": 178.13,
+              "price": 266500.0,
+              "pool_left": 38215.83
             },
             "kr_stock:069500.KS": {
-              "budget": 269.49,
+              "budget": 233.33,
               "price": 80160.0,
-              "pool_left": 37715.17
-            },
-            "kr_stock:000660.KS": {
-              "budget": 124.32,
-              "price": 1182000.0,
-              "pool_left": 37715.17
-            },
-            "kr_stock:133690.KS": {
-              "budget": 1256.21,
-              "price": 164390.0,
-              "pool_left": 37715.17
+              "pool_left": 38215.83
             },
             "kr_stock:148070.KS": {
-              "budget": 17415.68,
+              "budget": 18188.31,
               "price": 111215.0,
-              "pool_left": 37715.17
+              "pool_left": 38215.83
+            },
+            "kr_stock:000660.KS": {
+              "budget": 109.12,
+              "price": 1182000.0,
+              "pool_left": 38215.83
             },
             "kr_stock:035420.KS": {
-              "budget": 114.1,
+              "budget": 247.62,
               "price": 155800.0,
-              "pool_left": 37715.17
+              "pool_left": 38215.83
+            },
+            "kr_stock:133690.KS": {
+              "budget": 714.9,
+              "price": 164390.0,
+              "pool_left": 38215.83
+            },
+            "kr_stock:005380.KS": {
+              "budget": 8.76,
+              "price": 316000.0,
+              "pool_left": 38215.83
             }
           },
           "lot_priority": {
-            "crypto:ETH/USDT": {
-              "budget": 228.99,
-              "spent": 2174.06,
-              "price": 2080894.6,
+            "crypto:BTC/USDT": {
+              "budget": 59.54,
+              "spent": 174.03,
+              "price": 62268465.06,
               "gave_way": [
                 "kr_stock:000660.KS",
+                "kr_stock:005380.KS",
                 "kr_stock:035420.KS",
+                "kr_stock:051910.KS",
+                "kr_stock:069500.KS",
+                "kr_stock:133690.KS",
+                "kr_stock:148070.KS",
+                "kr_stock:273130.KS"
+              ]
+            },
+            "crypto:ETH/USDT": {
+              "budget": 102.74,
+              "spent": 300.32,
+              "price": 2007850.52,
+              "gave_way": [
+                "kr_stock:000660.KS",
+                "kr_stock:005380.KS",
+                "kr_stock:035420.KS",
+                "kr_stock:051910.KS",
                 "kr_stock:069500.KS",
                 "kr_stock:133690.KS",
                 "kr_stock:148070.KS",
@@ -241596,12 +241569,29 @@
               ]
             },
             "crypto:XRP/USDT": {
-              "budget": 5.96,
-              "spent": 56.59,
-              "price": 1050.82,
+              "budget": 118.5,
+              "spent": 346.37,
+              "price": 1012.75,
               "gave_way": [
                 "kr_stock:000660.KS",
+                "kr_stock:005380.KS",
                 "kr_stock:035420.KS",
+                "kr_stock:051910.KS",
+                "kr_stock:069500.KS",
+                "kr_stock:133690.KS",
+                "kr_stock:148070.KS",
+                "kr_stock:273130.KS"
+              ]
+            },
+            "us_stock:SPY": {
+              "budget": 72.43,
+              "spent": 211.7,
+              "price": 973972.92,
+              "gave_way": [
+                "kr_stock:000660.KS",
+                "kr_stock:005380.KS",
+                "kr_stock:035420.KS",
+                "kr_stock:051910.KS",
                 "kr_stock:069500.KS",
                 "kr_stock:133690.KS",
                 "kr_stock:148070.KS",
@@ -241609,12 +241599,44 @@
               ]
             },
             "us_stock:DBC": {
-              "budget": 4126.57,
-              "spent": 39177.54,
-              "price": 38293.02,
+              "budget": 423.81,
+              "spent": 1238.78,
+              "price": 37894.77,
               "gave_way": [
                 "kr_stock:000660.KS",
+                "kr_stock:005380.KS",
                 "kr_stock:035420.KS",
+                "kr_stock:051910.KS",
+                "kr_stock:069500.KS",
+                "kr_stock:133690.KS",
+                "kr_stock:148070.KS",
+                "kr_stock:273130.KS"
+              ]
+            },
+            "us_stock:UUP": {
+              "budget": 18535.67,
+              "spent": 54179.19,
+              "price": 39532.53,
+              "gave_way": [
+                "kr_stock:000660.KS",
+                "kr_stock:005380.KS",
+                "kr_stock:035420.KS",
+                "kr_stock:051910.KS",
+                "kr_stock:069500.KS",
+                "kr_stock:133690.KS",
+                "kr_stock:148070.KS",
+                "kr_stock:273130.KS"
+              ]
+            },
+            "us_stock:AAPL": {
+              "budget": 479.88,
+              "spent": 1402.67,
+              "price": 455389.75,
+              "gave_way": [
+                "kr_stock:000660.KS",
+                "kr_stock:005380.KS",
+                "kr_stock:035420.KS",
+                "kr_stock:051910.KS",
                 "kr_stock:069500.KS",
                 "kr_stock:133690.KS",
                 "kr_stock:148070.KS",
@@ -241622,12 +241644,14 @@
               ]
             },
             "us_stock:GOOGL": {
-              "budget": 78.7,
-              "spent": 747.21,
-              "price": 387501.28,
+              "budget": 80.79,
+              "spent": 236.14,
+              "price": 386350.95,
               "gave_way": [
                 "kr_stock:000660.KS",
+                "kr_stock:005380.KS",
                 "kr_stock:035420.KS",
+                "kr_stock:051910.KS",
                 "kr_stock:069500.KS",
                 "kr_stock:133690.KS",
                 "kr_stock:148070.KS",
@@ -241635,7 +241659,7 @@
               ]
             }
           },
-          "net_weight": 0.0426,
+          "net_weight": 0.0588,
           "cash_short": null,
           "short_refused": null,
           "fill_refused": null,
@@ -241683,11 +241707,11 @@
           },
           "data_source_fallback": null,
           "bar_partial": {
-            "crypto:BTC/USDT": 0.9485,
-            "crypto:ETH/USDT": 0.9486,
-            "crypto:SOL/USDT": 0.9487,
-            "crypto:BNB/USDT": 0.9488,
-            "crypto:XRP/USDT": 0.9489
+            "crypto:BTC/USDT": 0.1043,
+            "crypto:ETH/USDT": 0.1044,
+            "crypto:SOL/USDT": 0.1045,
+            "crypto:BNB/USDT": 0.1045,
+            "crypto:XRP/USDT": 0.1046
           },
           "bars_short": null,
           "rebalance_band": {
@@ -241719,8 +241743,8 @@
               "clipped": "하한"
             }
           },
-          "twr_pct": -1.15,
-          "day_pct": -0.01,
+          "twr_pct": -1.14,
+          "day_pct": -0.0,
           "random_pctile": 100.0
         }
       ],
@@ -340381,159 +340405,9 @@
       ]
     }
   },
-  "updated": "2026-12-22",
+  "updated": "2026-12-23",
   "swaps": [],
   "retrain_recent": [
-    {
-      "asof": "2026-12-18",
-      "night": "2026-12-18",
-      "key": "crypto:BTC/USDT",
-      "promoted": false,
-      "n_candidates": 54,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 5306
-    },
-    {
-      "asof": "2026-12-18",
-      "night": "2026-12-18",
-      "key": "crypto:ETH/USDT",
-      "promoted": false,
-      "n_candidates": 54,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 5247
-    },
-    {
-      "asof": "2026-12-18",
-      "night": "2026-12-18",
-      "key": "crypto:SOL/USDT",
-      "promoted": false,
-      "n_candidates": 50,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4938
-    },
-    {
-      "asof": "2026-12-18",
-      "night": "2026-12-18",
-      "key": "crypto:BNB/USDT",
-      "promoted": false,
-      "n_candidates": 54,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 5253
-    },
-    {
-      "asof": "2026-12-18",
-      "night": "2026-12-18",
-      "key": "crypto:XRP/USDT",
-      "promoted": false,
-      "n_candidates": 50,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 5066
-    },
-    {
-      "asof": "2026-12-16",
-      "night": "2026-12-18",
-      "key": "us_stock:SPY",
-      "promoted": false,
-      "n_candidates": 51,
-      "vacuous": false,
-      "inert": 2,
-      "trials_total": 4396
-    },
-    {
-      "asof": "2026-12-16",
-      "night": "2026-12-18",
-      "key": "us_stock:QQQ",
-      "promoted": false,
-      "n_candidates": 53,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 4324
-    },
-    {
-      "asof": "2026-12-16",
-      "night": "2026-12-18",
-      "key": "us_stock:GLD",
-      "promoted": false,
-      "n_candidates": 46,
-      "vacuous": false,
-      "inert": 2,
-      "trials_total": 3978
-    },
-    {
-      "asof": "2026-12-16",
-      "night": "2026-12-18",
-      "key": "us_stock:SLV",
-      "promoted": false,
-      "n_candidates": 54,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4126
-    },
-    {
-      "asof": "2026-12-16",
-      "night": "2026-12-18",
-      "key": "us_stock:TLT",
-      "promoted": false,
-      "n_candidates": 49,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3714
-    },
-    {
-      "asof": "2026-12-16",
-      "night": "2026-12-18",
-      "key": "us_stock:IEF",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 2,
-      "trials_total": 3732
-    },
-    {
-      "asof": "2026-12-18",
-      "night": "2026-12-19",
-      "key": "us_stock:LQD",
-      "promoted": false,
-      "n_candidates": 53,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3819
-    },
-    {
-      "asof": "2026-12-18",
-      "night": "2026-12-19",
-      "key": "us_stock:TIP",
-      "promoted": false,
-      "n_candidates": 48,
-      "vacuous": false,
-      "inert": 2,
-      "trials_total": 3782
-    },
-    {
-      "asof": "2026-12-18",
-      "night": "2026-12-19",
-      "key": "us_stock:DBC",
-      "promoted": false,
-      "n_candidates": 49,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3277
-    },
-    {
-      "asof": "2026-12-18",
-      "night": "2026-12-19",
-      "key": "us_stock:XLE",
-      "promoted": false,
-      "n_candidates": 53,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3448
-    },
     {
       "asof": "2026-12-18",
       "night": "2026-12-19",
@@ -341583,6 +341457,156 @@
       "vacuous": false,
       "inert": 2,
       "trials_total": 3952
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "us_stock:LQD",
+      "promoted": false,
+      "n_candidates": 53,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 4039
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:069500.KS",
+      "promoted": false,
+      "n_candidates": 52,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 3733
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:133690.KS",
+      "promoted": false,
+      "n_candidates": 49,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3251
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:132030.KS",
+      "promoted": false,
+      "n_candidates": 53,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3430
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:148070.KS",
+      "promoted": false,
+      "n_candidates": 49,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3335
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:228790.KS",
+      "promoted": false,
+      "n_candidates": 44,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 3435
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:273130.KS",
+      "promoted": false,
+      "n_candidates": 48,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 3333
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:005930.KS",
+      "promoted": false,
+      "n_candidates": 49,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3562
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:000660.KS",
+      "promoted": false,
+      "n_candidates": 49,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3670
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:035420.KS",
+      "promoted": false,
+      "n_candidates": 52,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 3823
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:005380.KS",
+      "promoted": false,
+      "n_candidates": 53,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 3822
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:051910.KS",
+      "promoted": false,
+      "n_candidates": 54,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 3826
+    },
+    {
+      "asof": "2026-12-22",
+      "night": "2026-12-23",
+      "key": "kr_stock:105560.KS",
+      "promoted": false,
+      "n_candidates": 54,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 3514
+    },
+    {
+      "asof": "2026-12-23",
+      "night": "2026-12-23",
+      "key": "crypto:BTC/USDT",
+      "promoted": false,
+      "n_candidates": 49,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 5565
+    },
+    {
+      "asof": "2026-12-23",
+      "night": "2026-12-23",
+      "key": "crypto:ETH/USDT",
+      "promoted": false,
+      "n_candidates": 50,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 5510
     }
   ],
   "live_url": null,
@@ -341601,10 +341625,10 @@
             "bench": "us_stock:QQQ",
             "bench_name": "나스닥100(QQQ)",
             "n": 87,
-            "beta": 0.049,
-            "corr": 0.2,
-            "alpha_bp": -4.87,
-            "t": -1.01,
+            "beta": 0.05,
+            "corr": 0.203,
+            "alpha_bp": -5.07,
+            "t": -1.05,
             "significant": false,
             "from": "2026-08-14",
             "to": "2026-12-22"
@@ -341614,9 +341638,9 @@
             "bench_name": "코스피200(KODEX 200)",
             "n": 85,
             "beta": 0.043,
-            "corr": 0.311,
-            "alpha_bp": -4.19,
-            "t": -0.88,
+            "corr": 0.315,
+            "alpha_bp": -4.39,
+            "t": -0.92,
             "significant": false,
             "from": "2026-08-14",
             "to": "2026-12-22"
@@ -341625,10 +341649,10 @@
             "bench": "crypto:BTC/USDT",
             "bench_name": "비트코인",
             "n": 117,
-            "beta": 0.034,
-            "corr": 0.257,
-            "alpha_bp": -3.12,
-            "t": -0.84,
+            "beta": 0.035,
+            "corr": 0.258,
+            "alpha_bp": -3.27,
+            "t": -0.88,
             "significant": false,
             "from": "2026-08-14",
             "to": "2026-12-22"
@@ -341659,19 +341683,19 @@
         "track": "intraday",
         "label": "코인 장중",
         "calendar": "UTC",
-        "days": 18,
+        "days": 19,
         "vs": [
           {
             "bench": "crypto:BTC/USDT",
             "bench_name": "비트코인",
-            "n": 17,
-            "beta": 0.071,
-            "corr": 0.27,
-            "alpha_bp": -6.77,
-            "t": -0.45,
+            "n": 18,
+            "beta": 0.047,
+            "corr": 0.177,
+            "alpha_bp": -9.74,
+            "t": -0.64,
             "significant": false,
             "from": "2026-12-06",
-            "to": "2026-12-22"
+            "to": "2026-12-23"
           },
           {
             "bench": "us_stock:QQQ",
@@ -341685,12 +341709,12 @@
         "track": "futures",
         "label": "코인 선물",
         "calendar": "UTC",
-        "days": 5,
+        "days": 6,
         "vs": [
           {
             "bench": "crypto:BTC/USDT",
             "bench_name": "비트코인",
-            "n": 4,
+            "n": 5,
             "short": true
           },
           {
@@ -342714,7 +342738,7 @@
         "sell": 1
       }
     ],
-    "fetched_on": "2026-12-22",
+    "fetched_on": "2026-12-23",
     "filers_total": 20,
     "filers_seen": 17,
     "caveat": "13F 공시는 분기말 후 최대 45일 뒤에야 나오고 롱·미국주식만 담깁니다 — 우리가 보는 순간 그 매수는 최대 4.5개월 묵은 것이라, 저명 투자자가 '지금 사라'는 신호가 아니라 '지난 분기에 들고 있었다'는 참고입니다.",
@@ -343125,7 +343149,7 @@
       }
     ],
     "fetch": {
-      "on": "2026-12-22",
+      "on": "2026-12-23",
       "ok": true,
       "kept_previous": false,
       "filers_total": 20,
@@ -343278,7 +343302,7 @@
     "crypto": {
       "n": 5,
       "effective_n": 1.13,
-      "mean_corr": 0.8569,
+      "mean_corr": 0.8561,
       "pairs": 10
     },
     "kr_stock": {
@@ -343351,9 +343375,9 @@
         "comparisons": 1,
         "adoption_hold": {
           "rule": "미체결율 20% 초과면 채택 보류 — 체결 안 되는 이득은 이득이 아닙니다",
-          "unfilled_pct": 79.5,
-          "filled": 310,
-          "unfilled": 1200,
+          "unfilled_pct": 79.4,
+          "filled": 312,
+          "unfilled": 1205,
           "held": true
         }
       },
@@ -343415,10 +343439,10 @@
       "gen2:main-concentrated": {
         "state": "진행 중",
         "n": 111,
-        "sum": 0.00928607,
-        "boundary": 0.21036898,
-        "mean_daily_pct": 0.00837,
-        "progress": 0.0441,
+        "sum": 0.01105484,
+        "boundary": 0.21044078,
+        "mean_daily_pct": 0.00996,
+        "progress": 0.0525,
         "alpha": 0.05,
         "rho": 30.0,
         "experiment": "gen2_concentration",
@@ -343426,8 +343450,8 @@
         "adoption_hold": {
           "rule": "최대낙폭이 본 계좌의 1.5배를 넘으면 채택 보류 — 수익이 위험을 사서 온 것이면 승리가 아닙니다",
           "mdd_pct": 11.272,
-          "base_mdd_pct": 7.896,
-          "ratio": 1.43,
+          "base_mdd_pct": 7.924,
+          "ratio": 1.42,
           "days": 112,
           "held": false
         }
@@ -343969,8 +343993,8 @@
           "start": "2026-11-10",
           "first": "2026-11-10",
           "first_ever": "2026-11-10",
-          "last": "2026-12-21",
-          "n": 42,
+          "last": "2026-12-22",
+          "n": 43,
           "lost": false,
           "late_start": false
         }
@@ -344027,40 +344051,41 @@
     "roster": 40,
     "threshold": 5,
     "worst": 1,
-    "median": 1,
+    "median": 0,
     "never_seen": [],
     "starving": {}
   },
   "briefing": {
-    "date": "2026-12-22",
+    "date": "2026-12-23",
     "items": [
       {
         "cat": "증시",
-        "title": "내년 증시 전망은…증권사들, 코스피 상단 '7,500∼9,000' 제시 - 연합뉴스",
+        "title": "[마켓뷰] 반도체 수출통제에 美산타랠리 급제동…코스피 향방은 - 연합뉴스",
         "source": "연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1NeGpKT2o4WThwVGJXSDdObEdkWVFNcEpJSmVtNnZ0ZzVnbS1qT0lFVXpXWkRUSWJWLUN1REJwcUI3cUtJemVveDNsZjlRcDVzdmdNSDdOVlNMQ0k?oc=5",
-        "time": "Tue, 22 Dec 2026 21:00:05 GMT"
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9OY2xsX3pkbVM4NndlTUpSTUs4RjBES1luWklCWnRZZGhkZVF1U3E5SGNMb3JQeDVUUlp1OHdFdkhJeVhhazgtRHd4bDlxc0JxczVjT0p3VU9NV1nSAWBBVV95cUxQQnlWTlg3SGJxVzJnSno0VHBybHVJaGtDQVBfVHZtam5fLU9aOFdreDY0cnp0YVRkU3hKTW01dGZ0aWR5djBmSGVRUnN1ZkE2UTgzVmRwZU5IelNSV3FZdEg?oc=5",
+        "time": "Tue, 22 Dec 2026 23:00:09 GMT",
+        "sym": "kr_stock:069500.KS"
       },
       {
         "cat": "증시",
-        "title": "[뉴욕증시] 美 반도체 규제 속 엔비디아 신용 강등…필리 4.6% 급락 - 연합인포맥스",
+        "title": "[e마켓오프닝] 악재 선반영···코스피 0.53% 오른 5200 출발 - 시사저널e",
+        "source": "시사저널e",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBpMjlmU3VHNW5WQkMwVUpnRjJBZGZ1YUQ1bTBlMkI4QWdaZ215ZHpTcGxUa1dCR3lSdGd0TlZQdDR5Ym9BN0VKU1VBc3pvVWJuSS1Fd0tLOThMOEJBMkVtdEhHYnd3cDdjNEVtd0hRdXJIQQ?oc=5",
+        "time": "Wed, 23 Dec 2026 00:23:31 GMT"
+      },
+      {
+        "cat": "증시",
+        "title": "거래소, 자산 2조 이상 코스피社 영문공시 당일로 앞당긴다 - 연합인포맥스",
         "source": "연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9NX2RUcHk1T0lxODR4SENBbGRQdDB5aWR3SXAzMi12MTI1Sk9JdzdHbk9jWVkwLW1rSjVTYnN0WVFhaXhJZlRWQlhBTXMwakpPNTFzWkZURU1lMFRIellYckJJVnVfVlJ6TkRaOEx3d2U?oc=5",
-        "time": "Tue, 22 Dec 2026 21:22:16 GMT"
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9PQ1R3YktxSXA5U0cyTWZKeWRiZk45R2dKUVlOdlRGNlBkNUlxaWs0X3p6LVdXbFF1c1lqQnp0MjM3cWl0MmZGaEdMYkRSSGV3ZFFRdnpLUTBYYUhPZWNQWkREd01aWENKd1B4TzdyM24?oc=5",
+        "time": "Tue, 22 Dec 2026 23:17:00 GMT"
       },
       {
         "cat": "증시",
-        "title": "[글로벌증시] 나흘 랠리 끝…기술주 약세에 뉴욕증시 하락 - 연합뉴스TV",
-        "source": "연합뉴스TV",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1tQ0F0Tmd0eGJtQUNOS2RHVzRmd2RMeVZXV0h2dEZZci1IbkJCMG9QSkxneUNVcy1vTnR0ZmkzVmRoazJ4al9mSlBVUm10enRiYXgwdUl6dkU2anpRbzNXWG1velRaNGs?oc=5",
-        "time": "Tue, 22 Dec 2026 21:47:00 GMT"
-      },
-      {
-        "cat": "증시",
-        "title": "반도체·증시·부동산, 내년 어떻게?…경제부총리에게 듣는다 - KBS 뉴스",
-        "source": "KBS 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yRnl5cmVzYXpfT3pCbXp4VERncVhTSWVkeVlJdkRVd1R2LVBIb1NQdW53cHhMc2I5ZTJXRnkwRkJfSF9NbmZRUUN1LVR0WUFFb3JHbXVzVUwzdnc?oc=5",
-        "time": "Tue, 22 Dec 2026 12:36:00 GMT"
+        "title": "뉴욕증시, 나흘 랠리 마감‥美 반도체 수출규제에 나스닥 1.1%↓ - MBC 뉴스",
+        "source": "MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yMWZ6Y2hwR3hNNWw3ZnVCUGYxVkFSNnNXbHJwdFBrcVM4dE9laEoyM1dSR0FkT0hDSl9qOFVlRmhJd3UtTnZZSkVHOGNpWTRuTEQwcDllSE5oSWxFMlRXVk9WZHRHNVhaeTNqV1podmRSY2ZIZnRQbFkzONIBe0FVX3lxTE12cDNidjlRelJRMzRCZGNLZ0lwaFlhcTFEQndrUEd2Z0o4SnRYUXBSUmo2eGFZeEZpSEI4VHI5ZmZhUnB5OURfNmlmbE5ReFFyRDU2MjVzZ0FKaEM1LUp4M29INVFfTk5RSFZxY3VXckVLTWlfeTNEeElsRQ?oc=5",
+        "time": "Tue, 22 Dec 2026 22:42:42 GMT"
       },
       {
         "cat": "금리·환율",
@@ -344071,31 +344096,32 @@
       },
       {
         "cat": "금리·환율",
-        "title": "美 12월 소비자신뢰지수 92.2로 급락…주가 하락·금리 인상 우려 - 연합인포맥스",
+        "title": "[환율 전망] 약해진 투자심리, 환율 1,330원대 등락 지속 - KB Think",
+        "source": "KB Think",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFByV1ppenpUajVKN2lzdHFSQWdJTTVEd2hVSE1tNVhuVnBCQ0kxVDJDSmE2ekFfUkswd0poMEJHaEdmWHYtRXFtNUIyN3ppaGJ1ZXFiN2xORHoycjFGQTFJTg?oc=5",
+        "time": "Wed, 23 Dec 2026 02:10:19 GMT"
+      },
+      {
+        "cat": "금리·환율",
+        "title": "한은 “금리 0.75%p 인상하면 2년 뒤 서울 아파트값 11.3% 하락 효과” - 매일경제 마켓",
+        "source": "매일경제 마켓",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE95ZW1XRmR3VC1PVU9lV1g3eDROMHJhMWliS0lHTHhFOUZLYnpKajU3SHpYLW40X1hhQjhmallOTC0xQS02R2dsdTZmazc5VW9jVEE?oc=5",
+        "time": "Wed, 23 Dec 2026 02:11:51 GMT"
+      },
+      {
+        "cat": "금리·환율",
+        "title": "[한은 금안보고서] \"금리 75bp 오르면 수도권 집값 11.3%↓\" - 연합인포맥스",
         "source": "연합인포맥스",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5FT0VJY2c0eTAyNi1wRXNXTWRMZXVqUG1CSWFMQkcybVFLQTV3bzZUcWhXdEh3VV9YR2U1RjFxS2d1ZnYwU25fbDlmNElRLWJIc3k5OWVYa0pWZjlfMVl1Q09IWUpUTUZ0RERZZ3NEc0M?oc=5",
-        "time": "Tue, 22 Dec 2026 17:25:24 GMT"
-      },
-      {
-        "cat": "금리·환율",
-        "title": "고·저신용자 카드론 금리 올랐는데 중신용자 금리는 내려 - 조선일보",
-        "source": "조선일보",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOZWYzQktOWElMRjRMMGRqeWdLQWlOZzVnQUFCZm93cjRTTGdTUUZRMndyZlhSZzRIaUkxY0tTYmNZMllNRkM0d0F5VlB3dXo2Z2JyM3VlMDlSd28tVU5rOVVOeUV4c082TVZtNEY5Skd4R2xSU3RNSk85U1c3UkZhZ0VEUDAtcUw4cy1fdzZR?oc=5",
-        "time": "Tue, 22 Dec 2026 15:35:00 GMT"
-      },
-      {
-        "cat": "금리·환율",
-        "title": "한은 “금리상승땐 예금이자도 늘어 빚 부담 일부 상쇄” - 동아일보",
-        "source": "동아일보",
-        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBxaDB0MVdlcUhwWno3VFkwN3JRbnRfN095OUxsQlJCWXp2aEZsd2pLVGx6VkhTaWRndWpFemlBdXliWjhsekdzNkRCdUhqUEVCWk9hQU03UE9yazNRcGVUbUd6RFBSNDJXLW14UmlWTkNWOWRMYVHSAWZBVV95cUxNUEVMZU92NUxLYWNqUUNScjdPLVFsWFBGX0xrQzFENDVMd3BwMUd3OVJpSUNqeFRoeHZVVUNBWmxNYXcycnZxS21vWEpzRWRkR1pjMWV0dVF2STF3UmNUSDFCWDhaeXc?oc=5",
-        "time": "Tue, 22 Dec 2026 15:30:00 GMT"
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5iejJIcnFBelc0YlVRZzVwU1RYZGhWcmxUYm5WVzkweWpCeXZfTklmcFJPaUhra1phNnM2UGNjdm9yYWpiOG9ieTkzMVhPNGxLVE5BX0N1RDRaTFlKbkR1anloOTQxRmtkdG0zSGdiX1Q?oc=5",
+        "time": "Wed, 23 Dec 2026 02:00:42 GMT"
       },
       {
         "cat": "코인",
-        "title": "비트코인(BTC) 고래, 27일간 이더리움(ETH) 11만4,745개로 갈아탔다…ETF 자금도 엇갈려 - 제민일보",
+        "title": "비트마인·코인베이스·BNY 등 9개 기관, 이더리움 양자내성 연합 출범 - 제민일보",
         "source": "제민일보",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9WVGswQ2hyZzRMTGxuc2NjX1ZPS1ozSDFxYnhfV083VWJ6VWhBaGxnSUtfTWJDQk1rZm9JYU0wNzhBNlZuenNzMzlSdVpHWWRQWDZMajNPTjVrNXpmNkNwcXV0R2FHbUE?oc=5",
-        "time": "Tue, 22 Dec 2026 12:13:32 GMT"
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kazJtR1pCbllNYWtnY0FRN2xGdVIxS1cwdWJLbTVNNEkxdzc2RmZuelF1VXFiOVBncVpuWW1YbTdsem1tajFRc3VUWk1ONlFBOUNzY2NqNE8xSWxDaV9wSHc0WVkyMms?oc=5",
+        "time": "Wed, 23 Dec 2026 01:21:15 GMT",
+        "sym": "crypto:ETH/USDT"
       },
       {
         "cat": "코인",
@@ -344114,18 +344140,10 @@
       },
       {
         "cat": "코인",
-        "title": "비트코인·이더리움보다 앞선 솔라나?…주요 블록체인 '양자내성 전환' 속도전 - 뉴스1",
+        "title": "이더리움 지키는 '양자 방어 연합' 뜬다…비트마인·코인베이스 주도 - 뉴스1",
         "source": "뉴스1",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9GcTFrSmFRRkVRS2pHRjRkalJxWHN0OUFlc2JnNWpTV3ZTbDI3dl9vSkJLTWlJUzlleWxyMkl2YzdOOU5RSFF5bTkyVlpZWDdJYVNyUTEzLTJRU2VvMGFxREhJTHpkdw?oc=5",
-        "time": "Sun, 20 Dec 2026 22:00:00 GMT"
-      },
-      {
-        "cat": "종목",
-        "title": "\"비트코인 551개 전량 '테더'로 바꾼다\"…비트맥스, 장 초반 상한가 [종목 NOW] - 파이낸셜뉴스",
-        "source": "파이낸셜뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14S05IcUw0T1dpRUFnWV9YVzZXMllwcXF6WHEwU2ttek4tYkcyam95QkJtZlpWNW54b2tZMkhYblRsQXpWVVE5elpIUEJYLUdBUnQyYmpHWU1iUQ?oc=5",
-        "time": "Tue, 22 Dec 2026 00:58:23 GMT",
-        "sym": "crypto:BTC/USDT"
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE00UmV3Z3N4aEVLa1RoTHE2NHJQck1CaUlUS3kxLWZqMW8zNHVDS2FzSExrWVZfS0hTY2pvdkdHVUx4Nzh3SGpHQzlBUkstNXdvbVpWdExsUlpIajNJTWgtdHUzb0pJZw?oc=5",
+        "time": "Wed, 23 Dec 2026 02:17:33 GMT"
       },
       {
         "cat": "종목",
@@ -344137,11 +344155,11 @@
       },
       {
         "cat": "종목",
-        "title": "반에크, 이더리움(ETH)서 국채 머니마켓펀드 토큰화…스테이블코인 준비금 겨냥 - 제민일보",
-        "source": "제민일보",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9fakY5d3dOVC1CazllMXdBNFI4Z1hHYnNIcGRoUzcwSDBSZ0ViNUJFREVnSGhSc2lFTnpqQzFxOHVXcnN6ZFhtaFJwdWtaeWxMaVRZTUNqejFyd1NJaWlmN3BUeWNRaDA?oc=5",
-        "time": "Tue, 22 Dec 2026 13:09:54 GMT",
-        "sym": "crypto:ETH/USDT"
+        "title": "코인 손절하니 비트맥스 상한가…무너지는 ‘코인 트레저리’ - 서울경제",
+        "source": "서울경제",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1ZbHZhZzdkQ1k0aVB5LXdUNExPTmFzeW9BdHkyb1JEYTFzbVlqOHYzUjJiMVhXRXZ0bnRRVVNfdXlXQnI3WnlxUlZqMkEyeWV4TUHSAVNBVV95cUxPUjg0Zl9idkJoZWR3NFpLejBUM25BSUxDWm5pQzdfLTlsS0dFVmhMaEl2RUE5MTZUem9YSlJna2pNWUp5Z2RpSDVsX2lRVkh4d0Ixbw?oc=5",
+        "time": "Tue, 22 Dec 2026 08:55:59 GMT",
+        "sym": "crypto:BTC/USDT"
       },
       {
         "cat": "종목",
@@ -344161,6 +344179,14 @@
       },
       {
         "cat": "종목",
+        "title": "28일까지 사야 받는다…삼성전자 결산배당 ’주당 6270원’ 전망, 지금 주가는 적정할까 - Investing.com 한국어",
+        "source": "Investing.com 한국어",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNXNWR2tKN2o1MTIzdkdXeEpVRXlqQnV3SS1hX2VLWm5kZDBwemlqRkN2TWVzTWYtVzhJeTRhclBMTzZPcDZhR3BKWVJuUThlS0c5ZGR4dGZrc3FmUU9Uc1NmcUFfQWxsbW4wZEd3SFQ?oc=5",
+        "time": "Wed, 23 Dec 2026 00:22:53 GMT",
+        "sym": "kr_stock:005930.KS"
+      },
+      {
+        "cat": "종목",
         "title": "삼성전자 이익 70% 줄어야 이 주가라니…증권가 내놓은 계산 [분석+] - 한국경제",
         "source": "한국경제",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAwSHo4Tl9IRkxJcmpneVlUNnJKOUl4VGFMRjFoRU1laTBLMXh5ZUtqOGdnckhET2p6dFhPZWkxUWhkSjhwdjYzd24yMjRCZldWSm5TRGxNdFFuZw?oc=5",
@@ -344169,42 +344195,26 @@
       },
       {
         "cat": "종목",
-        "title": "28일까지 사야 받는다…삼성전자 결산배당 ’주당 6270원’ 전망, 지금 주가는 적정할까 - Investing.com 한국어",
-        "source": "Investing.com 한국어",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBNXNWR2tKN2o1MTIzdkdXeEpVRXlqQnV3SS1hX2VLWm5kZDBwemlqRkN2TWVzTWYtVzhJeTRhclBMTzZPcDZhR3BKWVJuUThlS0c5ZGR4dGZrc3FmUU9Uc1NmcUFfQWxsbW4wZEd3SFQ?oc=5",
-        "time": "Tue, 22 Dec 2026 09:30:15 GMT",
-        "sym": "kr_stock:005930.KS"
-      },
-      {
-        "cat": "종목",
-        "title": "'오르니까 하락베팅?'…개미 이틀간 순매수 1·2위 '인버스 ETF' - 매일경제 마켓",
+        "title": "미래에셋, 코스피·코스닥선물지수 '0.5배 추종' ETN 첫 상장 - 매일경제 마켓",
         "source": "매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9xamRsbEMxTTktNVByTnM1a1ZyUHRzbXJmd3pQbERTemc4ZUpQUm4zMkw1Y3FRVDNPWFJZaDdqcWgyMDVrc0xZalJvMFdhUnVHOEE?oc=5",
-        "time": "Tue, 22 Dec 2026 22:31:21 GMT",
+        "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBNMGRLWFd1LXRNNUZYQkF5WXZwZjZQdTFSNWw0enhuUDJydHNId01QSWEwMjRMN1pFS0xzV3pJOF82eTdxVXBUQzhJcVVuZnNz?oc=5",
+        "time": "Wed, 23 Dec 2026 01:49:53 GMT",
         "sym": "kr_stock:069500.KS"
       },
       {
         "cat": "종목",
-        "title": "“평소 거래량의 17배 매도 쏟아질 수도”…주요지수 리밸런싱에 종목 ‘변동성 주의보’ - Chosunbiz",
-        "source": "Chosunbiz",
-        "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGJadGhJVkdXTGR6YW83XzdXSTRiSnFUQVJjY1AzWlU5RDlnQXJnUnpxMDVlYWlzQ0RLLUNZVWdZc1NtWmo5SEprbVdQYTFEZmRvSzBlaFB4Q3dzb3Q4blEzTndVN241TVItQTNhZFdwc19nMkM4M0Etc0R6NFlheUVlUWdRak140gGcAUFVX3lxTE5LNWJBMDd2OWkyQVFxN0lyMklGUkd3VEZoYVdhWEM0T2taS2tKaEFmMzRTRlJwRjVES3NtdHcxU1p6ZFNRUERHTTIxTG1XQUZ1cXpfRUZaVUJsalI2RzRpamxFbzBVOG9pZ2o2NWMtUFIyVjV5VU80SXY2UXc5dzFXQ1k4OThUdW1RazNBSlBadlJBOGt5OUx4cU9wSw?oc=5",
-        "time": "Thu, 10 Dec 2026 08:00:00 GMT",
-        "sym": "kr_stock:069500.KS"
-      },
-      {
-        "cat": "종목",
-        "title": "이란산 드론서 엔비디아 칩 발견…하락했던 주가는 시간외서↑ - 마켓인",
-        "source": "마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5RcFBRdC1CRHZWN3RkX1JSVEdXTHh4YzdaQThFQjdwUE9nOVhzQ0M4cGNjVUxnODRua21qOEpkTURYcVN4bmh4bldjUFYxZXVTYlNMX0d6RjNzQ2Z0OWtVTnRocDZOc1g3a2hUdElFdDhlRDg?oc=5",
-        "time": "Tue, 22 Dec 2026 21:59:06 GMT",
+        "title": "[분석] 젠슨 황 떠나면 엔비디아 주가 오른다? 2027년 파격 예언 - 초이스스탁US",
+        "source": "초이스스탁US",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE94MlFkazJlWExXSV8yWVhPUTRBOElGbHNDUHdtRUFES2pwV21kSHdzVEt1QjNZemllOUdyUm50dkk5UUpGRTdUVHozcGlzOWVPWXZoX2xSVVd3Qms1aF90bEc5cnE5b1ZCTXc?oc=5",
+        "time": "Wed, 23 Dec 2026 02:00:00 GMT",
         "sym": "us_stock:NVDA"
       },
       {
         "cat": "종목",
-        "title": "엔비디아, 수출 규제 강화에 신용등급 하향까지…주가 4%↓ - 마켓인",
-        "source": "마켓인",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zRl9hSFBpZW1tUjZvRGREQTlyX18zUDZ4T0Y0cHJoMGlKX05ISFNfR2lhdkFqYk52ZUE0X09VMlRRYkFFTUpBckJQMktRQ1RKSlNJVHk3MmhUeDdMOFREUUphemlBQzFKTHlQYVZ3ZjEtVXM?oc=5",
-        "time": "Tue, 22 Dec 2026 19:57:56 GMT",
+        "title": "엔비디아, 신용등급 강등에 주가 4.6% 급락…중국 사업까지 위기감 고조 - 제민일보",
+        "source": "제민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE94b3Y5bk43aDBFbjJXa19CQ2xPbEtNMDdMSHVLWGpfR1ZuRUVXallTVFkxdTRUd1F2MmVwVTZ6UkJpZ3oxT0RXUGxseHFua21lcTByVU1DTWY3Nk1KRGU3X0llU3hzOWc?oc=5",
+        "time": "Tue, 22 Dec 2026 21:57:24 GMT",
         "sym": "us_stock:NVDA"
       },
       {
@@ -344225,18 +344235,18 @@
       },
       {
         "cat": "종목",
-        "title": "[미국증시] 성장주가 가치주보다 싸다…금융위기 후 처음 - 자본시장뉴스",
-        "source": "자본시장뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1XNTZ4ek5ycDdVUEVGZ3hCQzRielpvVncyZ1BBNjVrclp4TmFGYmdtNlRUU3NJTGQ0d3RzbW9ONFZfVm5JeVdiZ0c5VHdIclZXbWlXeHdOQnhETllhV2F3T0NFRFl1b0pP?oc=5",
-        "time": "Tue, 22 Dec 2026 07:30:00 GMT",
+        "title": "코스피, 미국 증시 하락에도 2%대 강세…5300선 회복 - 뉴스토마토",
+        "source": "뉴스토마토",
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1kNC1zWWktd3pxUWN4Mjh4UjJMUGVWeS1QbVczd1ZGQU9NVEk5aEFsNTFvOUN1R2pEYUZNRDA3S2pxYnYxakMyOEdiRzBvSUpPcFRrRnZ5M1FqZjIwQlhNMg?oc=5",
+        "time": "Wed, 23 Dec 2026 00:52:09 GMT",
         "sym": "us_stock:SPY"
       },
       {
         "cat": "종목",
-        "title": "미국증시 마감 1시간 前...나스닥 & 반도체주 '급락', 4대지수 '하락' - 초이스경제",
-        "source": "초이스경제",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBvTzQ4MTVtRDdiNkRob25fcTNEaG4tOS0wM25fdEFtNUczMlFUM24zc0duc1h2M0dXSk9vcjRYaGdJbHpGVzNlbUVfY1V4d1FaUTFkNTJCT2F4VDJISzl4cFcxLW9VblBLbEFvalhqY27SAXNBVV95cUxOcTF0M2MwYjM2aGh4b1A1MjZFMEo5RUNfUW5ZNXgtVjZZOG5adjBVVmZqQ1NVZDVQVENtdVpUY2x1Z1E3ZktuRnRLTTlTS1pVbEtuSHlKYkY2WUNqMW1kcHd6cE5jdG1ReG9sTUhFMHpMYURR?oc=5",
-        "time": "Tue, 22 Dec 2026 20:35:52 GMT",
+        "title": "[미국증시] 中 빅테크 인텔로 선회…200만개 구매 약속 - 자본시장뉴스",
+        "source": "자본시장뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB1RkZtNF85Y2UtZmlHd0g2WEkwcDFKLTNsQy13S21DYWY0VkE3Yk1wV3FhQ0RyQTRlN2NkVUhfaHdGNGJSMGVJRkd2Ry12UVlON3RYdDV2Tkhac2l5a0NXODFxaS1PVTlr?oc=5",
+        "time": "Tue, 22 Dec 2026 23:30:41 GMT",
         "sym": "us_stock:SPY"
       }
     ],
@@ -344299,7 +344309,7 @@
   "generation": {
     "feature_set": "fs8:+fredmacro/krw1/opt17:b15f",
     "since": "2026-08-13",
-    "days": 131,
+    "days": 132,
     "target_days": 90,
     "versions": [
       {
@@ -344370,30 +344380,13 @@
   "run_health": {
     "retrain": {
       "date": "2026-12-23",
-      "runs": 1,
-      "ok": 6,
+      "runs": 3,
+      "ok": 21,
       "failed": 0,
-      "skipped": 5,
+      "skipped": 19,
       "ok_keys": [
-        "us_stock:GLD",
-        "us_stock:IEF",
-        "us_stock:QQQ",
-        "us_stock:SLV",
-        "us_stock:SPY",
-        "us_stock:TLT"
-      ],
-      "skipped_keys": [
-        "crypto:BNB/USDT",
         "crypto:BTC/USDT",
         "crypto:ETH/USDT",
-        "crypto:SOL/USDT",
-        "crypto:XRP/USDT"
-      ],
-      "failed_keys": [],
-      "errors": {},
-      "roster": 40,
-      "not_reached": 29,
-      "not_reached_keys": [
         "kr_stock:000660.KS",
         "kr_stock:005380.KS",
         "kr_stock:005930.KS",
@@ -344406,6 +344399,18 @@
         "kr_stock:148070.KS",
         "kr_stock:228790.KS",
         "kr_stock:273130.KS",
+        "us_stock:GLD",
+        "us_stock:IEF",
+        "us_stock:LQD",
+        "us_stock:QQQ",
+        "us_stock:SLV",
+        "us_stock:SPY",
+        "us_stock:TLT"
+      ],
+      "skipped_keys": [
+        "crypto:BNB/USDT",
+        "crypto:SOL/USDT",
+        "crypto:XRP/USDT",
         "us_stock:AAPL",
         "us_stock:AMZN",
         "us_stock:DBC",
@@ -344413,7 +344418,6 @@
         "us_stock:EWJ",
         "us_stock:GOOG",
         "us_stock:GOOGL",
-        "us_stock:LQD",
         "us_stock:MSFT",
         "us_stock:NVDA",
         "us_stock:TIP",
@@ -344424,18 +344428,24 @@
         "us_stock:XLP",
         "us_stock:XLU"
       ],
-      "budget_cut": {
-        "key": "us_stock:LQD",
-        "too_heavy": false
-      }
+      "failed_keys": [],
+      "errors": {},
+      "roster": 40,
+      "not_reached": 0,
+      "not_reached_keys": []
     },
     "paper": {
       "date": "2026-12-23",
-      "runs": 1,
-      "ok": 35,
+      "runs": 2,
+      "ok": 40,
       "failed": 0,
-      "skipped": 5,
+      "skipped": 0,
       "ok_keys": [
+        "crypto:BNB/USDT",
+        "crypto:BTC/USDT",
+        "crypto:ETH/USDT",
+        "crypto:SOL/USDT",
+        "crypto:XRP/USDT",
         "kr_stock:000660.KS",
         "kr_stock:005380.KS",
         "kr_stock:005930.KS",
@@ -344472,13 +344482,7 @@
         "us_stock:XLP",
         "us_stock:XLU"
       ],
-      "skipped_keys": [
-        "crypto:BNB/USDT",
-        "crypto:BTC/USDT",
-        "crypto:ETH/USDT",
-        "crypto:SOL/USDT",
-        "crypto:XRP/USDT"
-      ],
+      "skipped_keys": [],
       "failed_keys": [],
       "errors": {}
     }
@@ -344609,7 +344613,7 @@
         "return_pct": 0.0,
         "equity": 10217.49,
         "deposit": null,
-        "n_days": 2
+        "n_days": 3
       }
     },
     "crypto:BTC/USDT": {
@@ -344737,7 +344741,7 @@
         "return_pct": 0.0,
         "equity": 9617.11,
         "deposit": null,
-        "n_days": 2
+        "n_days": 3
       }
     },
     "crypto:ETH/USDT": {
@@ -344865,7 +344869,7 @@
         "return_pct": 0.0,
         "equity": 9983.29,
         "deposit": null,
-        "n_days": 2
+        "n_days": 3
       }
     },
     "crypto:SOL/USDT": {
@@ -344993,7 +344997,7 @@
         "return_pct": 0.0,
         "equity": 9495.12,
         "deposit": null,
-        "n_days": 2
+        "n_days": 3
       }
     },
     "crypto:XRP/USDT": {
@@ -345118,10 +345122,10 @@
         "n_days": 7
       },
       "2026-12-21": {
-        "return_pct": 0.0,
-        "equity": 9375.48,
+        "return_pct": -0.01,
+        "equity": 9374.29,
         "deposit": null,
-        "n_days": 2
+        "n_days": 3
       }
     },
     "kr_stock:000660.KS": {
@@ -346716,8 +346720,8 @@
         "n_days": 7
       },
       "2026-12-21": {
-        "return_pct": -0.91,
-        "equity": 953801.71,
+        "return_pct": -1.08,
+        "equity": 952117.13,
         "deposit": null,
         "n_days": 2
       }
@@ -346839,7 +346843,7 @@
       },
       "2026-12-21": {
         "return_pct": -0.16,
-        "equity": 988498.69,
+        "equity": 988569.32,
         "deposit": null,
         "n_days": 2
       }
@@ -349614,10 +349618,11 @@
     }
   },
   "crosssection": {
-    "asof": "2026-12-22",
+    "asof": "2026-12-23",
     "days": [
       "2026-12-21",
-      "2026-12-22"
+      "2026-12-22",
+      "2026-12-23"
     ],
     "in_sample": true,
     "note": "챔피언을 뽑은 것과 같은 데이터에서 잰 값입니다(인샘플). 종목 간 상관이 있어 유효 표본은 종목 수보다 작습니다.",
@@ -349625,42 +349630,42 @@
       "n": 40,
       "wins": 26,
       "win_rate": 0.65,
-      "sharpe_mean": 0.3059,
-      "sharpe_sd": 0.6213,
-      "t": 3.1144
+      "sharpe_mean": 0.2628,
+      "sharpe_sd": 0.6327,
+      "t": 2.6273
     },
     "stocks": {
       "n": 35,
       "wins": 23,
       "win_rate": 0.6571,
-      "sharpe_mean": 0.3557,
-      "sharpe_sd": 0.6069,
-      "t": 3.4677
+      "sharpe_mean": 0.314,
+      "sharpe_sd": 0.626,
+      "t": 2.9675
     },
     "markets": {
       "crypto": {
         "n": 5,
         "wins": 3,
         "win_rate": 0.6,
-        "sharpe_mean": -0.0426,
-        "sharpe_sd": 0.6776,
-        "t": -0.1406
+        "sharpe_mean": -0.0953,
+        "sharpe_sd": 0.6237,
+        "t": -0.3418
       },
       "kr_stock": {
         "n": 12,
         "wins": 9,
         "win_rate": 0.75,
-        "sharpe_mean": 0.5569,
-        "sharpe_sd": 0.7755,
-        "t": 2.4878
+        "sharpe_mean": 0.5458,
+        "sharpe_sd": 0.7764,
+        "t": 2.4349
       },
       "us_stock": {
         "n": 23,
         "wins": 14,
         "win_rate": 0.6087,
-        "sharpe_mean": 0.2507,
-        "sharpe_sd": 0.4847,
-        "t": 2.4812
+        "sharpe_mean": 0.1931,
+        "sharpe_sd": 0.5095,
+        "t": 1.8174
       }
     },
     "symbols": [
@@ -349668,17 +349673,17 @@
         "key": "kr_stock:133690.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": 0.868926,
-        "sharpe": 1.7058
+        "asof": "2026-12-22",
+        "total_return": 0.84304,
+        "sharpe": 1.6721
       },
       {
         "key": "kr_stock:273130.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": 0.126301,
-        "sharpe": 1.0641
+        "asof": "2026-12-22",
+        "total_return": 0.131824,
+        "sharpe": 1.1073
       },
       {
         "key": "us_stock:AMZN",
@@ -349692,25 +349697,17 @@
         "key": "kr_stock:005930.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": 0.198028,
+        "asof": "2026-12-22",
+        "total_return": 0.198029,
         "sharpe": 1.0039
       },
       {
         "key": "kr_stock:069500.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": 0.507697,
-        "sharpe": 0.9508
-      },
-      {
-        "key": "kr_stock:035420.KS",
-        "market": "kr_stock",
-        "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": 0.213108,
-        "sharpe": 0.9366
+        "asof": "2026-12-22",
+        "total_return": 0.514921,
+        "sharpe": 0.9612
       },
       {
         "key": "us_stock:EEM",
@@ -349721,12 +349718,12 @@
         "sharpe": 0.909
       },
       {
-        "key": "us_stock:GOOG",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-21",
-        "total_return": 0.133541,
-        "sharpe": 0.8657
+        "key": "kr_stock:148070.KS",
+        "market": "kr_stock",
+        "bars": 799,
+        "asof": "2026-12-22",
+        "total_return": 0.161576,
+        "sharpe": 0.8738
       },
       {
         "key": "us_stock:AAPL",
@@ -349735,14 +349732,6 @@
         "asof": "2026-12-21",
         "total_return": 0.442976,
         "sharpe": 0.8529
-      },
-      {
-        "key": "kr_stock:148070.KS",
-        "market": "kr_stock",
-        "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": 0.154893,
-        "sharpe": 0.8406
       },
       {
         "key": "us_stock:MSFT",
@@ -349756,17 +349745,25 @@
         "key": "kr_stock:000660.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
+        "asof": "2026-12-22",
         "total_return": 0.13003,
         "sharpe": 0.7743
+      },
+      {
+        "key": "kr_stock:035420.KS",
+        "market": "kr_stock",
+        "bars": 799,
+        "asof": "2026-12-22",
+        "total_return": 0.16125,
+        "sharpe": 0.7601
       },
       {
         "key": "kr_stock:132030.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": 0.321188,
-        "sharpe": 0.7588
+        "asof": "2026-12-22",
+        "total_return": 0.320664,
+        "sharpe": 0.7579
       },
       {
         "key": "us_stock:GLD",
@@ -349785,18 +349782,10 @@
         "sharpe": 0.6109
       },
       {
-        "key": "crypto:ETH/USDT",
-        "market": "crypto",
-        "bars": 800,
-        "asof": "2026-12-22",
-        "total_return": 0.139859,
-        "sharpe": 0.5957
-      },
-      {
         "key": "kr_stock:105560.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
+        "asof": "2026-12-22",
         "total_return": 0.280285,
         "sharpe": 0.5712
       },
@@ -349841,6 +349830,14 @@
         "sharpe": 0.3834
       },
       {
+        "key": "crypto:ETH/USDT",
+        "market": "crypto",
+        "bars": 800,
+        "asof": "2026-12-23",
+        "total_return": 0.069762,
+        "sharpe": 0.3322
+      },
+      {
         "key": "us_stock:IEF",
         "market": "us_stock",
         "bars": 800,
@@ -349863,6 +349860,14 @@
         "asof": "2026-12-21",
         "total_return": 0.048795,
         "sharpe": 0.2014
+      },
+      {
+        "key": "us_stock:GOOG",
+        "market": "us_stock",
+        "bars": 800,
+        "asof": "2026-12-21",
+        "total_return": 0.015871,
+        "sharpe": 0.1141
       },
       {
         "key": "crypto:SOL/USDT",
@@ -349892,7 +349897,7 @@
         "key": "crypto:BTC/USDT",
         "market": "crypto",
         "bars": 800,
-        "asof": "2026-12-22",
+        "asof": "2026-12-23",
         "total_return": -0.030451,
         "sharpe": -0.2224
       },
@@ -349929,14 +349934,6 @@
         "sharpe": -0.2959
       },
       {
-        "key": "us_stock:LQD",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-21",
-        "total_return": -0.00605,
-        "sharpe": -0.3155
-      },
-      {
         "key": "us_stock:TLT",
         "market": "us_stock",
         "bars": 800,
@@ -349948,9 +349945,9 @@
         "key": "kr_stock:051910.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": -0.208801,
-        "sharpe": -0.4833
+        "asof": "2026-12-22",
+        "total_return": -0.179791,
+        "sharpe": -0.4045
       },
       {
         "key": "us_stock:TIP",
@@ -349964,17 +349961,25 @@
         "key": "kr_stock:005380.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": -0.226537,
-        "sharpe": -0.6002
+        "asof": "2026-12-22",
+        "total_return": -0.215764,
+        "sharpe": -0.566
+      },
+      {
+        "key": "us_stock:LQD",
+        "market": "us_stock",
+        "bars": 800,
+        "asof": "2026-12-22",
+        "total_return": -0.017989,
+        "sharpe": -0.8898
       },
       {
         "key": "kr_stock:228790.KS",
         "market": "kr_stock",
         "bars": 799,
-        "asof": "2026-12-21",
-        "total_return": -0.085682,
-        "sharpe": -0.8393
+        "asof": "2026-12-22",
+        "total_return": -0.107862,
+        "sharpe": -0.9623
       },
       {
         "key": "crypto:XRP/USDT",
@@ -350017,132 +350022,132 @@
     "crypto:BTC/USDT": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-22",
-      "dsr": 5.718598927728635e-10,
-      "pbo": 0.7420634920634921,
+      "asof": "2026-12-23",
+      "dsr": 6.659031104305768e-10,
+      "pbo": 0.5595238095238095,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.19301409253283464,
-      "cpcv_min_sharpe": -2.0456483466789765,
+      "cpcv_worst_return": -0.16584370477646737,
+      "cpcv_min_sharpe": -1.9426803192983462,
       "skipped": null,
-      "peak_only": false
+      "peak_only": true
     },
     "us_stock:SPY": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.00011309129789049965,
-      "pbo": 0.25396825396825395,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.0001117986690207795,
+      "pbo": 0.23809523809523808,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.16629221534220617,
-      "cpcv_min_sharpe": -0.7361872035464024,
+      "cpcv_worst_return": -0.16757874551498275,
+      "cpcv_min_sharpe": -0.7875829712452044,
       "skipped": null,
       "peak_only": false
     },
     "crypto:ETH/USDT": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-22",
-      "dsr": 0.0009886399882339525,
-      "pbo": 0.03571428571428571,
+      "asof": "2026-12-23",
+      "dsr": 0.001390742511610421,
+      "pbo": 0.0,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.06870848042406363,
-      "cpcv_min_sharpe": -0.9350143368110185,
+      "cpcv_worst_return": 0.018208414449737864,
+      "cpcv_min_sharpe": 0.571102645228066,
       "skipped": null,
       "peak_only": true
     },
     "crypto:SOL/USDT": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-22",
-      "dsr": 1.031822913721836e-06,
-      "pbo": 0.7738095238095238,
+      "asof": "2026-12-23",
+      "dsr": 1.683799362328653e-06,
+      "pbo": 0.6626984126984127,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.13658817369085596,
-      "cpcv_min_sharpe": -1.7154095349047842,
+      "cpcv_worst_return": -0.16692098636424302,
+      "cpcv_min_sharpe": -1.804653100503462,
       "skipped": null,
       "peak_only": false
     },
     "crypto:BNB/USDT": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-22",
-      "dsr": 2.2061101112580417e-05,
-      "pbo": 0.07142857142857142,
+      "asof": "2026-12-23",
+      "dsr": 4.004881316665987e-05,
+      "pbo": 0.5119047619047619,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.27740113757619744,
-      "cpcv_min_sharpe": -2.0501935371607467,
+      "cpcv_worst_return": -0.25909561292483674,
+      "cpcv_min_sharpe": -1.9943808147282296,
       "skipped": null,
-      "peak_only": true
+      "peak_only": false
     },
     "crypto:XRP/USDT": {
       "strategy": "ml",
       "bars": 800,
-      "asof": "2026-12-22",
-      "dsr": 5.6694975924531654e-05,
-      "pbo": 0.5714285714285714,
+      "asof": "2026-12-23",
+      "dsr": 4.206463689360174e-05,
+      "pbo": 0.15079365079365079,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.11531170631698207,
-      "cpcv_min_sharpe": -1.2478218933702099,
+      "cpcv_worst_return": -0.11350926826861629,
+      "cpcv_min_sharpe": -1.2682513920008742,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:QQQ": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.0010753830233663497,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.0010637887380189892,
       "pbo": 0.08333333333333333,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1326113388228678,
-      "cpcv_min_sharpe": -0.527666631810853,
+      "cpcv_worst_return": -0.05079844152289115,
+      "cpcv_min_sharpe": -0.1941325149143182,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:NVDA": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.022549097479333202,
-      "pbo": 0.7619047619047619,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.022549626392644462,
+      "pbo": 0.7222222222222222,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1354867776928408,
-      "cpcv_min_sharpe": -0.6861195240547735,
+      "cpcv_worst_return": -0.1397927262944939,
+      "cpcv_min_sharpe": -0.7106048727803093,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:MSFT": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.001491171481893816,
-      "pbo": 0.7777777777777778,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.001488917507923293,
+      "pbo": 0.75,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.04103948827694526,
-      "cpcv_min_sharpe": -0.2554546214834396,
+      "cpcv_worst_return": -0.011530493601486502,
+      "cpcv_min_sharpe": -0.04261328184429359,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:AAPL": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 8.35446393399053e-07,
-      "pbo": 0.2857142857142857,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 8.354319178116576e-07,
+      "pbo": 0.3253968253968254,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.14645686842853078,
-      "cpcv_min_sharpe": -0.9124996319977285,
+      "cpcv_worst_return": -0.14484347912464512,
+      "cpcv_min_sharpe": -0.9006143133726849,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:AMZN": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.002605602072500657,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.002605602072496993,
       "pbo": 0.0,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.12734635819107776,
-      "cpcv_min_sharpe": -0.838590993813123,
+      "cpcv_worst_return": -0.12584822026415754,
+      "cpcv_min_sharpe": -0.8270410639232565,
       "skipped": null,
       "peak_only": true
     },
@@ -350170,349 +350175,349 @@
     },
     "kr_stock:069500.KS": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-22",
-      "dsr": 0.01702559847477042,
-      "pbo": 0.21825396825396826,
+      "dsr": 0.0123049572073749,
+      "pbo": 0.4246031746031746,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": 0.08816295721380274,
-      "cpcv_min_sharpe": 0.4101124174948689,
+      "cpcv_worst_return": 0.053095710450219435,
+      "cpcv_min_sharpe": 0.28103284823780345,
       "skipped": null,
       "peak_only": false
     },
     "kr_stock:005930.KS": {
       "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-21",
-      "dsr": 0.01476719776146801,
-      "pbo": 0.7896825396825397,
+      "bars": 799,
+      "asof": "2026-12-22",
+      "dsr": 0.014137820211505558,
+      "pbo": 0.7142857142857143,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": -0.03772490125428307,
-      "cpcv_min_sharpe": -0.2000431709374072,
+      "cpcv_worst_return": -0.02216283546524478,
+      "cpcv_min_sharpe": -0.11187903912902085,
       "skipped": null,
       "peak_only": false
     },
     "kr_stock:000660.KS": {
       "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-21",
-      "dsr": 0.008236103727689015,
-      "pbo": 0.3333333333333333,
+      "bars": 799,
+      "asof": "2026-12-22",
+      "dsr": 0.009890296914227381,
+      "pbo": 0.4722222222222222,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": 0.029869786531479647,
-      "cpcv_min_sharpe": 0.27811026981545484,
+      "cpcv_worst_return": 0.04323614808977694,
+      "cpcv_min_sharpe": 0.31337222339783805,
       "skipped": null,
       "peak_only": false
     },
     "kr_stock:035420.KS": {
       "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-21",
-      "dsr": 7.097404419009745e-06,
-      "pbo": 0.5952380952380952,
+      "bars": 799,
+      "asof": "2026-12-22",
+      "dsr": 4.0564671290599374e-05,
+      "pbo": 0.23412698412698413,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": -0.0046423625574276706,
-      "cpcv_min_sharpe": -0.03316591410710607,
+      "cpcv_worst_return": -0.05426972648958395,
+      "cpcv_min_sharpe": -0.4949456915997901,
       "skipped": null,
       "peak_only": true
     },
     "kr_stock:005380.KS": {
       "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-21",
-      "dsr": 8.2393579039719e-05,
-      "pbo": 0.9444444444444444,
+      "bars": 799,
+      "asof": "2026-12-22",
+      "dsr": 4.0712982194657243e-05,
+      "pbo": 0.5476190476190477,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": -0.03423405624328646,
-      "cpcv_min_sharpe": -0.28938314741591864,
+      "cpcv_worst_return": -0.051184940944121404,
+      "cpcv_min_sharpe": -0.4467881581697558,
       "skipped": null,
-      "peak_only": false
+      "peak_only": true
     },
     "kr_stock:051910.KS": {
       "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-21",
-      "dsr": 0.000886491544366208,
-      "pbo": 0.8531746031746031,
+      "bars": 799,
+      "asof": "2026-12-22",
+      "dsr": 0.002207866024281524,
+      "pbo": 0.6349206349206349,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": 0.1094949370628937,
-      "cpcv_min_sharpe": 0.7832101677793253,
+      "cpcv_worst_return": 0.09985675441079356,
+      "cpcv_min_sharpe": 0.7610511512328046,
       "skipped": null,
       "peak_only": false
     },
     "kr_stock:105560.KS": {
       "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-21",
-      "dsr": 0.006804570245706298,
-      "pbo": 0.5873015873015873,
+      "bars": 799,
+      "asof": "2026-12-22",
+      "dsr": 0.010767351365971234,
+      "pbo": 0.10714285714285714,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": -0.02065897737506872,
-      "cpcv_min_sharpe": -0.09518007711500935,
+      "cpcv_worst_return": -0.029907037062335662,
+      "cpcv_min_sharpe": -0.1368485618520576,
       "skipped": null,
-      "peak_only": true
+      "peak_only": false
     },
     "us_stock:GLD": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.00028087568486329095,
-      "pbo": 0.5396825396825397,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.00027764742626146255,
+      "pbo": 0.5436507936507936,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.0760187805815361,
-      "cpcv_min_sharpe": -0.43837416525567996,
+      "cpcv_worst_return": -0.08429702590463128,
+      "cpcv_min_sharpe": -0.49586233764021664,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:SLV": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 8.198430503475462e-05,
-      "pbo": 0.03968253968253968,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 8.08822756312999e-05,
+      "pbo": 0.047619047619047616,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": 0.044929441425161976,
-      "cpcv_min_sharpe": 0.26707263457328617,
+      "cpcv_worst_return": -0.019856032527963308,
+      "cpcv_min_sharpe": -0.08633864037172685,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:TLT": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 4.555306190034969e-07,
-      "pbo": 0.5277777777777778,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 4.4785117292445165e-07,
+      "pbo": 0.48412698412698413,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.08993654816586427,
-      "cpcv_min_sharpe": -0.7679196890954259,
+      "cpcv_worst_return": -0.11137816918555132,
+      "cpcv_min_sharpe": -0.8995073170451279,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:IEF": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 3.474238119416384e-10,
-      "pbo": 0.6666666666666666,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 3.3906594198995776e-10,
+      "pbo": 0.6984126984126984,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.09333202429985354,
-      "cpcv_min_sharpe": -1.7043344311418605,
+      "cpcv_worst_return": -0.09326583997452131,
+      "cpcv_min_sharpe": -1.7024448505506806,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:LQD": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 2.0577412204458856e-05,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 2.030116547402372e-05,
       "pbo": 0.04365079365079365,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.05877263280666778,
-      "cpcv_min_sharpe": -0.6283471922035223,
+      "cpcv_worst_return": -0.04190201125660442,
+      "cpcv_min_sharpe": -0.4005871259297457,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:TIP": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 3.0257146788059686e-10,
-      "pbo": 0.10714285714285714,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 3.0572711029464017e-10,
+      "pbo": 0.11904761904761904,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1348261507656302,
-      "cpcv_min_sharpe": -2.1476714845925313,
+      "cpcv_worst_return": -0.10607273703989051,
+      "cpcv_min_sharpe": -1.8223664315287873,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:DBC": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.002946142070987423,
-      "pbo": 0.051587301587301584,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.002946145696358815,
+      "pbo": 0.03968253968253968,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.06317896638276921,
-      "cpcv_min_sharpe": -0.4291886264519317,
+      "cpcv_worst_return": -0.05702079809676597,
+      "cpcv_min_sharpe": -0.38272066915693015,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:XLE": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 7.67875066171042e-05,
-      "pbo": 0.9087301587301587,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 7.678570131758322e-05,
+      "pbo": 0.8968253968253969,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.07455261782895317,
-      "cpcv_min_sharpe": -0.5403093859870628,
+      "cpcv_worst_return": -0.06563316195799795,
+      "cpcv_min_sharpe": -0.4825248439080445,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:XLU": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 3.194516897031541e-05,
-      "pbo": 0.09126984126984126,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 3.1899656283751465e-05,
+      "pbo": 0.06746031746031746,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.055916054743849086,
-      "cpcv_min_sharpe": -0.3367246661260233,
+      "cpcv_worst_return": -0.04477166128785215,
+      "cpcv_min_sharpe": -0.26898060318803463,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:XLP": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 5.247640044170332e-07,
-      "pbo": 0.7976190476190477,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 5.270092732212461e-07,
+      "pbo": 0.6984126984126984,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.12032115314986058,
-      "cpcv_min_sharpe": -0.8340835969426619,
+      "cpcv_worst_return": -0.12005596269301044,
+      "cpcv_min_sharpe": -0.8315078653921983,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:VNQ": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 4.582625847071586e-06,
-      "pbo": 0.44841269841269843,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 4.58346547593802e-06,
+      "pbo": 0.35714285714285715,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.0639925243070737,
-      "cpcv_min_sharpe": -0.36675909271371815,
+      "cpcv_worst_return": -0.0750257183719446,
+      "cpcv_min_sharpe": -0.42806300320958424,
       "skipped": null,
-      "peak_only": false
+      "peak_only": true
     },
     "us_stock:UUP": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 6.585114300183825e-06,
-      "pbo": 0.07539682539682539,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 6.582478534244984e-06,
+      "pbo": 0.03571428571428571,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.03815673158841959,
-      "cpcv_min_sharpe": -0.45960323497604183,
+      "cpcv_worst_return": -0.07480193955088221,
+      "cpcv_min_sharpe": -0.9166673263013085,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:EWJ": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.0011304080147108708,
-      "pbo": 0.7182539682539683,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.0011318906391712957,
+      "pbo": 0.7301587301587301,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": 0.02524993699435285,
-      "cpcv_min_sharpe": 0.19969288460140774,
+      "cpcv_worst_return": 0.02237916661650674,
+      "cpcv_min_sharpe": 0.17952600805553917,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:VGK": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 4.643513416391354e-06,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 4.6375331733128355e-06,
       "pbo": 0.6825396825396826,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1446581134804823,
-      "cpcv_min_sharpe": -0.9891415392888979,
+      "cpcv_worst_return": -0.145261241052157,
+      "cpcv_min_sharpe": -0.9731444805464263,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:EEM": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.0006480512762511714,
-      "pbo": 0.6031746031746031,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.0006483690224414196,
+      "pbo": 0.5595238095238095,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.026494426491429968,
-      "cpcv_min_sharpe": -0.126641784445976,
+      "cpcv_worst_return": -0.02718216816516028,
+      "cpcv_min_sharpe": -0.13060977698798026,
       "skipped": null,
       "peak_only": true
     },
     "us_stock:GOOGL": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.000459247257685369,
-      "pbo": 0.6746031746031746,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.00045956482737152804,
+      "pbo": 0.6388888888888888,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.06459212208265397,
-      "cpcv_min_sharpe": -0.4057558945457401,
+      "cpcv_worst_return": -0.06500440588563561,
+      "cpcv_min_sharpe": -0.4083414361668793,
       "skipped": null,
       "peak_only": false
     },
     "us_stock:GOOG": {
       "strategy": "ml",
-      "bars": 799,
-      "asof": "2026-12-21",
-      "dsr": 0.0002900781377712103,
-      "pbo": 0.7023809523809523,
+      "bars": 800,
+      "asof": "2026-12-22",
+      "dsr": 0.00028967942116375767,
+      "pbo": 0.6904761904761905,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.09237869183085745,
-      "cpcv_min_sharpe": -0.6325832113945224,
+      "cpcv_worst_return": -0.09164395503851697,
+      "cpcv_min_sharpe": -0.6266739741721055,
       "skipped": null,
       "peak_only": false
     },
     "kr_stock:133690.KS": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-22",
-      "dsr": 0.010199911613295143,
-      "pbo": 0.031746031746031744,
+      "dsr": 0.02525838144062431,
+      "pbo": 0.07936507936507936,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": -0.10669891180288227,
-      "cpcv_min_sharpe": -0.5641516254636829,
+      "cpcv_worst_return": -0.009589672689741202,
+      "cpcv_min_sharpe": -0.02843535722751956,
       "skipped": null,
       "peak_only": false
     },
     "kr_stock:132030.KS": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-22",
-      "dsr": 0.0029372950798015607,
-      "pbo": 0.5119047619047619,
-      "cost_basis_bp": 6.5,
-      "cpcv_worst_return": -0.04626987958067197,
-      "cpcv_min_sharpe": -0.3155729478749065,
-      "skipped": null,
-      "peak_only": true
-    },
-    "kr_stock:148070.KS": {
-      "strategy": "ml",
-      "bars": 800,
-      "asof": "2026-12-22",
-      "dsr": 2.786029740242668e-10,
+      "dsr": 0.0017511341152475213,
       "pbo": 0.5912698412698413,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": -0.16524097674946936,
-      "cpcv_min_sharpe": -2.1570157388963325,
+      "cpcv_worst_return": -0.021424754511768507,
+      "cpcv_min_sharpe": -0.15274193916992074,
       "skipped": null,
       "peak_only": false
     },
+    "kr_stock:148070.KS": {
+      "strategy": "ml",
+      "bars": 799,
+      "asof": "2026-12-22",
+      "dsr": 4.834588285262953e-10,
+      "pbo": 0.5634920634920635,
+      "cost_basis_bp": 6.5,
+      "cpcv_worst_return": -0.1645581752403008,
+      "cpcv_min_sharpe": -1.9234499222310888,
+      "skipped": null,
+      "peak_only": true
+    },
     "kr_stock:228790.KS": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-22",
-      "dsr": 0.000179395595234777,
-      "pbo": 0.7023809523809523,
+      "dsr": 0.0002586973223616118,
+      "pbo": 0.7063492063492064,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": 0.02664232907441688,
-      "cpcv_min_sharpe": 0.1922965885147402,
+      "cpcv_worst_return": 0.01518373527251371,
+      "cpcv_min_sharpe": 0.1201095079960664,
       "skipped": null,
       "peak_only": true
     },
     "kr_stock:273130.KS": {
       "strategy": "ml",
-      "bars": 800,
+      "bars": 799,
       "asof": "2026-12-22",
       "dsr": 0.0,
-      "pbo": 0.19047619047619047,
+      "pbo": 0.07142857142857142,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": -0.15163738963872442,
-      "cpcv_min_sharpe": -2.9554545925692857,
+      "cpcv_worst_return": -0.17028289612581882,
+      "cpcv_min_sharpe": -3.1973118822440334,
       "skipped": null,
       "peak_only": true
     }
@@ -350524,45 +350529,45 @@
     "max_seats": 3,
     "cap": 3,
     "diversified": true,
-    "distinct_specs": 50,
-    "top_spec_share": 0.0634,
-    "weight_gap": 0.2142,
+    "distinct_specs": 52,
+    "top_spec_share": 0.0641,
+    "weight_gap": 0.207,
     "weight_gap_measured": 40
   },
   "provable": {
-    "asof": "2026-12-22",
+    "asof": "2026-12-23",
     "symbols": 42,
-    "bars_median": 799,
-    "trials_median": 3659,
+    "bars_median": 800,
+    "trials_median": 3664,
     "dsr_pass": 0.95,
-    "dsr_best": 0.0225,
+    "dsr_best": 0.0253,
     "dsr_median": 0.0001,
     "passing": 0,
     "required_ann_sharpe": 2.98,
     "paths": [
       {
         "label": "지금 — 하루 1회 판단 · 3년",
-        "bars": 799,
+        "bars": 800,
         "required_ann_sharpe": 2.98
       },
       {
         "label": "종목을 묶어 한 모델로(실효 표본 1.78배)",
-        "bars": 1422,
+        "bars": 1424,
         "required_ann_sharpe": 2.22
       },
       {
         "label": "하루 1회 판단 · 6년",
-        "bars": 1598,
-        "required_ann_sharpe": 2.1
+        "bars": 1600,
+        "required_ann_sharpe": 2.09
       },
       {
         "label": "1시간마다 판단 · 3년",
-        "bars": 4794,
+        "bars": 4800,
         "required_ann_sharpe": 1.21
       },
       {
         "label": "15분마다 판단 · 3년",
-        "bars": 20774,
+        "bars": 20800,
         "required_ann_sharpe": 0.58
       }
     ],
