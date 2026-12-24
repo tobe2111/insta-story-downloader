@@ -2,7 +2,7 @@
   "cash": 9921.283876775919,
   "quantity": 0.0,
   "avg_price": 0.0,
-  "last_bar": "2026-12-23 00:00:00",
+  "last_bar": "2026-12-24 00:00:00",
   "history": [
     {
       "date": "2026-08-05",
@@ -4581,11 +4581,63 @@
       "bar_partial": null,
       "data_source": "yfinance",
       "prob_up_cal": 0.5039
+    },
+    {
+      "date": "2026-12-24",
+      "price": 466.6300048828125,
+      "weight": 0.0,
+      "held_weight": 0.0,
+      "fractional_lot": false,
+      "equity": 9921.28,
+      "return_pct": -0.79,
+      "hit_rate": 0.5041322314049587,
+      "hit_n": 121,
+      "hit_lo": 0.4162985233990828,
+      "hit_hi": 0.5917116270635834,
+      "hit_conclusive": false,
+      "live_hit": 0.5125,
+      "live_hit_n": 80,
+      "live_hit_flat": 0,
+      "hit_flat": 0,
+      "champion": {
+        "model": "gb",
+        "threshold": 0.55,
+        "train_window": 250,
+        "retrain_every": 20,
+        "label": "triple"
+      },
+      "reason": "관망 (현금) — 그라디언트부스팅 모델의 상승확률이 기준(55%)에 못 미쳐 관망 · 🏛 의회 운용: ml 46% + ml 27% + ml 27% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 464.73999,
+        "bar": "2026-12-24 00:00:00",
+        "weight": 0.006,
+        "decided_bar": "2026-12-23 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "d1db585434cd",
+      "data_sha256": "cf4bd3b7e93bc0b22934fa096ca09e0cdcc035a01db46730ac5bc1accc219e1c",
+      "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.045694775671397334,
+      "drift_psi": 0.7644,
+      "drift_grade": "드리프트",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance",
+      "prob_up_cal": 0.4958
     }
   ],
   "pending": {
-    "weight": 0.006,
-    "decided_bar": "2026-12-23 00:00:00"
+    "weight": 0.0,
+    "decided_bar": "2026-12-24 00:00:00"
   },
   "market": "us_stock",
   "symbol": "MSFT",
