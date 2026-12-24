@@ -1,38 +1,11 @@
 {
-  "cash": 8237.306330859037,
+  "cash": 7412.3401018235045,
   "start_cash": 10000.0,
   "currency": "USDT",
-  "positions": {},
+  "positions": {
+    "SOL/USDT": 13.814030405599592
+  },
   "rounds": [
-    {
-      "time": "2026-12-06T21:58:37+09:00",
-      "equity": 8387.06,
-      "signals": {
-        "BTC/USDT": 0.0,
-        "ETH/USDT": 0.0,
-        "SOL/USDT": 1.0,
-        "BNB/USDT": 0.0,
-        "XRP/USDT": 1.0
-      },
-      "bar_times": {
-        "BTC/USDT": "2026-12-06 11:00:00",
-        "ETH/USDT": "2026-12-06 11:00:00",
-        "SOL/USDT": "2026-12-06 11:00:00",
-        "BNB/USDT": "2026-12-06 11:00:00",
-        "XRP/USDT": "2026-12-06 11:00:00"
-      },
-      "trades": [],
-      "kill_switch": {
-        "drawdown": -0.2288,
-        "scale": 0.5
-      },
-      "limit_shadow": {
-        "equity": 8431.27,
-        "filled": 0,
-        "cancelled": 0,
-        "pending": 0
-      }
-    },
     {
       "time": "2026-12-06T22:10:36+09:00",
       "equity": 8440.52,
@@ -61620,15 +61593,60 @@
         "BNB/USDT": 1.0,
         "XRP/USDT": 3.0
       }
+    },
+    {
+      "time": "2026-12-24T15:11:15+09:00",
+      "equity": 8236.07,
+      "signals": {
+        "BTC/USDT": 0.0,
+        "ETH/USDT": 0.0,
+        "SOL/USDT": 1.0,
+        "BNB/USDT": 0.0,
+        "XRP/USDT": 0.0
+      },
+      "bar_times": {
+        "BTC/USDT": "2026-12-24 05:00:00",
+        "ETH/USDT": "2026-12-24 05:00:00",
+        "SOL/USDT": "2026-12-24 05:00:00",
+        "BNB/USDT": "2026-12-24 05:00:00",
+        "XRP/USDT": "2026-12-24 05:00:00"
+      },
+      "trades": [
+        {
+          "symbol": "SOL/USDT",
+          "side": "buy",
+          "notional": 823.73,
+          "price": 59.63,
+          "cost": 1.2356,
+          "signal": 1.0
+        }
+      ],
+      "kill_switch": {
+        "drawdown": -0.2425,
+        "scale": 0.5
+      },
+      "limit_shadow": {
+        "equity": 8311.59,
+        "filled": 0,
+        "cancelled": 0,
+        "pending": 1
+      },
+      "conviction_scale": {
+        "BTC/USDT": 1.0,
+        "ETH/USDT": 1.0,
+        "SOL/USDT": 1.0,
+        "BNB/USDT": 1.0,
+        "XRP/USDT": 3.0
+      }
     }
   ],
-  "cost_paid": 1060.7308500910517,
+  "cost_paid": 1061.9664460406805,
   "last_prices": {
-    "BTC/USDT": 47197.4,
-    "ETH/USDT": 1531.95,
-    "SOL/USDT": 59.15,
-    "BNB/USDT": 453.91,
-    "XRP/USDT": 0.7816
+    "BTC/USDT": 47743.9,
+    "ETH/USDT": 1544.59,
+    "SOL/USDT": 59.63,
+    "BNB/USDT": 457.42,
+    "XRP/USDT": 0.7854
   },
   "first_prices": {
     "BTC/USDT": 64235.4,
@@ -61639,7 +61657,9 @@
   },
   "peak_equity": 10874.704134523268,
   "risk_scale": 0.5,
-  "avg_cost": {},
+  "avg_cost": {
+    "SOL/USDT": 59.63
+  },
   "operated": {
     "since": "2026-08-18",
     "start_cash": 10000.0,
@@ -61712,13 +61732,6 @@
       }
     ],
     "history": [
-      {
-        "time": "2026-12-21T03:37:54+09:00",
-        "equity": 8088.05,
-        "mode": "trade_15m",
-        "trades": 0,
-        "cost": 0
-      },
       {
         "time": "2026-12-21T03:50:17+09:00",
         "equity": 8088.05,
@@ -64511,14 +64524,21 @@
         "mode": "trade_5m",
         "trades": 0,
         "cost": 0
+      },
+      {
+        "time": "2026-12-24T15:11:15+09:00",
+        "equity": 8088.05,
+        "mode": "trade_5m",
+        "trades": 0,
+        "cost": 0
       }
     ],
     "last_prices": {
-      "BTC/USDT": 47824.3,
-      "ETH/USDT": 1546.65,
-      "SOL/USDT": 59.7,
-      "BNB/USDT": 457.92,
-      "XRP/USDT": 0.7863
+      "BTC/USDT": 47731.5,
+      "ETH/USDT": 1543.36,
+      "SOL/USDT": 59.52,
+      "BNB/USDT": 457.38,
+      "XRP/USDT": 0.7861
     },
     "inherited_from_experiment": "2026-10-11",
     "equity_daily": {
@@ -65112,7 +65132,14 @@
       "SOL/USDT": 8.504093799999168e-05,
       "BTC/USDT": 4.0036707206481115e-08
     },
-    "pending": {},
+    "pending": {
+      "SOL/USDT": {
+        "side": "buy",
+        "limit": 59.63,
+        "notional": 831.15,
+        "placed_bar": "2026-12-24 05:00:00"
+      }
+    },
     "cost_paid": 159.53515265256942,
     "filled_total": 315,
     "unfilled_total": 1213
