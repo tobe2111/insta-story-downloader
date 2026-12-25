@@ -469,43 +469,18 @@
   "us_stock:AMZN": {
     "strategy": "ml",
     "params": {
-      "model": "logreg",
+      "model": "gb",
       "threshold": 0.55,
       "train_window": 250,
       "retrain_every": 20,
       "sizing": "binary",
       "label": "cost",
-      "label_cost": 0.003
+      "label_cost": 0.003,
+      "pool": "universe"
     },
     "promotions": 0,
-    "trials_total": 3642,
+    "trials_total": 3697,
     "parliament": [
-      {
-        "strategy": "ml",
-        "params": {
-          "model": "logreg",
-          "threshold": 0.55,
-          "train_window": 250,
-          "retrain_every": 20,
-          "sizing": "binary",
-          "label": "cost",
-          "label_cost": 0.003
-        },
-        "weight": 0.3432,
-        "alt_weight": 0.1667
-      },
-      {
-        "strategy": "ml",
-        "params": {
-          "model": "logreg",
-          "threshold": 0.6,
-          "train_window": 250,
-          "retrain_every": 20,
-          "sizing": "binary"
-        },
-        "weight": 0.3327,
-        "alt_weight": 0.2667
-      },
       {
         "strategy": "ml",
         "params": {
@@ -518,11 +493,37 @@
           "label_cost": 0.003,
           "pool": "universe"
         },
-        "weight": 0.3241,
-        "alt_weight": 0.5666
+        "weight": 0.3451,
+        "alt_weight": 0.5916
+      },
+      {
+        "strategy": "ml",
+        "params": {
+          "model": "logreg",
+          "threshold": 0.6,
+          "train_window": 250,
+          "retrain_every": 20,
+          "sizing": "binary"
+        },
+        "weight": 0.3282,
+        "alt_weight": 0.2417
+      },
+      {
+        "strategy": "ml",
+        "params": {
+          "model": "logreg",
+          "threshold": 0.55,
+          "train_window": 250,
+          "retrain_every": 20,
+          "sizing": "binary",
+          "label": "cost",
+          "label_cost": 0.003
+        },
+        "weight": 0.3267,
+        "alt_weight": 0.1667
       }
     ],
-    "last_run_asof": "2026-12-23"
+    "last_run_asof": "2026-12-24"
   },
   "us_stock:META": {
     "strategy": "ml",
