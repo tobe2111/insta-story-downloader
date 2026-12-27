@@ -3,14 +3,14 @@
     "strategy": "rebalance_flow",
     "params": {},
     "promotions": 0,
-    "last_run_asof": "2026-12-26",
-    "trials_total": 5718,
+    "last_run_asof": "2026-12-27",
+    "trials_total": 5769,
     "parliament": [
       {
         "strategy": "rebalance_flow",
         "params": {},
-        "weight": 0.5729,
-        "alt_weight": 0.475
+        "weight": 0.4631,
+        "alt_weight": 0.4417
       },
       {
         "strategy": "ml",
@@ -22,8 +22,19 @@
           "label": "triple",
           "meta": true
         },
-        "weight": 0.4271,
-        "alt_weight": 0.525
+        "weight": 0.3499,
+        "alt_weight": 0.3917
+      },
+      {
+        "strategy": "ml",
+        "params": {
+          "model": "gb",
+          "threshold": 0.55,
+          "train_window": 250,
+          "retrain_every": 20
+        },
+        "weight": 0.187,
+        "alt_weight": 0.1667
       }
     ]
   },
@@ -32,12 +43,12 @@
     "params": {},
     "promoted_at": "2026-08-19",
     "promotions": 1,
-    "trials_total": 5663,
+    "trials_total": 5714,
     "parliament": [
       {
         "strategy": "expiry_week",
         "params": {},
-        "weight": 0.4146,
+        "weight": 0.4053,
         "alt_weight": 0.6666
       },
       {
@@ -45,7 +56,7 @@
         "params": {
           "mode": "squeeze"
         },
-        "weight": 0.3545,
+        "weight": 0.3419,
         "alt_weight": 0.1667
       },
       {
@@ -56,24 +67,24 @@
           "train_window": 250,
           "retrain_every": 20
         },
-        "weight": 0.2309,
+        "weight": 0.2528,
         "alt_weight": 0.1667
       }
     ],
-    "last_run_asof": "2026-12-26"
+    "last_run_asof": "2026-12-27"
   },
   "crypto:SOL/USDT": {
     "strategy": "fomc_drift",
     "params": {},
     "promotions": 0,
-    "last_run_asof": "2026-12-26",
-    "trials_total": 5346,
+    "last_run_asof": "2026-12-27",
+    "trials_total": 5397,
     "parliament": [
       {
         "strategy": "fomc_drift",
         "params": {},
-        "weight": 0.446,
-        "alt_weight": 0.4167
+        "weight": 0.5376,
+        "alt_weight": 0.3
       },
       {
         "strategy": "ml",
@@ -84,20 +95,8 @@
           "retrain_every": 20,
           "pool": "universe"
         },
-        "weight": 0.3168,
-        "alt_weight": 0.4167
-      },
-      {
-        "strategy": "ml",
-        "params": {
-          "model": "logreg",
-          "threshold": 0.55,
-          "train_window": 250,
-          "retrain_every": 20,
-          "pool": "peers"
-        },
-        "weight": 0.2372,
-        "alt_weight": 0.1667
+        "weight": 0.4624,
+        "alt_weight": 0.7
       }
     ]
   },
@@ -292,12 +291,12 @@
     "strategy": "rebalance_flow",
     "params": {},
     "promotions": 0,
-    "trials_total": 5677,
+    "trials_total": 5728,
     "parliament": [
       {
         "strategy": "rebalance_flow",
         "params": {},
-        "weight": 0.4663,
+        "weight": 0.4668,
         "alt_weight": 0.6666
       },
       {
@@ -306,7 +305,7 @@
           "fast": 20,
           "slow": 60
         },
-        "weight": 0.3276,
+        "weight": 0.3271,
         "alt_weight": 0.1667
       },
       {
@@ -315,40 +314,22 @@
           "lookback": 60,
           "top_frac": 0.3
         },
-        "weight": 0.2061,
+        "weight": 0.206,
         "alt_weight": 0.1667
       }
     ],
-    "last_run_asof": "2026-12-26"
+    "last_run_asof": "2026-12-27"
   },
   "crypto:XRP/USDT": {
-    "strategy": "ml",
-    "params": {
-      "model": "gb",
-      "threshold": 0.55,
-      "train_window": 250,
-      "retrain_every": 20,
-      "pool": "peers"
-    },
+    "strategy": "expiry_week",
+    "params": {},
     "promotions": 0,
-    "trials_total": 5506,
+    "trials_total": 5561,
     "parliament": [
-      {
-        "strategy": "ml",
-        "params": {
-          "model": "gb",
-          "threshold": 0.55,
-          "train_window": 250,
-          "retrain_every": 20,
-          "pool": "peers"
-        },
-        "weight": 0.403,
-        "alt_weight": 0.6666
-      },
       {
         "strategy": "expiry_week",
         "params": {},
-        "weight": 0.3346,
+        "weight": 0.394,
         "alt_weight": 0.1667
       },
       {
@@ -361,11 +342,23 @@
           "pool": "peers",
           "calibrate": "isotonic"
         },
-        "weight": 0.2624,
+        "weight": 0.3379,
         "alt_weight": 0.1667
+      },
+      {
+        "strategy": "ml",
+        "params": {
+          "model": "logreg",
+          "threshold": 0.55,
+          "train_window": 250,
+          "retrain_every": 20,
+          "pool": "universe"
+        },
+        "weight": 0.2681,
+        "alt_weight": 0.6666
       }
     ],
-    "last_run_asof": "2026-12-26"
+    "last_run_asof": "2026-12-27"
   },
   "us_stock:MSFT": {
     "strategy": "ml",
