@@ -4,14 +4,14 @@
       "strategy": "rebalance_flow",
       "params": {},
       "promotions": 0,
-      "last_run_asof": "2026-12-27",
-      "trials_total": 5769,
+      "last_run_asof": "2026-12-28",
+      "trials_total": 5820,
       "parliament": [
         {
           "strategy": "rebalance_flow",
           "params": {},
-          "weight": 0.4631,
-          "alt_weight": 0.4417
+          "weight": 0.4455,
+          "alt_weight": 0.4167
         },
         {
           "strategy": "ml",
@@ -23,8 +23,8 @@
             "label": "triple",
             "meta": true
           },
-          "weight": 0.3499,
-          "alt_weight": 0.3917
+          "weight": 0.3421,
+          "alt_weight": 0.4167
         },
         {
           "strategy": "ml",
@@ -32,9 +32,10 @@
             "model": "gb",
             "threshold": 0.55,
             "train_window": 250,
-            "retrain_every": 20
+            "retrain_every": 20,
+            "calibrate": "isotonic"
           },
-          "weight": 0.187,
+          "weight": 0.2124,
           "alt_weight": 0.1667
         }
       ]
@@ -44,12 +45,12 @@
       "params": {},
       "promoted_at": "2026-08-19",
       "promotions": 1,
-      "trials_total": 5714,
+      "trials_total": 5765,
       "parliament": [
         {
           "strategy": "expiry_week",
           "params": {},
-          "weight": 0.4053,
+          "weight": 0.395,
           "alt_weight": 0.6666
         },
         {
@@ -57,7 +58,7 @@
           "params": {
             "mode": "squeeze"
           },
-          "weight": 0.3419,
+          "weight": 0.335,
           "alt_weight": 0.1667
         },
         {
@@ -68,24 +69,24 @@
             "train_window": 250,
             "retrain_every": 20
           },
-          "weight": 0.2528,
+          "weight": 0.27,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-27"
+      "last_run_asof": "2026-12-28"
     },
     "crypto:SOL/USDT": {
       "strategy": "fomc_drift",
       "params": {},
       "promotions": 0,
-      "last_run_asof": "2026-12-27",
-      "trials_total": 5397,
+      "last_run_asof": "2026-12-28",
+      "trials_total": 5448,
       "parliament": [
         {
           "strategy": "fomc_drift",
           "params": {},
-          "weight": 0.5376,
-          "alt_weight": 0.3
+          "weight": 0.4289,
+          "alt_weight": 0.3417
         },
         {
           "strategy": "ml",
@@ -96,8 +97,19 @@
             "retrain_every": 20,
             "pool": "universe"
           },
-          "weight": 0.4624,
-          "alt_weight": 0.7
+          "weight": 0.3836,
+          "alt_weight": 0.4917
+        },
+        {
+          "strategy": "ml",
+          "params": {
+            "model": "vote",
+            "threshold": 0.55,
+            "train_window": 250,
+            "retrain_every": 20
+          },
+          "weight": 0.1875,
+          "alt_weight": 0.1667
         }
       ]
     },
@@ -292,12 +304,12 @@
       "strategy": "rebalance_flow",
       "params": {},
       "promotions": 0,
-      "trials_total": 5728,
+      "trials_total": 5779,
       "parliament": [
         {
           "strategy": "rebalance_flow",
           "params": {},
-          "weight": 0.4668,
+          "weight": 0.4605,
           "alt_weight": 0.6666
         },
         {
@@ -306,7 +318,7 @@
             "fast": 20,
             "slow": 60
           },
-          "weight": 0.3271,
+          "weight": 0.331,
           "alt_weight": 0.1667
         },
         {
@@ -315,35 +327,22 @@
             "lookback": 60,
             "top_frac": 0.3
           },
-          "weight": 0.206,
+          "weight": 0.2085,
           "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-27"
+      "last_run_asof": "2026-12-28"
     },
     "crypto:XRP/USDT": {
       "strategy": "expiry_week",
       "params": {},
       "promotions": 0,
-      "trials_total": 5561,
+      "trials_total": 5612,
       "parliament": [
         {
           "strategy": "expiry_week",
           "params": {},
-          "weight": 0.394,
-          "alt_weight": 0.1667
-        },
-        {
-          "strategy": "ml",
-          "params": {
-            "model": "gb",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "pool": "peers",
-            "calibrate": "isotonic"
-          },
-          "weight": 0.3379,
+          "weight": 0.4212,
           "alt_weight": 0.1667
         },
         {
@@ -355,11 +354,22 @@
             "retrain_every": 20,
             "pool": "universe"
           },
-          "weight": 0.2681,
+          "weight": 0.3287,
           "alt_weight": 0.6666
+        },
+        {
+          "strategy": "ml",
+          "params": {
+            "model": "logreg",
+            "threshold": 0.6,
+            "train_window": 250,
+            "retrain_every": 20
+          },
+          "weight": 0.2501,
+          "alt_weight": 0.1667
         }
       ],
-      "last_run_asof": "2026-12-27"
+      "last_run_asof": "2026-12-28"
     },
     "us_stock:MSFT": {
       "strategy": "ml",
@@ -1772,57 +1782,10 @@
   "paper": {
     "crypto:BNB/USDT": {
       "start_cash": 10000.0,
-      "equity": 10216.11,
-      "return_pct": 2.16,
-      "mdd_pct": -3.49,
+      "equity": 10201.87,
+      "return_pct": 2.02,
+      "mdd_pct": -3.62,
       "history": [
-        {
-          "date": "2026-09-29",
-          "price": 757.5,
-          "weight": 0.25,
-          "held_weight": 0.2609,
-          "fractional_lot": false,
-          "equity": 10441.83,
-          "return_pct": 4.42,
-          "hit_rate": 0.5303030303030303,
-          "hit_n": 132,
-          "hit_lo": 0.44551296355872966,
-          "hit_hi": 0.6133791578532679,
-          "hit_conclusive": false,
-          "live_hit": 0.4883720930232558,
-          "live_hit_n": 43,
-          "live_hit_flat": 0,
-          "hit_flat": 0,
-          "champion": {
-            "fast": 20,
-            "slow": 60
-          },
-          "reason": "매수 +25% — 이동평균 교차: 20일선이 60일선 위 (상승 추세 지속 판단) · 🏛 의회 운용: ma_cross 56% + cross_rank 34% + ml 10% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
-          "fill": null,
-          "fill_cost": 0.0015,
-          "code_sha": "480303379fdd",
-          "data_sha256": "eaeca4d605cebf0ddd0c43adddfac7294fc646547f25de851781f5188b5df825",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
-          "accounting": "next_open_v2",
-          "prob_up": null,
-          "drift_psi": 0.131,
-          "drift_grade": "안정",
-          "drift_ref": {
-            "p50": 0.1904,
-            "p95": 0.4432,
-            "p99": 0.9437,
-            "n_ref": 250,
-            "n_new": 60
-          },
-          "earnings_guard": null,
-          "kelly_cap": 0.25,
-          "bar_partial": {
-            "elapsed": 0.0834,
-            "timeframe": "1d",
-            "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
-          },
-          "data_source": "okx"
-        },
         {
           "date": "2026-09-30",
           "price": 761.0,
@@ -5990,46 +5953,35 @@
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        }
-      ]
-    },
-    "crypto:BTC/USDT": {
-      "start_cash": 10000.0,
-      "equity": 9594.07,
-      "return_pct": -4.06,
-      "mdd_pct": -5.94,
-      "history": [
+        },
         {
-          "date": "2026-09-29",
-          "price": 83088.7,
-          "weight": 0.25,
-          "held_weight": 0.2659,
+          "date": "2026-12-28",
+          "price": 461.92,
+          "weight": 0.1431,
+          "held_weight": 0.1194,
           "fractional_lot": false,
-          "equity": 10085.27,
-          "return_pct": 0.85,
-          "hit_rate": 0.5170068027210885,
-          "hit_n": 147,
-          "hit_lo": 0.43682554009473423,
-          "hit_hi": 0.5963218144811917,
+          "equity": 10201.87,
+          "return_pct": 2.02,
+          "hit_rate": 0.5403726708074534,
+          "hit_n": 161,
+          "hit_lo": 0.4633456667432093,
+          "hit_hi": 0.6155179210889884,
           "hit_conclusive": false,
-          "live_hit": 0.5238095238095238,
-          "live_hit_n": 42,
+          "live_hit": 0.5128205128205128,
+          "live_hit_n": 78,
           "live_hit_flat": 0,
           "hit_flat": 0,
-          "champion": {
-            "lookback": 60,
-            "top_frac": 0.3
-          },
-          "reason": "매수 +25% — cross_rank 전략 신호에 따름 · 🏛 의회 운용: cross_rank 48% + ma_cross 34% + cross_rank 18% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "champion": {},
+          "reason": "매수 +14% — rebalance_flow 전략 신호에 따름 · 🏛 의회 운용: rebalance_flow 46% + ma_cross 33% + cross_rank 21% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
           "fill": null,
           "fill_cost": 0.0015,
-          "code_sha": "480303379fdd",
-          "data_sha256": "8f3323f1e009eea131d2dc6da7155ebcdd4a5abe5f094676c4537d59592d0ad3",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+          "code_sha": "5e45301559f0",
+          "data_sha256": "e92f7da7fa619447ea097a576123d3d79e0a7c9a5424469ad19d309110874bab",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
           "prob_up": null,
-          "drift_psi": 0.2147,
-          "drift_grade": "주의 (표본 잡음 범위)",
+          "drift_psi": 0.1629,
+          "drift_grade": "안정",
           "drift_ref": {
             "p50": 0.1904,
             "p95": 0.4432,
@@ -6040,12 +5992,20 @@
           "earnings_guard": null,
           "kelly_cap": 0.25,
           "bar_partial": {
-            "elapsed": 0.0832,
+            "elapsed": 0.0924,
             "timeframe": "1d",
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        },
+        }
+      ]
+    },
+    "crypto:BTC/USDT": {
+      "start_cash": 10000.0,
+      "equity": 9577.15,
+      "return_pct": -4.23,
+      "mdd_pct": -6.1,
+      "history": [
         {
           "date": "2026-09-30",
           "price": 83429.0,
@@ -10201,45 +10161,34 @@
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        }
-      ]
-    },
-    "crypto:ETH/USDT": {
-      "start_cash": 10000.0,
-      "equity": 9983.29,
-      "return_pct": -0.17,
-      "mdd_pct": -3.03,
-      "history": [
+        },
         {
-          "date": "2026-09-29",
-          "price": 2666.08,
-          "weight": 0.25,
-          "held_weight": 0.2167,
+          "date": "2026-12-28",
+          "price": 48709.2,
+          "weight": 0.1281,
+          "held_weight": 0.1427,
           "fractional_lot": false,
-          "equity": 10180.78,
-          "return_pct": 1.81,
-          "hit_rate": 0.5412371134020618,
-          "hit_n": 194,
-          "hit_lo": 0.4709956941102293,
-          "hit_hi": 0.6098770849210764,
+          "equity": 9577.15,
+          "return_pct": -4.23,
+          "hit_rate": 0.4854368932038835,
+          "hit_n": 103,
+          "hit_lo": 0.3911889229019198,
+          "hit_hi": 0.580732126576935,
           "hit_conclusive": false,
-          "live_hit": 0.574468085106383,
-          "live_hit_n": 47,
+          "live_hit": 0.46788990825688076,
+          "live_hit_n": 109,
           "live_hit_flat": 0,
           "hit_flat": 0,
-          "champion": {
-            "fast": 20,
-            "slow": 60
-          },
-          "reason": "매수 +25% — 이동평균 교차: 20일선이 60일선 위 (상승 추세 지속 판단) · 🏛 의회 운용: ma_cross 60% + cross_rank 25% + connors_rsi2 15% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "champion": {},
+          "reason": "매수 +13% — rebalance_flow 전략 신호에 따름 · 🏛 의회 운용: rebalance_flow 45% + ml 34% + ml 21% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
           "fill": null,
           "fill_cost": 0.0015,
-          "code_sha": "480303379fdd",
-          "data_sha256": "d22c8ba8d4ee57b52f65dc018b673f3292c901ef667f56d55f25d06b7cb50a23",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+          "code_sha": "5e45301559f0",
+          "data_sha256": "0e0736484343469e3b36a9043e2f8568dc3ab3901ae76d1be748fd7c240c872e",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
           "prob_up": null,
-          "drift_psi": 0.2109,
+          "drift_psi": 0.3113,
           "drift_grade": "주의 (표본 잡음 범위)",
           "drift_ref": {
             "p50": 0.1904,
@@ -10251,12 +10200,20 @@
           "earnings_guard": null,
           "kelly_cap": 0.25,
           "bar_partial": {
-            "elapsed": 0.0833,
+            "elapsed": 0.0922,
             "timeframe": "1d",
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        },
+        }
+      ]
+    },
+    "crypto:ETH/USDT": {
+      "start_cash": 10000.0,
+      "equity": 9983.29,
+      "return_pct": -0.17,
+      "mdd_pct": -3.03,
+      "history": [
         {
           "date": "2026-09-30",
           "price": 2672.53,
@@ -14422,43 +14379,35 @@
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        }
-      ]
-    },
-    "crypto:SOL/USDT": {
-      "start_cash": 10000.0,
-      "equity": 9495.12,
-      "return_pct": -5.05,
-      "mdd_pct": -11.51,
-      "history": [
+        },
         {
-          "date": "2026-09-29",
-          "price": 117.15,
-          "weight": 0.2442,
-          "held_weight": 0.2055,
+          "date": "2026-12-28",
+          "price": 1563.16,
+          "weight": 0.0,
+          "held_weight": 0.0,
           "fractional_lot": false,
-          "equity": 10528.01,
-          "return_pct": 5.28,
-          "hit_rate": 0.4798994974874372,
-          "hit_n": 398,
-          "hit_lo": 0.43124321013986333,
-          "hit_hi": 0.5289401058732125,
+          "equity": 9983.29,
+          "return_pct": -0.17,
+          "hit_rate": 0.48823529411764705,
+          "hit_n": 170,
+          "hit_lo": 0.41418794920320934,
+          "hit_hi": 0.5628025985137927,
           "hit_conclusive": false,
-          "live_hit": 0.5454545454545454,
-          "live_hit_n": 44,
+          "live_hit": 0.5222222222222223,
+          "live_hit_n": 90,
           "live_hit_flat": 0,
           "hit_flat": 0,
           "champion": {},
-          "reason": "매수 +24% — 매매 없이 보유: 이 종목은 오디션에서 **아무것도 하지 않는 쪽**이 AI 전략을 이겼습니다(2단계 심사 통과). 매수·매도 없이 계속 들고 갑니다 — 하락도 그대로 겪습니다 · 🏛 의회 운용: buy_hold 59% + rebalance_flow 24% + bollinger 17% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "reason": "관망 (현금) — expiry_week 전략 신호에 따름 · 🏛 의회 운용: expiry_week 40% + bollinger 34% + ml 27% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
           "fill": null,
           "fill_cost": 0.0015,
-          "code_sha": "480303379fdd",
-          "data_sha256": "62ce3796ab8541ef52c373749dcb8f2e8dcb06ca4043c5293c00161731b48d14",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+          "code_sha": "5e45301559f0",
+          "data_sha256": "04dda3371face03be9775f5e73c575e99fdf2a27bc62d73805a848a160b71a8d",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
           "prob_up": null,
-          "drift_psi": 0.1385,
-          "drift_grade": "안정",
+          "drift_psi": 0.3258,
+          "drift_grade": "주의 (표본 잡음 범위)",
           "drift_ref": {
             "p50": 0.1904,
             "p95": 0.4432,
@@ -14469,12 +14418,20 @@
           "earnings_guard": null,
           "kelly_cap": 0.25,
           "bar_partial": {
-            "elapsed": 0.0833,
+            "elapsed": 0.0922,
             "timeframe": "1d",
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        },
+        }
+      ]
+    },
+    "crypto:SOL/USDT": {
+      "start_cash": 10000.0,
+      "equity": 9495.12,
+      "return_pct": -5.05,
+      "mdd_pct": -11.51,
+      "history": [
         {
           "date": "2026-09-30",
           "price": 119.27,
@@ -18476,49 +18433,34 @@
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
           "data_source": "okx"
-        }
-      ]
-    },
-    "crypto:XRP/USDT": {
-      "start_cash": 10000.0,
-      "equity": 9386.02,
-      "return_pct": -6.14,
-      "mdd_pct": -7.99,
-      "history": [
+        },
         {
-          "date": "2026-09-29",
-          "price": 1.4781,
-          "weight": 0.1102,
-          "held_weight": 0.11,
+          "date": "2026-12-28",
+          "price": 59.48,
+          "weight": 0.033,
+          "held_weight": 0.0,
           "fractional_lot": false,
-          "equity": 10065.21,
-          "return_pct": 0.65,
-          "hit_rate": 0.4827586206896552,
-          "hit_n": 29,
-          "hit_lo": 0.3138581933079522,
-          "hit_hi": 0.6556926202943085,
+          "equity": 9495.12,
+          "return_pct": -5.05,
+          "hit_rate": 0.4479166666666667,
+          "hit_n": 96,
+          "hit_lo": 0.35235593933641585,
+          "hit_hi": 0.5474854093599193,
           "hit_conclusive": false,
-          "live_hit": 0.5,
-          "live_hit_n": 38,
+          "live_hit": 0.49019607843137253,
+          "live_hit_n": 102,
           "live_hit_flat": 0,
           "hit_flat": 0,
-          "champion": {
-            "model": "logreg",
-            "threshold": 0.55,
-            "train_window": 250,
-            "retrain_every": 20,
-            "label": "triple",
-            "meta": true
-          },
-          "reason": "매수 +11% — 로지스틱회귀 모델이 내일 상승확률을 약 94%로 추정(기준 55% 초과) · 사이징: 신호 원비중 35% → 변동성 타깃 조절 후 11% · 참고: 전 종목 합산으로 모델이 94%±10%p라 말한 66번의 실제 상승 비율 53% (95% 신뢰구간 41%~65% · 봉이 빠진 46번은 제외 · 이 종목 단독 표본은 1번으로 축적 중) · 🏛 의회 운용: ml 41% + breakout 34% + ml 26% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "champion": {},
+          "reason": "관망 (현금) — fomc_drift 전략 신호에 따름 · 🏛 의회 운용: fomc_drift 43% + ml 38% + ml 19% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
           "fill": null,
           "fill_cost": 0.0015,
-          "code_sha": "480303379fdd",
-          "data_sha256": "84db03888672aa22a14373b1f9ac03b453506e24809c2b83df3f76dc9196ff65",
-          "env": "py3.12.14|np2.5.3|pd2.3.3|sk1.9.1|lock:29d3d294fd5b",
+          "code_sha": "5e45301559f0",
+          "data_sha256": "17c8209a0de51fd86fccbcce74c9cf973d7e51dc96806027b2cc882747c9ec0e",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
           "accounting": "next_open_v2",
-          "prob_up": 0.935685780494334,
-          "drift_psi": 0.1842,
+          "prob_up": null,
+          "drift_psi": 0.1835,
           "drift_grade": "안정",
           "drift_ref": {
             "p50": 0.1904,
@@ -18530,13 +18472,20 @@
           "earnings_guard": null,
           "kelly_cap": 0.25,
           "bar_partial": {
-            "elapsed": 0.0835,
+            "elapsed": 0.0923,
             "timeframe": "1d",
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
-          "data_source": "okx",
-          "prob_up_cal": 0.5312
-        },
+          "data_source": "okx"
+        }
+      ]
+    },
+    "crypto:XRP/USDT": {
+      "start_cash": 10000.0,
+      "equity": 9386.02,
+      "return_pct": -6.14,
+      "mdd_pct": -7.99,
+      "history": [
         {
           "date": "2026-09-30",
           "price": 1.4961,
@@ -22863,6 +22812,50 @@
           "kelly_cap": 0.25,
           "bar_partial": {
             "elapsed": 0.0647,
+            "timeframe": "1d",
+            "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
+          },
+          "data_source": "okx"
+        },
+        {
+          "date": "2026-12-28",
+          "price": 0.7835,
+          "weight": 0.0034,
+          "held_weight": 0.0,
+          "fractional_lot": false,
+          "equity": 9386.02,
+          "return_pct": -6.14,
+          "hit_rate": 0.42452830188679247,
+          "hit_n": 106,
+          "hit_lo": 0.3346948483840659,
+          "hit_hi": 0.5196408495664374,
+          "hit_conclusive": false,
+          "live_hit": 0.4230769230769231,
+          "live_hit_n": 78,
+          "live_hit_flat": 0,
+          "hit_flat": 0,
+          "champion": {},
+          "reason": "관망 (현금) — expiry_week 전략 신호에 따름 · 🏛 의회 운용: expiry_week 42% + ml 33% + ml 25% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+          "fill": null,
+          "fill_cost": 0.0015,
+          "code_sha": "5e45301559f0",
+          "data_sha256": "ae711a19969a14497a2d5330a28b815d1b8775cc89f7740582b9325e7ad9fe58",
+          "env": "py3.12.16|np2.5.5|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+          "accounting": "next_open_v2",
+          "prob_up": null,
+          "drift_psi": 0.1499,
+          "drift_grade": "안정",
+          "drift_ref": {
+            "p50": 0.1904,
+            "p95": 0.4432,
+            "p99": 0.9437,
+            "n_ref": 250,
+            "n_new": 60
+          },
+          "earnings_guard": null,
+          "kelly_cap": 0.25,
+          "bar_partial": {
+            "elapsed": 0.0925,
             "timeframe": "1d",
             "note": "체결·평가에 쓴 마지막 봉이 아직 만들어지는 중이었다 — 이 봉의 종가·고저는 확정값이 아니다. 신호·피처는 이 봉을 빼고 확정된 봉까지만 봤다(감사 71)."
           },
@@ -344914,59 +344907,9 @@
       ]
     }
   },
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "swaps": [],
   "retrain_recent": [
-    {
-      "asof": "2026-12-22",
-      "night": "2026-12-23",
-      "key": "us_stock:SLV",
-      "promoted": false,
-      "n_candidates": 54,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 4346
-    },
-    {
-      "asof": "2026-12-22",
-      "night": "2026-12-23",
-      "key": "us_stock:TLT",
-      "promoted": false,
-      "n_candidates": 49,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 3918
-    },
-    {
-      "asof": "2026-12-22",
-      "night": "2026-12-23",
-      "key": "us_stock:IEF",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 2,
-      "trials_total": 3952
-    },
-    {
-      "asof": "2026-12-22",
-      "night": "2026-12-23",
-      "key": "us_stock:LQD",
-      "promoted": false,
-      "n_candidates": 53,
-      "vacuous": false,
-      "inert": 1,
-      "trials_total": 4039
-    },
-    {
-      "asof": "2026-12-22",
-      "night": "2026-12-23",
-      "key": "kr_stock:069500.KS",
-      "promoted": false,
-      "n_candidates": 52,
-      "vacuous": false,
-      "inert": 0,
-      "trials_total": 3733
-    },
     {
       "asof": "2026-12-22",
       "night": "2026-12-23",
@@ -346116,6 +346059,56 @@
       "vacuous": false,
       "inert": 3,
       "trials_total": 5561
+    },
+    {
+      "asof": "2026-12-28",
+      "night": "2026-12-28",
+      "key": "crypto:BTC/USDT",
+      "promoted": false,
+      "n_candidates": 49,
+      "vacuous": false,
+      "inert": 1,
+      "trials_total": 5820
+    },
+    {
+      "asof": "2026-12-28",
+      "night": "2026-12-28",
+      "key": "crypto:ETH/USDT",
+      "promoted": false,
+      "n_candidates": 50,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 5765
+    },
+    {
+      "asof": "2026-12-28",
+      "night": "2026-12-28",
+      "key": "crypto:SOL/USDT",
+      "promoted": false,
+      "n_candidates": 48,
+      "vacuous": false,
+      "inert": 2,
+      "trials_total": 5448
+    },
+    {
+      "asof": "2026-12-28",
+      "night": "2026-12-28",
+      "key": "crypto:BNB/USDT",
+      "promoted": false,
+      "n_candidates": 50,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 5779
+    },
+    {
+      "asof": "2026-12-28",
+      "night": "2026-12-28",
+      "key": "crypto:XRP/USDT",
+      "promoted": false,
+      "n_candidates": 50,
+      "vacuous": false,
+      "inert": 0,
+      "trials_total": 5612
     }
   ],
   "live_url": null,
@@ -346192,19 +346185,19 @@
         "track": "intraday",
         "label": "코인 장중",
         "calendar": "UTC",
-        "days": 18,
+        "days": 19,
         "vs": [
           {
             "bench": "crypto:BTC/USDT",
             "bench_name": "비트코인",
-            "n": 17,
-            "beta": 0.024,
-            "corr": 0.112,
-            "alpha_bp": -4.06,
-            "t": -0.33,
+            "n": 18,
+            "beta": 0.027,
+            "corr": 0.128,
+            "alpha_bp": -5.28,
+            "t": -0.46,
             "significant": false,
             "from": "2026-12-11",
-            "to": "2026-12-27"
+            "to": "2026-12-28"
           },
           {
             "bench": "us_stock:QQQ",
@@ -346218,12 +346211,12 @@
         "track": "futures",
         "label": "코인 선물",
         "calendar": "UTC",
-        "days": 5,
+        "days": 6,
         "vs": [
           {
             "bench": "crypto:BTC/USDT",
             "bench_name": "비트코인",
-            "n": 4,
+            "n": 5,
             "short": true
           },
           {
@@ -347247,7 +347240,7 @@
         "sell": 1
       }
     ],
-    "fetched_on": "2026-12-27",
+    "fetched_on": "2026-12-28",
     "filers_total": 20,
     "filers_seen": 17,
     "caveat": "13F 공시는 분기말 후 최대 45일 뒤에야 나오고 롱·미국주식만 담깁니다 — 우리가 보는 순간 그 매수는 최대 4.5개월 묵은 것이라, 저명 투자자가 '지금 사라'는 신호가 아니라 '지난 분기에 들고 있었다'는 참고입니다.",
@@ -347658,7 +347651,7 @@
       }
     ],
     "fetch": {
-      "on": "2026-12-27",
+      "on": "2026-12-28",
       "ok": true,
       "kept_previous": false,
       "filers_total": 20,
@@ -347849,7 +347842,7 @@
     "pairs": {
       "cadence:1h-15m": {
         "state": "표본 부족",
-        "n": 18,
+        "n": 17,
         "min_days": 20,
         "reason": "최소 20일 관찰 전에는 판정하지 않습니다",
         "experiment": "cadence_ladder",
@@ -347857,7 +347850,7 @@
       },
       "cadence:1h-5m": {
         "state": "표본 부족",
-        "n": 18,
+        "n": 17,
         "min_days": 20,
         "reason": "최소 20일 관찰 전에는 판정하지 않습니다",
         "experiment": "cadence_ladder",
@@ -347872,7 +347865,7 @@
       },
       "limit_shadow:market-limit": {
         "state": "표본 부족",
-        "n": 18,
+        "n": 17,
         "min_days": 20,
         "reason": "최소 20일 관찰 전에는 판정하지 않습니다",
         "experiment": "limit_shadow",
@@ -348497,8 +348490,8 @@
           "start": "2026-11-10",
           "first": "2026-11-10",
           "first_ever": "2026-11-10",
-          "last": "2026-12-26",
-          "n": 47,
+          "last": "2026-12-27",
+          "n": 48,
           "lost": false,
           "late_start": false
         }
@@ -348550,52 +348543,59 @@
   },
   "audition_gap": {
     "measured": true,
-    "nights": 132,
-    "latest_night": "2026-12-27",
+    "nights": 133,
+    "latest_night": "2026-12-28",
     "roster": 40,
     "threshold": 5,
-    "worst": 2,
-    "median": 1,
+    "worst": 3,
+    "median": 2,
     "never_seen": [],
     "starving": {}
   },
   "briefing": {
-    "date": "2026-12-27",
+    "date": "2026-12-28",
     "items": [
       {
         "cat": "증시",
-        "title": "“삼전닉스도 코스피도 더 갈 수 있다”…20년 가치투자 고수의 통찰 - 매일경제 마켓",
-        "source": "매일경제 마켓",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1TQXIzaVZWTlMtS3dMZEduN3JBYzRJOVg2eTNDalp2aTY3dzF4Ylh2bEh0VHpHbjUyMmpDSHNjQmtMRlU5alpGNUx2RVlpcGxXUmc?oc=5",
-        "time": "Sun, 27 Dec 2026 21:13:33 GMT"
+        "title": "코스피, 장초반 1%대 하락 5,200선 하회…코스닥도 약세 - 연합뉴스",
+        "source": "연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5yQl9zdDl4eVhQN1JiaWRPRXJnQXpUQmdUeVFhRzJkYS13ZEY4SXJvb1lFZWcxVTNfNVhSNUs2QjhvVUNwa3VEdHNXM1g2dk91VWQ5XzBGY3ozaknSAWBBVV95cUxQUk5HaDY2SkVGeEZFejZSVnVBY2lmUHpBRnVVY3QtaVhvOEpCREgxMkRRSzdQTURrVW5KSWpvVzBJYTRXR21UZF81NU42Q2ZsRUYxcWMteEhaX0FPYmREVlY?oc=5",
+        "time": "Mon, 28 Dec 2026 00:10:45 GMT"
+      },
+      {
+        "cat": "증시",
+        "title": "오늘의 증시 - MBC 뉴스",
+        "source": "MBC 뉴스",
+        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5rVDVXQVRyQmNCbU1QWU5GNjIyX1JFZi1Vcko0TjIzYmpHR3FIXzluN0VoZ0tPQWtXejEwVkw3TjNiRVJWRVFDQjN1US1wVzFpM2NTMHlkaGhJZTdiRm9UclFyMUxWR2doclNxZHc5V2xwNDNrZDdwdNIBeEFVX3lxTE1LRzFhLXJUaUVmNHpKUzZnSm5wb2xESzdSeF9mTFAtTV8zTE9uVl9aeFVOME9lbXNIMXlnaXdOYzMxQlJaWEN5VVoxR1Q0QnRjVGhJeGtoZTZiSTBPbnhETmMxZnVsdHg5ZTlVbVQyX1lwLVNsNXZqNQ?oc=5",
+        "time": "Mon, 28 Dec 2026 00:42:32 GMT"
+      },
+      {
+        "cat": "증시",
+        "title": "[속보] 코스피, 1.40% 내린 5,173.20 개장…코스닥도 하락 출발 - 연합뉴스TV",
+        "source": "연합뉴스TV",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yWEcxRTNqTFVYUjBiazJteTE4TU9pbnBZejM4TGRSM0dPQnFKdENtSUt1dzdPYlNFbTRiaUEwVWN0STh2b2xSTWVyQi01dzlmNm1XNHRjV0FRd3dqOWF1c2FmcWMxSG8?oc=5",
+        "time": "Mon, 28 Dec 2026 00:08:00 GMT"
       },
       {
         "cat": "증시",
         "title": "“10번 중 7번 올랐다는데”…산타 안 오는 코스피, ‘1월 효과’ 기대감 - 경향신문",
         "source": "경향신문",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE14ZnVnSWFpazRzaFNvMlQ3S1FsaE1teXZYSTN0T3V2NUM4Xzlsem5JMWVnVzJodVN3QldrNzk2OW9rUWFDTVRNcFZWcEdwbU9yRjdpalVtTHRoZ9IBX0FVX3lxTFBPMU9ianMtazVsUnNpV29PdVRkbEtrbGZpOWdrVUd4bmk0VGNCTVZfVkdxZFA1a1ZNVEJ5ZEZneFpXSU1xSzRvZnJPWlk0NHVGZ0ZaQTlkYVdnbl9TekNB?oc=5",
-        "time": "Sun, 27 Dec 2026 21:00:00 GMT"
-      },
-      {
-        "cat": "증시",
-        "title": "증시 반등 기대? '빚투' 15거래일 연속 증가 - MBC 뉴스",
-        "source": "MBC 뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE82UnRPY0tDVVM0N0ppbU55a3BvdFdxZ0lEdzgyWTNTT0MtV0FhUTVHSFRqM05FeTQ4NEJRVGczUlV3ei1xRW15ak53ajJveTlFV0swMjdWX2J5dGREY2tyemF0QjNyLXRWZVRiZkRqS3NQVjZ3Mzh0MUdn0gF6QVVfeXFMTW5IX0M1NF81anFpVk40emdCU2NZTnJtUVpwckRKb3IyOUtsVlRrNHZYSUgwa0Z2bXBqUEFTc1ZlYmgwM2JUcEZJWDdYY2FRVHdSeW9UdUZJZkpwdTV5TTNlY1RTOUJuYzZ2dTNRXzYtTEY5Q0NOZ3o3Z0E?oc=5",
-        "time": "Sun, 27 Dec 2026 11:12:33 GMT"
-      },
-      {
-        "cat": "증시",
-        "title": "[2026 결산-금융] 9000선 찍은 증시부터 금융권 해킹까지…격랑 속 금융시장 - 한양경제",
-        "source": "한양경제",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE5IMUVUTjJzRnNtWmVmUkN1TmlGTndZQVI3M1JyUk5LX1Q0UnJZMjRCNlJhMkQ3VDB2bldPUzJObXlqSkdpOENfbDhQOUVSWDFkNWJzWW5KR0NkRlhZaEpRRnczTGZaeEdMVDJrQUJJT1FBdw?oc=5",
-        "time": "Sun, 27 Dec 2026 09:13:06 GMT"
+        "time": "Mon, 28 Dec 2026 01:19:00 GMT"
       },
       {
         "cat": "금리·환율",
-        "title": "트럼프 \"연준은 美 최대의 적…금리, 세계에서 가장 낮아야\"(상보) - KB Think",
+        "title": "[채권금리 POLL] \"최근 금리 낙폭 과도해\"…반등 내다본 전문가들 - 연합인포맥스",
+        "source": "연합인포맥스",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93VkZYZzlmNlN0eXM2VGxjdi0zT3FRcTJHRGNKek5xcDZPU29NNWhjbHRaS21tcnU4QVVfX2xjNFIwcXBabVV4SHVIM0dkZHJnS2gwRTdSbkhDanJqYXliRXlfb3M1TFpGdFRJQUZpZ20?oc=5",
+        "time": "Mon, 28 Dec 2026 01:00:02 GMT"
+      },
+      {
+        "cat": "금리·환율",
+        "title": "[환율 전망] 얇은 장 위로 배당을 타고 - KB Think",
         "source": "KB Think",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1pQUxWLTJvTXc0LVFvWjNJVmtLdUpoZl9BM3k0Qzljb3ozNkkxMWhqX2IzV3NIV21oX3NfdTFfMmRYWEE3Xzk3eWUxNm82NWlic1Q5d242SktKRkZPamJtbXZPTTJlcFNfV0ZJb3JZdExxdw?oc=5",
-        "time": "Sun, 27 Dec 2026 22:32:05 GMT"
+        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBqSUhYbWZXMlRJUmdpUkRvOVdmMS0zZEVlS0I0UzJMYkd2dUVQWktLWTc5aUFXNV8xNnc4MWNDei01Qzh0cnpmVWd5VVAxTjlOTVl4UURkN29scGROS3g0NA?oc=5",
+        "time": "Mon, 28 Dec 2026 01:33:39 GMT"
       },
       {
         "cat": "금리·환율",
@@ -348606,25 +348606,17 @@
       },
       {
         "cat": "금리·환율",
-        "title": "한은 \"내년 물가·성장·금융안정 종합 고려해 기준금리 결정\" - 연합뉴스",
+        "title": "디지털엑스 \"내년 비트코인 우위 지속…금리·AI 핵심 변수\" - 연합뉴스",
         "source": "연합뉴스",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81V1d3UDNMdGhHdWVSWGFybDNPanlZenlSNVB0dS1kUkxScG01NXZDUVhYYk81WTVtMGx0ZENGazdSdEg0Zm14M2toYTZiZVQyMVpTM25BUTJLb0nSAWBBVV95cUxQRkVnSUgwdWxXTElsM3BOeUpqc3ozSGsxRF92TUh4OHlTandIeUMwOEFVcU1mY25VTXc2VVJMWlBjeTJSYzNwWEhRVGxURmpHRENZT3BOYklQT1hEX3BGdzg?oc=5",
-        "time": "Sun, 27 Dec 2026 03:00:01 GMT"
-      },
-      {
-        "cat": "금리·환율",
-        "title": "삼성전자 배당락에 美 금리인상까지 … 증시 올해 마지막 고비 넘을까 - 매일경제",
-        "source": "매일경제",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1GeVl1YjlEbWQ5QWZOSXVEZ3RERVpFZ0JDYnRYdEZVR1A4Q1dXRFg0T1Nab082TWJYYVAtQlRCMEVUeUI0Rk4wU29aempLamNKUWc?oc=5",
-        "time": "Sun, 27 Dec 2026 19:30:00 GMT"
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5kOUYwdzVDdnlWM1Y0MkFJWmhVYnhuUDJ2bHctWVJxR0tjNG5XM0NvNGZwb012Q1Q2d1p0QjFfNDNUelhMRUpFeHBta05Cc1c2SnJPS1lXWlh6NDjSAWBBVV95cUxNMnZpdl9EbjQycTBJejFpQkZ4eW5ETzZyRmpZbnQwQ2VEVGxJUjF0Vk90Ry03RXBmS2RmUFdOemF4c1g4NGk3QnN3Rm1YRDJwWEsxblY0NDhjcUVzZDhNSVo?oc=5",
+        "time": "Mon, 28 Dec 2026 01:45:16 GMT"
       },
       {
         "cat": "코인",
         "title": "비트코인(BTC) 5,105개→이더리움(ETH) 16만4,145개 바꾼 고래…74%는 스테이킹 - 제민일보",
         "source": "제민일보",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mMlFaaExwdnhvSjRHc29ESU9CclZWc29EU0NxSXF5eHhXVWlQbGVGTEtYNHZlbVBveXhEa3lra200eFpGRGU2RzdjcU80YmJzRXZYcjFLTWpobmhtd3JHa1JPNlFWVEE?oc=5",
-        "time": "Sat, 26 Dec 2026 15:14:06 GMT",
-        "sym": "crypto:ETH/USDT"
+        "time": "Sat, 26 Dec 2026 15:14:06 GMT"
       },
       {
         "cat": "코인",
@@ -348650,19 +348642,27 @@
       },
       {
         "cat": "종목",
-        "title": "비트코인 대기 거래 17만건 넘어…'급한 송금' 수수료는 18센트 - 제민일보",
-        "source": "제민일보",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jTHFSWXVscmplSVZENmpxQ0d1cmNXTnV6TWsyUmlWandIQkJELThHMkZWQjZxajhwS1NhalV0aEc4WXNFQjBtUVJ1czVRNDdfcFNHVUtPbkFfal9mZ0FoeDNVYXlpbmM?oc=5",
-        "time": "Sun, 27 Dec 2026 20:17:59 GMT",
+        "title": "‘사상 최장’ 비트코인 약세…4만9천달러 횡보 - 마켓인",
+        "source": "마켓인",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FNE0zeHpoMXFudF9TWkhUX0tVQXJsX25xMFVEV2lRUGRtMVVkWTRYcGhKMnhsMGdSZTZaMF9hQmY3SVp4dmlXaE4yUVVzcTBPTDY4M1E5TVd4YzMzelRTYXZXNXQyblV4bG44NWlsX2xTOUk?oc=5",
+        "time": "Sun, 27 Dec 2026 23:14:45 GMT",
         "sym": "crypto:BTC/USDT"
       },
       {
         "cat": "종목",
-        "title": "비트코인 '대폭락 공포'…'창시자, 현금화·이동 가능성' 제기 外 [글로벌 비즈 브리핑] - SBS Biz",
-        "source": "SBS Biz",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1HMzRXeGU4NGRBWmFMSENPVVdnRHlDX09yVWJmMkZZYzFLa2pUc2VPQXNtYXotbVpNZlBpX1lOREt1NG1ieTM2eXJZMXBRR1pwaTJB0gFYQVVfeXFMTi1NOFpaR3FYT1JVS2liekUzLXBObGY4RFhMNVc5OFJpSzI2U2hPRjV6Z2VzWXVnMHB3WnVUZUhlVENOZjZpTzU2X3ZkNXVUNmY1ZU5RQnJXdg?oc=5",
-        "time": "Sun, 27 Dec 2026 19:43:00 GMT",
+        "title": "美 비트코인 현물 ETF에 돌아온 자금…크리스마스 주간 첫 순유입 - 지디넷코리아",
+        "source": "지디넷코리아",
+        "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xMjBPb09vajBKTnA3akxkQ2JoNlpyMWxqc1lycUcyVVhieDdlcWV6ZzhqRWdCLWJmMXNaaXo3OEZ5ZEZYMTZXcUhVYjlGcVQxN3BoSG5B?oc=5",
+        "time": "Mon, 28 Dec 2026 00:56:13 GMT",
         "sym": "crypto:BTC/USDT"
+      },
+      {
+        "cat": "종목",
+        "title": "솔라나·이더리움 등 멀티체인 지갑서 대량 탈취…800 이더리움(ETH) 토네이도 캐시로 - 제민일보",
+        "source": "제민일보",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9QVzk4ZFdwUVpEQUhVbV9rSW1ENzZLQ3paVXAzeWNDaVk1VDVSZGRZNHV0QUlLZGRrNkkyMEg1Ul9OUW5OSkR4RXg2c0tCQmdLSmVvMlFscnowV0pHMGhFTTM4TXRVU3c?oc=5",
+        "time": "Sun, 27 Dec 2026 04:17:57 GMT",
+        "sym": "crypto:ETH/USDT"
       },
       {
         "cat": "종목",
@@ -348682,27 +348682,19 @@
       },
       {
         "cat": "종목",
-        "title": "28일, 삼성전자 배당 마지막 기회…살까말까 - 스트레이트뉴스",
-        "source": "스트레이트뉴스",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zRDRuNHFCb3dPV2FLWkd0SGhIYjJxZWdMOTNERlhvSTN1cDVpc3NxOFZva3JPSzZNX2FEdEZWOXhleEhqcTk5STlFV25ZZ1d0LWhkVVVHSjFkUEJCLWtCM1NQTG00Ung1UzVEd2xXUFZuLTjSAXdBVV95cUxOYmZXU0VycU1rZEZGWENfTDlpeUFEYmxidFh6dkhzSjVqNjEyWV9kb2tmeFYzNjJUNXpndG9pdEk1Wk1VWk1vR0NJZURXdlRaLTV3VGdYTm1fRjE2VG5fdUQ2VHFBd0tmUHBtdmJBcVpDTDBVa1NJaw?oc=5",
-        "time": "Sat, 26 Dec 2026 11:56:55 GMT",
+        "title": "삼성전자 목표가 낮춘 iM증권, \"그래도 58% 상승 여력\" - 비즈워치",
+        "source": "비즈워치",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBNcGpVU2kxbGx6dHpFM1J0cnozX3A3MENfczlMdGp0dGpqNEE1MVcyVWdJSXBxOFJTTVdzRVlmRFFCVmprZG9SWHk3cW9uX3FpM05TU1pZeEdFa0xoeUtQLW1JVExMWl9zUUE?oc=5",
+        "time": "Mon, 28 Dec 2026 02:00:02 GMT",
         "sym": "kr_stock:005930.KS"
       },
       {
         "cat": "종목",
-        "title": "삼성전자 주가 전망 2026: 증권가 목표주가 23만 ~ 60만 원, 시각차가 벌어진 이유 - Mitrade",
-        "source": "Mitrade",
-        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNUEZBaDJhYU1lSV81ZHpzQVhwS3kzUFFSZV9WS1hqdzdQYWc0NU9aVDFsV1Rwb0h4aVBldG90UHRxX2lqNDJJR2YwYnhweHAzZ05NMkxYaHZMSk9WVnJWakhuWFZMdC1VbVhPdHZpb2UwVzlua00yTE13ZTVYeDc0allkWVNXaGZEdWxPeEhn?oc=5",
-        "time": "Thu, 24 Dec 2026 08:00:00 GMT",
+        "title": "배당 막차 날 삼성전자 약세…iM證 \"목표가 낮췄지만 상승여력 충분\" - 매일일보",
+        "source": "매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BZnA4RzJWXy1YNElQOGJIY2xEVlF2VEo2dmNMQWlHVV92U0JNcGNxVDBUSldnTVdGeEI4TGViRU5hdWhVTlRXbjBEdWE0QzZNWGRObGw0VDlzeTQtTUdQcVVFd3Q?oc=5",
+        "time": "Mon, 28 Dec 2026 01:30:17 GMT",
         "sym": "kr_stock:005930.KS"
-      },
-      {
-        "cat": "종목",
-        "title": "교보증권, 코스피200 지수 기초자산 월지급식 ELB 공모 外 - 리얼캐스트",
-        "source": "리얼캐스트",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBndEVtWHNEY0d2YkQ2MVdvWERLZ19PelRWOW9rU0pRQnowb050WGRwUUg3MC1jeUdhdTRnS1gwNDZoZWJtX1d4eGtXXzhOSVY5aldYcEU2RF9qaTNqOVdmcXd0M3FNU2g50gFsQVVfeXFMT05kbmtqN3hMTVN4SWJTQ0k5b08xbll3UVpfb0RBQXVleEtKdDJhUjFSNmhMMjhadENCS3hoamFQdHpsdGs5NFJpSnZDUHRvMk9VamY3UG9HaHZicW1CcmYyTl84RmhJX3Z3Nk9H?oc=5",
-        "time": "Sun, 27 Dec 2026 04:24:20 GMT",
-        "sym": "kr_stock:069500.KS"
       },
       {
         "cat": "종목",
@@ -348710,6 +348702,14 @@
         "source": "Chosunbiz",
         "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQdGJadGhJVkdXTGR6YW83XzdXSTRiSnFUQVJjY1AzWlU5RDlnQXJnUnpxMDVlYWlzQ0RLLUNZVWdZc1NtWmo5SEprbVdQYTFEZmRvSzBlaFB4Q3dzb3Q4blEzTndVN241TVItQTNhZFdwc19nMkM4M0Etc0R6NFlheUVlUWdRak140gGcAUFVX3lxTE5LNWJBMDd2OWkyQVFxN0lyMklGUkd3VEZoYVdhWEM0T2taS2tKaEFmMzRTRlJwRjVES3NtdHcxU1p6ZFNRUERHTTIxTG1XQUZ1cXpfRUZaVUJsalI2RzRpamxFbzBVOG9pZ2o2NWMtUFIyVjV5VU80SXY2UXc5dzFXQ1k4OThUdW1RazNBSlBadlJBOGt5OUx4cU9wSw?oc=5",
         "time": "Thu, 10 Dec 2026 08:00:00 GMT",
+        "sym": "kr_stock:069500.KS"
+      },
+      {
+        "cat": "종목",
+        "title": "교보증권, 코스피200 연계 월지급식 ELB 공모 - 매일일보",
+        "source": "매일일보",
+        "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5fMkg1MHRZRVdlcmphbUc1MmQ4Mnd2UWh3ZlVOQ0FaNTkwVWNVbnFRcGp1QU94NF9FMlo4VVJRR1RkWjhzZWJMMXJzWHpFa3lrc1FUbWRLS3Zxa2E5ZFpmTjI5SzU?oc=5",
+        "time": "Thu, 24 Dec 2026 00:52:54 GMT",
         "sym": "kr_stock:069500.KS"
       },
       {
@@ -348722,10 +348722,10 @@
       },
       {
         "cat": "종목",
-        "title": "AI는 주가를 맞혔는데, 나는 왜 돈을 잃었을까? - 데일리바이트",
-        "source": "데일리바이트",
-        "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZWQ0UlpNYUk2cDg0WWw1eGNvdW4zQmZFZnNXenJMaE9jU1Z4TW5fSHA0RmF2SzZ1RldFeVJUU0d4SnFDbG9qcUMyN3ZDeno4aXJiY0FCazQ3NnIwUWlMalh4YzRKN0xzbzhsYkozak5NMFVqSlFSVzhUUl9ZVzhUQ2FmOHVFd0xidHhldlRzVmJMUm1VLXhqby1HY2Rsc1d5QmRwSDNwVy0wLWpDM2xHN1hTQjVZVU53QUpSWkFNNXdQMm9VNmJ2dQ?oc=5",
-        "time": "Sun, 27 Dec 2026 15:01:18 GMT",
+        "title": "엔비디아 공급사, 2027년 NVDA 주가 상승 움직임 - BeInCrypto",
+        "source": "BeInCrypto",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1LQWplRjE3ZzJhaEdWdUVvOUFCdGJzVXE5alpMUjVtV0Z2cldSS2M3RGp4dnpwZ2JpNV9DWk5NdDU0TmxIdjhtd1FEUDVwaTZPY3o2aDRfbmlxM0h5M0lfaTBZNTRqYUhRUWt4dw?oc=5",
+        "time": "Sun, 27 Dec 2026 23:00:00 GMT",
         "sym": "us_stock:NVDA"
       },
       {
@@ -348746,18 +348746,18 @@
       },
       {
         "cat": "종목",
-        "title": "[증시 PICK] 미국에선 166만원인데 한국에선 117만원…SK하이닉스 주가 왜 이렇게 다를까 - 데일리25",
-        "source": "데일리25",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9JUHo2RGI4REVxb3RRUDVRQlFqYkZVZ3RocHNYRmpFTW9fT1FQUktZdGpnUFRIbkxJUmRycGhjcWQzd0ZvMkEzZU1fRHp3MUw3RVo3WTNTaEY5ZjRvMHFnaHhMeVRoTmpEcmlQX0xB?oc=5",
-        "time": "Sun, 27 Dec 2026 18:40:00 GMT",
+        "title": "[2027 미국 증시 전망] AI 수익성 의구심에 긴축 부담까지…월가, 내년 증시 전망 줄하향 - 투데이신문",
+        "source": "투데이신문",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB4VFl3RklKWklHY3YxUGtIam1PVkhGWmZLcEttakdSWE0xRUJ4OXIxdkpPbml5eUhxVk41WXlKTmRtWkw0M21tekdfVnctY2V3cDFueTF2cU9hcEdzd1U0QlBydmswZHREbTln0gFvQVVfeXFMTy10R3lDMXdmaWNWczc2WG9xbnlnbDFCMkRiV1NzTHk2OXpqOEJGOGZMaVlrbE9TaVF1cVZtdlRwRzlzZTBjNkdIdkg4MmpudVRVUzZjU1p4Wlp5aGMwTnVINjE1eTI1ZG5MUGhuQ3c0?oc=5",
+        "time": "Mon, 28 Dec 2026 00:19:11 GMT",
         "sym": "us_stock:SPY"
       },
       {
         "cat": "종목",
-        "title": "내년 미국 증시 전망 양극화…S&P500 7000~9000 - 전남일보|진일보",
-        "source": "전남일보|진일보",
-        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5ITDM3ZTlBLVh5TjhtODBMVk9ZMlNrMUVJX00wNldvT2VVbUFTdEx0NWV1N2R1cW9XcDkwWVZjemdrM3RpRnJVRmlIUW9LNzJCclZMSG9mSzVnMXZ1UGJxVUpwQXJtZVBLcExkR0s4SQ?oc=5",
-        "time": "Fri, 25 Dec 2026 02:34:39 GMT",
+        "title": "美증시 가치주, 성장주 이겼다…닷컴버블 이후 연간 최대폭 역전 - 연합뉴스",
+        "source": "연합뉴스",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9HS1kyRjR1SzBDMU93X3EyRHZJcjZ4dHVFWnlzTU1BeWVOLV9jWGJHWlU0WnNQc3lSeHd0dm1hVUhvcTNTUjBzaWFRNklqRFFtRHRZNXZMdWFPd1XSAWBBVV95cUxQUGttelpxNVh2ZUliZm9JNUhRRlNqUnlCTzRZTlZqOUxkc3B0VHVSMHc0YXhFMG9zTUJoMVhaM2ZRNDdqTVlBQkZGNTZSWmIybE5CME96andJZlY5RWdCbGE?oc=5",
+        "time": "Sun, 27 Dec 2026 23:48:06 GMT",
         "sym": "us_stock:SPY"
       }
     ],
@@ -348820,7 +348820,7 @@
   "generation": {
     "feature_set": "fs8:+fredmacro/krw1/opt17:b15f",
     "since": "2026-08-13",
-    "days": 136,
+    "days": 137,
     "target_days": 90,
     "versions": [
       {
@@ -348891,17 +348891,18 @@
   "run_health": {
     "retrain": {
       "date": "2026-12-28",
-      "runs": 1,
-      "ok": 0,
+      "runs": 3,
+      "ok": 5,
       "failed": 0,
-      "skipped": 40,
-      "ok_keys": [],
-      "skipped_keys": [
+      "skipped": 35,
+      "ok_keys": [
         "crypto:BNB/USDT",
         "crypto:BTC/USDT",
         "crypto:ETH/USDT",
         "crypto:SOL/USDT",
-        "crypto:XRP/USDT",
+        "crypto:XRP/USDT"
+      ],
+      "skipped_keys": [
         "kr_stock:000660.KS",
         "kr_stock:005380.KS",
         "kr_stock:005930.KS",
@@ -348946,17 +348947,18 @@
     },
     "paper": {
       "date": "2026-12-28",
-      "runs": 2,
-      "ok": 0,
+      "runs": 3,
+      "ok": 5,
       "failed": 0,
-      "skipped": 40,
-      "ok_keys": [],
-      "skipped_keys": [
+      "skipped": 35,
+      "ok_keys": [
         "crypto:BNB/USDT",
         "crypto:BTC/USDT",
         "crypto:ETH/USDT",
         "crypto:SOL/USDT",
-        "crypto:XRP/USDT",
+        "crypto:XRP/USDT"
+      ],
+      "skipped_keys": [
         "kr_stock:000660.KS",
         "kr_stock:005380.KS",
         "kr_stock:005930.KS",
@@ -349124,6 +349126,12 @@
         "equity": 10216.11,
         "deposit": null,
         "n_days": 7
+      },
+      "2026-12-28": {
+        "return_pct": -0.14,
+        "equity": 10201.87,
+        "deposit": null,
+        "n_days": 1
       }
     },
     "crypto:BTC/USDT": {
@@ -349252,6 +349260,12 @@
         "equity": 9594.07,
         "deposit": null,
         "n_days": 7
+      },
+      "2026-12-28": {
+        "return_pct": -0.18,
+        "equity": 9577.15,
+        "deposit": null,
+        "n_days": 1
       }
     },
     "crypto:ETH/USDT": {
@@ -349380,6 +349394,12 @@
         "equity": 9983.29,
         "deposit": null,
         "n_days": 7
+      },
+      "2026-12-28": {
+        "return_pct": 0.0,
+        "equity": 9983.29,
+        "deposit": null,
+        "n_days": 1
       }
     },
     "crypto:SOL/USDT": {
@@ -349508,6 +349528,12 @@
         "equity": 9495.12,
         "deposit": null,
         "n_days": 7
+      },
+      "2026-12-28": {
+        "return_pct": 0.0,
+        "equity": 9495.12,
+        "deposit": null,
+        "n_days": 1
       }
     },
     "crypto:XRP/USDT": {
@@ -349636,6 +349662,12 @@
         "equity": 9386.02,
         "deposit": null,
         "n_days": 7
+      },
+      "2026-12-28": {
+        "return_pct": 0.0,
+        "equity": 9386.02,
+        "deposit": null,
+        "n_days": 1
       }
     },
     "kr_stock:000660.KS": {
@@ -354128,10 +354160,10 @@
     }
   },
   "crosssection": {
-    "asof": "2026-12-27",
+    "asof": "2026-12-28",
     "days": [
       "2026-12-24",
-      "2026-12-27"
+      "2026-12-28"
     ],
     "in_sample": true,
     "note": "챔피언을 뽑은 것과 같은 데이터에서 잰 값입니다(인샘플). 종목 간 상관이 있어 유효 표본은 종목 수보다 작습니다.",
@@ -354139,26 +354171,26 @@
       "n": 40,
       "wins": 25,
       "win_rate": 0.625,
-      "sharpe_mean": 0.2408,
-      "sharpe_sd": 0.5612,
-      "t": 2.7141
+      "sharpe_mean": 0.2412,
+      "sharpe_sd": 0.562,
+      "t": 2.7138
     },
     "stocks": {
       "n": 35,
       "wins": 22,
       "win_rate": 0.6286,
-      "sharpe_mean": 0.277,
-      "sharpe_sd": 0.5599,
-      "t": 2.9268
+      "sharpe_mean": 0.2778,
+      "sharpe_sd": 0.5607,
+      "t": 2.9309
     },
     "markets": {
       "crypto": {
         "n": 5,
         "wins": 3,
         "win_rate": 0.6,
-        "sharpe_mean": -0.0123,
-        "sharpe_sd": 0.5609,
-        "t": -0.049
+        "sharpe_mean": -0.0152,
+        "sharpe_sd": 0.5597,
+        "t": -0.0609
       },
       "kr_stock": {
         "n": 12,
@@ -354172,9 +354204,9 @@
         "n": 23,
         "wins": 13,
         "win_rate": 0.5652,
-        "sharpe_mean": 0.1173,
-        "sharpe_sd": 0.4391,
-        "t": 1.2811
+        "sharpe_mean": 0.1185,
+        "sharpe_sd": 0.4411,
+        "t": 1.2882
       }
     },
     "symbols": [
@@ -354299,14 +354331,6 @@
         "sharpe": 0.4966
       },
       {
-        "key": "crypto:BNB/USDT",
-        "market": "crypto",
-        "bars": 800,
-        "asof": "2026-12-27",
-        "total_return": 0.066191,
-        "sharpe": 0.4392
-      },
-      {
         "key": "us_stock:NVDA",
         "market": "us_stock",
         "bars": 800,
@@ -354315,10 +354339,18 @@
         "sharpe": 0.4326
       },
       {
+        "key": "crypto:BNB/USDT",
+        "market": "crypto",
+        "bars": 800,
+        "asof": "2026-12-28",
+        "total_return": 0.064699,
+        "sharpe": 0.4303
+      },
+      {
         "key": "crypto:XRP/USDT",
         "market": "crypto",
         "bars": 800,
-        "asof": "2026-12-27",
+        "asof": "2026-12-28",
         "total_return": 0.066684,
         "sharpe": 0.3315
       },
@@ -354334,9 +354366,17 @@
         "key": "crypto:ETH/USDT",
         "market": "crypto",
         "bars": 800,
-        "asof": "2026-12-27",
+        "asof": "2026-12-28",
         "total_return": 0.06345,
         "sharpe": 0.3077
+      },
+      {
+        "key": "us_stock:GOOG",
+        "market": "us_stock",
+        "bars": 800,
+        "asof": "2026-12-24",
+        "total_return": 0.034762,
+        "sharpe": 0.2401
       },
       {
         "key": "us_stock:EEM",
@@ -354345,14 +354385,6 @@
         "asof": "2026-12-24",
         "total_return": 0.029092,
         "sharpe": 0.1851
-      },
-      {
-        "key": "us_stock:GOOG",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-24",
-        "total_return": 0.021338,
-        "sharpe": 0.1612
       },
       {
         "key": "kr_stock:105560.KS",
@@ -354403,14 +354435,6 @@
         "sharpe": -0.0801
       },
       {
-        "key": "us_stock:AMZN",
-        "market": "us_stock",
-        "bars": 800,
-        "asof": "2026-12-24",
-        "total_return": -0.041286,
-        "sharpe": -0.1123
-      },
-      {
         "key": "us_stock:VGK",
         "market": "us_stock",
         "bars": 800,
@@ -354419,12 +354443,12 @@
         "sharpe": -0.1243
       },
       {
-        "key": "crypto:BTC/USDT",
-        "market": "crypto",
+        "key": "us_stock:AMZN",
+        "market": "us_stock",
         "bars": 800,
-        "asof": "2026-12-27",
-        "total_return": -0.033103,
-        "sharpe": -0.2444
+        "asof": "2026-12-24",
+        "total_return": -0.055981,
+        "sharpe": -0.1638
       },
       {
         "key": "us_stock:QQQ",
@@ -354433,6 +354457,14 @@
         "asof": "2026-12-24",
         "total_return": -0.086247,
         "sharpe": -0.2448
+      },
+      {
+        "key": "crypto:BTC/USDT",
+        "market": "crypto",
+        "bars": 800,
+        "asof": "2026-12-28",
+        "total_return": -0.033787,
+        "sharpe": -0.2502
       },
       {
         "key": "us_stock:EWJ",
@@ -354494,7 +354526,7 @@
         "key": "crypto:SOL/USDT",
         "market": "crypto",
         "bars": 800,
-        "asof": "2026-12-27",
+        "asof": "2026-12-28",
         "total_return": -0.056992,
         "sharpe": -0.8955
       }
@@ -354533,10 +354565,10 @@
       "bars": 800,
       "asof": "2026-12-27",
       "dsr": 2.474289884091263e-09,
-      "pbo": 0.6984126984126984,
+      "pbo": 0.6428571428571429,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.16974874074532398,
-      "cpcv_min_sharpe": -1.8584614361417153,
+      "cpcv_worst_return": -0.18203699710564214,
+      "cpcv_min_sharpe": -2.1605155832612586,
       "skipped": null,
       "peak_only": true
     },
@@ -354544,11 +354576,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.00048724844692776825,
-      "pbo": 0.09126984126984126,
+      "dsr": 0.0004875033750300073,
+      "pbo": 0.06746031746031746,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.15643239972802314,
-      "cpcv_min_sharpe": -0.8030069485495698,
+      "cpcv_worst_return": -0.1564145635210079,
+      "cpcv_min_sharpe": -0.8029069339835457,
       "skipped": null,
       "peak_only": false
     },
@@ -354571,8 +354603,8 @@
       "dsr": 5.312852602301632e-09,
       "pbo": 0.015873015873015872,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.1217608258807612,
-      "cpcv_min_sharpe": -1.5064836803008839,
+      "cpcv_worst_return": -0.12219090628924534,
+      "cpcv_min_sharpe": -1.5123046886287572,
       "skipped": null,
       "peak_only": true
     },
@@ -354595,8 +354627,8 @@
       "dsr": 7.191397266226307e-05,
       "pbo": 0.40476190476190477,
       "cost_basis_bp": 15.0,
-      "cpcv_worst_return": -0.12364411910885797,
-      "cpcv_min_sharpe": -1.4423652392986825,
+      "cpcv_worst_return": -0.12349013833463451,
+      "cpcv_min_sharpe": -1.4404246400098137,
       "skipped": null,
       "peak_only": false
     },
@@ -354604,11 +354636,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.0006871039953812996,
+      "dsr": 0.0006867009257182644,
       "pbo": 0.12301587301587301,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.028344624580170286,
-      "cpcv_min_sharpe": -0.1418538116667481,
+      "cpcv_worst_return": -0.028345744746642088,
+      "cpcv_min_sharpe": -0.14190772131796217,
       "skipped": null,
       "peak_only": false
     },
@@ -354616,11 +354648,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.05576740285955656,
+      "dsr": 0.05577947551649737,
       "pbo": 0.7103174603174603,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.08168831365845997,
-      "cpcv_min_sharpe": -0.413731300440511,
+      "cpcv_worst_return": -0.08168830558173157,
+      "cpcv_min_sharpe": -0.4137317672304549,
       "skipped": null,
       "peak_only": true
     },
@@ -354628,11 +354660,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.0015789452151686034,
+      "dsr": 0.0015773294694182982,
       "pbo": 0.7777777777777778,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.013724786153257229,
-      "cpcv_min_sharpe": -0.09856631467982933,
+      "cpcv_worst_return": -0.013643746129559098,
+      "cpcv_min_sharpe": -0.0978105222228698,
       "skipped": null,
       "peak_only": false
     },
@@ -354640,11 +354672,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 2.0681101794983725e-05,
+      "dsr": 2.0696026440336635e-05,
       "pbo": 0.8809523809523809,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1396217549152472,
-      "cpcv_min_sharpe": -0.8695643648613536,
+      "cpcv_worst_return": -0.1397929692465819,
+      "cpcv_min_sharpe": -0.8708513929741177,
       "skipped": null,
       "peak_only": false
     },
@@ -354686,11 +354718,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.02434474805195519,
+      "dsr": 0.02433657689863783,
       "pbo": 0.4166666666666667,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": 0.03498831366254218,
-      "cpcv_min_sharpe": 0.2065942017696063,
+      "cpcv_worst_return": 0.03498570351925512,
+      "cpcv_min_sharpe": 0.20658127992847025,
       "skipped": null,
       "peak_only": false
     },
@@ -354698,11 +354730,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.016489189858069964,
-      "pbo": 0.7142857142857143,
+      "dsr": 0.016500243849887297,
+      "pbo": 0.8095238095238095,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": 0.0009133885863488178,
-      "cpcv_min_sharpe": 0.03397913949370079,
+      "cpcv_worst_return": 0.012334242529287165,
+      "cpcv_min_sharpe": 0.10049416945906954,
       "skipped": null,
       "peak_only": false
     },
@@ -354710,11 +354742,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.007769874107031782,
-      "pbo": 0.4166666666666667,
+      "dsr": 0.007771962712598057,
+      "pbo": 0.3968253968253968,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": 0.015235427956535208,
-      "cpcv_min_sharpe": 0.1385962448928764,
+      "cpcv_worst_return": 0.015232169232000325,
+      "cpcv_min_sharpe": 0.13857278364169698,
       "skipped": null,
       "peak_only": false
     },
@@ -354722,11 +354754,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 2.3483088352538317e-05,
+      "dsr": 2.352939511196528e-05,
       "pbo": 0.05952380952380952,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": -0.07714783198628572,
-      "cpcv_min_sharpe": -0.7550050664446267,
+      "cpcv_worst_return": -0.07563192684499431,
+      "cpcv_min_sharpe": -0.7400668394619185,
       "skipped": null,
       "peak_only": true
     },
@@ -354734,11 +354766,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 1.2250476894681839e-05,
-      "pbo": 0.23015873015873015,
+      "dsr": 1.2248582059060098e-05,
+      "pbo": 0.3333333333333333,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": -0.0879007971130863,
-      "cpcv_min_sharpe": -0.8623315171234054,
+      "cpcv_worst_return": -0.08317936460603104,
+      "cpcv_min_sharpe": -0.8144615308454686,
       "skipped": null,
       "peak_only": true
     },
@@ -354746,11 +354778,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.00015693777673919662,
-      "pbo": 0.7698412698412699,
+      "dsr": 0.00015693080325301922,
+      "pbo": 0.746031746031746,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": 0.04981472919784191,
-      "cpcv_min_sharpe": 0.4399192031481573,
+      "cpcv_worst_return": 0.04981484436551309,
+      "cpcv_min_sharpe": 0.43991975398822847,
       "skipped": null,
       "peak_only": false
     },
@@ -354758,11 +354790,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.0034484040855656817,
-      "pbo": 0.28174603174603174,
+      "dsr": 0.003448781093828235,
+      "pbo": 0.3611111111111111,
       "cost_basis_bp": 14.0,
-      "cpcv_worst_return": 0.014942457114065721,
-      "cpcv_min_sharpe": 0.11045551254311818,
+      "cpcv_worst_return": 0.02460391171302212,
+      "cpcv_min_sharpe": 0.1688616077878269,
       "skipped": null,
       "peak_only": false
     },
@@ -354794,11 +354826,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 9.596179184612197e-09,
-      "pbo": 0.9087301587301587,
+      "dsr": 9.597174888131832e-09,
+      "pbo": 0.8293650793650794,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1109091203542103,
-      "cpcv_min_sharpe": -1.1253687987876153,
+      "cpcv_worst_return": -0.10995732212658349,
+      "cpcv_min_sharpe": -1.1093035865019554,
       "skipped": null,
       "peak_only": false
     },
@@ -354806,11 +354838,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 3.3980024904955997e-09,
+      "dsr": 3.407892246176658e-09,
       "pbo": 0.5952380952380952,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.1286640114272235,
-      "cpcv_min_sharpe": -2.0293835691006548,
+      "cpcv_worst_return": -0.13078293094825189,
+      "cpcv_min_sharpe": -2.0785536523539014,
       "skipped": null,
       "peak_only": true
     },
@@ -354818,11 +354850,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 1.275765656200134e-05,
+      "dsr": 1.2742034134205493e-05,
       "pbo": 0.007936507936507936,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.0630665774899809,
-      "cpcv_min_sharpe": -0.642153495739617,
+      "cpcv_worst_return": -0.038934679626965174,
+      "cpcv_min_sharpe": -0.41447876466048944,
       "skipped": null,
       "peak_only": true
     },
@@ -354830,23 +354862,23 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 1.418236761363545e-08,
-      "pbo": 0.503968253968254,
+      "dsr": 1.4183793528577127e-08,
+      "pbo": 0.4007936507936508,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.10713744162220662,
-      "cpcv_min_sharpe": -2.0467974759374927,
+      "cpcv_worst_return": -0.1110495538790679,
+      "cpcv_min_sharpe": -2.117043834582092,
       "skipped": null,
-      "peak_only": true
+      "peak_only": false
     },
     "us_stock:DBC": {
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.0014187035878766574,
+      "dsr": 0.0014199830204561503,
       "pbo": 0.2619047619047619,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.049856475056916816,
-      "cpcv_min_sharpe": -0.3337044589017292,
+      "cpcv_worst_return": -0.049798356232843455,
+      "cpcv_min_sharpe": -0.333280541343292,
       "skipped": null,
       "peak_only": true
     },
@@ -354854,11 +354886,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 9.165424628038155e-05,
-      "pbo": 0.8849206349206349,
+      "dsr": 9.169305644729508e-05,
+      "pbo": 0.8690476190476191,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.021396292449700538,
-      "cpcv_min_sharpe": -0.13707650164520357,
+      "cpcv_worst_return": -0.023322891125529877,
+      "cpcv_min_sharpe": -0.15061891186580467,
       "skipped": null,
       "peak_only": false
     },
@@ -354866,11 +354898,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 8.418909793522777e-05,
-      "pbo": 0.07936507936507936,
+      "dsr": 8.409087055644138e-05,
+      "pbo": 0.05555555555555555,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.02636181684721739,
-      "cpcv_min_sharpe": -0.14159528847213657,
+      "cpcv_worst_return": -0.028998611075357394,
+      "cpcv_min_sharpe": -0.1583763766613361,
       "skipped": null,
       "peak_only": true
     },
@@ -354878,11 +354910,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 4.907343920168561e-06,
-      "pbo": 0.7063492063492064,
+      "dsr": 4.907357534555956e-06,
+      "pbo": 0.6746031746031746,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.07027042646567738,
-      "cpcv_min_sharpe": -0.43544758174595233,
+      "cpcv_worst_return": -0.06958841260948234,
+      "cpcv_min_sharpe": -0.43117360677448424,
       "skipped": null,
       "peak_only": false
     },
@@ -354890,11 +354922,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 5.632839340463658e-06,
+      "dsr": 5.634896903805586e-06,
       "pbo": 0.3968253968253968,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.11237497413401054,
-      "cpcv_min_sharpe": -0.707254651809468,
+      "cpcv_worst_return": -0.11323262390250743,
+      "cpcv_min_sharpe": -0.7133297596285657,
       "skipped": null,
       "peak_only": false
     },
@@ -354902,23 +354934,23 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 2.1695941722410517e-05,
-      "pbo": 0.15079365079365079,
+      "dsr": 2.1702132327439116e-05,
+      "pbo": 0.15476190476190477,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.03297266856501446,
-      "cpcv_min_sharpe": -0.39852059667321343,
+      "cpcv_worst_return": -0.032937904174265564,
+      "cpcv_min_sharpe": -0.3979704500636339,
       "skipped": null,
-      "peak_only": false
+      "peak_only": true
     },
     "us_stock:EWJ": {
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.006523488115146581,
-      "pbo": 0.8928571428571429,
+      "dsr": 0.006523425387536752,
+      "pbo": 0.8174603174603174,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": 0.04770590093822169,
-      "cpcv_min_sharpe": 0.4154152826812688,
+      "cpcv_worst_return": 0.04769373874453242,
+      "cpcv_min_sharpe": 0.41532319144229635,
       "skipped": null,
       "peak_only": false
     },
@@ -354926,11 +354958,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 5.661403928602926e-05,
-      "pbo": 0.7341269841269841,
+      "dsr": 5.65601346711464e-05,
+      "pbo": 0.7222222222222222,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.0711314616662636,
-      "cpcv_min_sharpe": -0.3917322089828495,
+      "cpcv_worst_return": -0.07111027128162972,
+      "cpcv_min_sharpe": -0.39162192513118005,
       "skipped": null,
       "peak_only": false
     },
@@ -354938,11 +354970,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.003011043983299766,
+      "dsr": 0.0030182195472633344,
       "pbo": 0.8888888888888888,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.043082242667343396,
-      "cpcv_min_sharpe": -0.23999785843465504,
+      "cpcv_worst_return": -0.04308336417950287,
+      "cpcv_min_sharpe": -0.2400047931494421,
       "skipped": null,
       "peak_only": true
     },
@@ -354950,11 +354982,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.00029224853181625265,
+      "dsr": 0.0002925997564902638,
       "pbo": 0.3412698412698413,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.037937430429519914,
-      "cpcv_min_sharpe": -0.17793120597828746,
+      "cpcv_worst_return": -0.03793786832395196,
+      "cpcv_min_sharpe": -0.1779337413600716,
       "skipped": null,
       "peak_only": false
     },
@@ -354962,11 +354994,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.0001930312729415684,
+      "dsr": 0.00019323805998794352,
       "pbo": 0.8174603174603174,
       "cost_basis_bp": 6.0,
-      "cpcv_worst_return": -0.04878270569574672,
-      "cpcv_min_sharpe": -0.2295179783531986,
+      "cpcv_worst_return": -0.0487830350687285,
+      "cpcv_min_sharpe": -0.2295198934251229,
       "skipped": null,
       "peak_only": true
     },
@@ -354974,13 +355006,13 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.031487756197158046,
+      "dsr": 0.03148295402145973,
       "pbo": 0.03968253968253968,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": -0.06438025054230001,
-      "cpcv_min_sharpe": -0.3049939391987905,
+      "cpcv_worst_return": -0.060778144193750494,
+      "cpcv_min_sharpe": -0.2865803976881024,
       "skipped": null,
-      "peak_only": false
+      "peak_only": true
     },
     "kr_stock:132030.KS": {
       "strategy": "ml",
@@ -354998,11 +355030,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 4.2478759398889565e-10,
-      "pbo": 0.6349206349206349,
+      "dsr": 4.2447062531536517e-10,
+      "pbo": 0.626984126984127,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": -0.1695306765853376,
-      "cpcv_min_sharpe": -2.1362405261517803,
+      "cpcv_worst_return": -0.16660732642035714,
+      "cpcv_min_sharpe": -2.136238148738255,
       "skipped": null,
       "peak_only": false
     },
@@ -355010,11 +355042,11 @@
       "strategy": "ml",
       "bars": 800,
       "asof": "2026-12-24",
-      "dsr": 0.00016788337780815343,
-      "pbo": 0.8968253968253969,
+      "dsr": 0.0001680039032859737,
+      "pbo": 0.9007936507936508,
       "cost_basis_bp": 6.5,
-      "cpcv_worst_return": 0.021764193577070268,
-      "cpcv_min_sharpe": 0.17537397175972885,
+      "cpcv_worst_return": 0.011566709874941683,
+      "cpcv_min_sharpe": 0.1036051738640874,
       "skipped": null,
       "peak_only": true
     },
@@ -355038,9 +355070,9 @@
     "max_seats": 3,
     "cap": 3,
     "diversified": true,
-    "distinct_specs": 57,
-    "top_spec_share": 0.0647,
-    "weight_gap": 0.2151,
+    "distinct_specs": 56,
+    "top_spec_share": 0.0642,
+    "weight_gap": 0.2116,
     "weight_gap_measured": 40
   },
   "provable": {
