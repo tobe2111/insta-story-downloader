@@ -1,8 +1,8 @@
 {
-  "cash": 8656.11946378596,
-  "quantity": 3.9116569896722915,
+  "cash": 9755.839089090534,
+  "quantity": 0.054802460431834454,
   "avg_price": 287.3800048828125,
-  "last_bar": "2026-12-24 00:00:00",
+  "last_bar": "2026-12-28 00:00:00",
   "history": [
     {
       "date": "2026-08-18",
@@ -4530,11 +4530,63 @@
       "kelly_cap": 0.25,
       "bar_partial": null,
       "data_source": "yfinance"
+    },
+    {
+      "date": "2026-12-28",
+      "price": 285.760009765625,
+      "weight": 0.14,
+      "held_weight": 0.0016,
+      "fractional_lot": false,
+      "equity": 9771.5,
+      "return_pct": -2.29,
+      "hit_rate": 0.4857142857142857,
+      "hit_n": 175,
+      "hit_lo": 0.4127693533663332,
+      "hit_hi": 0.5592729455171481,
+      "hit_conclusive": false,
+      "live_hit": 0.4492753623188406,
+      "live_hit_n": 69,
+      "live_hit_flat": 0,
+      "hit_flat": 0,
+      "champion": {
+        "model": "gb",
+        "threshold": 0.6,
+        "train_window": 250,
+        "retrain_every": 20,
+        "pool": "universe",
+        "label": "triple"
+      },
+      "reason": "매수 +14% — 그라디언트부스팅·풀링(전 종목 합산 학습) 모델이 내일 상승확률을 약 51%로 추정(기준 60% 초과) · 사이징: 신호 원비중 26% → 변동성 타깃 조절 후 14% · 참고: 전 종목 합산으로 모델이 51%±10%p라 말한 613번의 실제 상승 비율 52% (95% 신뢰구간 48%~55% · 보합 4일 포함 · 봉이 빠진 135번은 제외 · 이 종목 단독 표본은 22번으로 축적 중) · 🏛 의회 운용: ml 48% + ml 33% + turn_of_month 19% — 위 설명은 의석 1위 의원의 논리이며, 오늘의 비중은 의원 신호를 의석 비중으로 가중 평균한 값입니다",
+      "fill": {
+        "price": 285.304993,
+        "bar": "2026-12-28 00:00:00",
+        "weight": 0.0016,
+        "decided_bar": "2026-12-24 00:00:00"
+      },
+      "fill_cost": 0.0006,
+      "code_sha": "7b90ad50012c",
+      "data_sha256": "5d14c2e3e49eccc61a478e750853752aab26bd42b104f0229b7b46bc5d881752",
+      "env": "py3.12.16|np2.6.0|pd2.3.3|sk1.10.0|lock:29d3d294fd5b",
+      "accounting": "next_open_v2",
+      "prob_up": 0.506251365933806,
+      "drift_psi": 0.13,
+      "drift_grade": "안정",
+      "drift_ref": {
+        "p50": 0.1904,
+        "p95": 0.4432,
+        "p99": 0.9437,
+        "n_ref": 250,
+        "n_new": 60
+      },
+      "earnings_guard": null,
+      "kelly_cap": 0.25,
+      "bar_partial": null,
+      "data_source": "yfinance"
     }
   ],
   "pending": {
-    "weight": 0.0016,
-    "decided_bar": "2026-12-24 00:00:00"
+    "weight": 0.14,
+    "decided_bar": "2026-12-28 00:00:00"
   },
   "market": "us_stock",
   "symbol": "GOOG",
